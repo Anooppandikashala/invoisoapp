@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="Invoiso code signing policy. Which files are signed, how releases are signed and approved, team roles, and privacy." />
+    <meta name="keywords" content="Invoiso code signing policy, signed Windows installer, SignPath Foundation, open source code signing" />
+    <meta name="author" content="Invoiso" />
+    <meta name="robots" content="index, follow" />
+
+    <title>Code Signing Policy | Invoiso Offline Billing Software</title>
+    <link rel="canonical" href="https://invoiso.co.in/code-signing-policy.html" />
+    <meta name="theme-color" content="#06080f" />
+
+    <meta property="og:title" content="Code Signing Policy | Invoiso" />
+    <meta property="og:description" content="Free code signing provided by SignPath.io, certificate by SignPath Foundation." />
+    <meta property="og:image" content="https://invoiso.co.in/assets/images/invoiso_banner.webp" />
+    <meta property="og:url" content="https://invoiso.co.in/code-signing-policy.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Invoiso" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Code Signing Policy | Invoiso" />
+    <meta name="twitter:description" content="Free code signing provided by SignPath.io, certificate by SignPath Foundation." />
+    <meta name="twitter:image" content="https://invoiso.co.in/assets/images/invoiso_banner.webp" />
+
+    <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg" />
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" />
+
+    <link rel="stylesheet" href="tailwind.css" />
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://invoiso.co.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Code Signing Policy", "item": "https://invoiso.co.in/code-signing-policy.html" }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Code Signing Policy",
+      "url": "https://invoiso.co.in/code-signing-policy.html",
+      "description": "Code signing policy for the Invoiso Windows installer."
+    }
+    </script>
+  </head>
+
+  <body class="font-sans">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="navbar fixed w-full z-50">
+      <nav class="nav-shell container mx-auto px-4 md:px-6 max-w-7xl" aria-label="Main navigation">
+        <a href="/" class="logo-link nav-brand" style="text-decoration:none;">
+          <span class="nav-logo-mark"><img src="assets/images/logo.svg" alt="Invoiso" aria-hidden="true" /></span>
+          <span class="nav-brand-text logo-text-accent">Invoiso</span>
+        </a>
+        <ul class="nav-links hidden md:flex">
+          <li><a href="/" class="transition-colors duration-300">Home</a></li>
+          <li><a href="index.html#features" class="transition-colors duration-300">Features</a></li>
+          <li><a href="faq.html" class="transition-colors duration-300">FAQ</a></li>
+          <li><a href="changelog.html" class="transition-colors duration-300">Updates</a></li>
+          <li><a href="https://marketplace.invoiso.co.in/" class="nav-highlight transition-colors duration-300">Templates<span class="nav-new">New</span></a></li>
+        </ul>
+        <div class="nav-actions hidden md:flex">
+          <a href="customization.html" class="nav-btn">Customization</a>
+          <a href="invoice-maker.html" class="nav-btn">Try Online</a>
+          <a href="download.html" class="nav-cta">Download</a>
+        </div>
+
+        <button
+          class="mobile-menu-toggle md:hidden"
+          id="hamburger-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </nav>
+
+      <div class="mobile-menu hidden md:hidden" id="mobile-menu">
+        <div class="mobile-menu-panel">
+          <ul class="mob-nav-list">
+            <li><a href="/" class="mob-nav-link">Home</a></li>
+            <li><a href="index.html#features" class="mob-nav-link">Features</a></li>
+            <li><a href="faq.html" class="mob-nav-link">FAQ</a></li>
+            <li><a href="changelog.html" class="mob-nav-link">Updates</a></li>
+            <li><a href="https://marketplace.invoiso.co.in/" class="mob-nav-link nav-highlight">Templates<span class="nav-new">New</span></a></li>
+          </ul>
+          <div class="mob-nav-ctas">
+            <a href="customization.html" class="mob-nav-btn-outline">Customization</a>
+            <a href="invoice-maker.html" class="mob-nav-btn-outline">Try Online</a>
+            <a href="download.html" class="mob-nav-btn-solid">Download</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="privacy-hero hero-gradient text-white relative">
+        <div class="hero-noise" aria-hidden="true"></div>
+        <div class="container mx-auto px-6 max-w-7xl relative z-10">
+          <div class="privacy-hero-grid">
+            <div class="privacy-hero-copy">
+              <nav aria-label="Breadcrumb" class="privacy-breadcrumb">
+                <ol>
+                  <li><a href="/" class="hover:text-white transition-colors">Home</a></li>
+                  <li aria-hidden="true">/</li>
+                  <li class="text-white" aria-current="page">Code Signing Policy</li>
+                </ol>
+              </nav>
+
+              <div class="privacy-eyebrow">
+                <i class="fas fa-file-signature" aria-hidden="true"></i>
+                Signed Windows installer
+              </div>
+              <h1>Code Signing Policy</h1>
+              <p>
+                Free code signing provided by <a href="https://signpath.io" target="_blank" rel="noopener noreferrer" class="primary-text">SignPath.io</a>, certificate by <a href="https://signpath.org" target="_blank" rel="noopener noreferrer" class="primary-text">SignPath Foundation</a>.
+              </p>
+              <p class="privacy-updated">Last updated: <time datetime="2026-11-27">November 27, 2026</time></p>
+            </div>
+
+            <aside class="privacy-hero-panel" aria-label="Code signing summary">
+              <div class="privacy-summary-card">
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <strong>Built from public source</strong>
+                <span>Every signed file is built by GitHub Actions from the open-source repository.</span>
+              </div>
+              <div class="privacy-summary-card">
+                <i class="fas fa-user-check" aria-hidden="true"></i>
+                <strong>Approved per release</strong>
+                <span>Each signing request is reviewed and approved by hand before it is signed.</span>
+              </div>
+              <div class="privacy-summary-card">
+                <i class="fas fa-certificate" aria-hidden="true"></i>
+                <strong>SignPath Foundation certificate</strong>
+                <span>The signature shows SignPath Foundation as the signer.</span>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="privacy-section py-16">
+        <div class="container mx-auto px-6 max-w-7xl">
+          <div class="privacy-layout">
+            <aside class="privacy-toc" aria-label="Code signing policy sections">
+              <span>On this page</span>
+              <a href="#signed-files">What is signed</a>
+              <a href="#process">How releases are signed</a>
+              <a href="#team">Team roles</a>
+              <a href="#verify">Verify a download</a>
+              <a href="#privacy">Privacy</a>
+              <a href="#report">Report a problem</a>
+            </aside>
+
+            <div class="privacy-content">
+              <section class="privacy-card" id="signed-files">
+                <div class="privacy-card-heading">
+                  <i class="fas fa-box-archive" aria-hidden="true"></i>
+                  <h2>What is signed</h2>
+                </div>
+                <p>The Windows installer <code>invoiso-&lt;version&gt;-windows-setup.exe</code> published on the <a href="https://github.com/Anooppandikashala/invoiso/releases" target="_blank" rel="noopener noreferrer" class="primary-text">GitHub releases page</a> and offered on the <a href="download.html" class="primary-text">download page</a>.</p>
+                <p>It is built only from the source code in the public repository <a href="https://github.com/Anooppandikashala/invoiso" target="_blank" rel="noopener noreferrer" class="primary-text">github.com/Anooppandikashala/invoiso</a>. Customized or privately built versions of Invoiso are not signed with this certificate.</p>
+                <p>Not signed: the Linux (.deb, AppImage), macOS and Android packages, and the application files inside the installer.</p>
+              </section>
+
+              <section class="privacy-card" id="process">
+                <div class="privacy-card-heading">
+                  <i class="fas fa-gears" aria-hidden="true"></i>
+                  <h2>How releases are signed</h2>
+                </div>
+                <ul class="privacy-list">
+                  <li>A release is tagged in the GitHub repository.</li>
+                  <li>GitHub Actions (<code>.github/workflows/build.yml</code>) builds the installer on GitHub-hosted runners.</li>
+                  <li>The unsigned installer is sent to SignPath, which checks that it came from this repository and workflow.</li>
+                  <li>An approver reviews the signing request and approves it by hand.</li>
+                  <li>The signed installer is attached to the GitHub release.</li>
+                </ul>
+              </section>
+
+              <section class="privacy-card" id="team">
+                <div class="privacy-card-heading">
+                  <i class="fas fa-users" aria-hidden="true"></i>
+                  <h2>Team roles</h2>
+                </div>
+                <ul class="privacy-list">
+                  <li><strong>Committers and reviewers:</strong> <a href="https://github.com/Anooppandikashala" target="_blank" rel="noopener noreferrer" class="primary-text">Anoop P</a></li>
+                  <li><strong>Approvers:</strong> <a href="https://github.com/Anooppandikashala" target="_blank" rel="noopener noreferrer" class="primary-text">Anoop P</a></li>
+                </ul>
+                <p>Contributions from others are merged only after review by a committer.</p>
+              </section>
+
+              <section class="privacy-card" id="verify">
+                <div class="privacy-card-heading">
+                  <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+                  <h2>Verify a download</h2>
+                </div>
+                <p>On Windows, right-click the installer, choose <strong>Properties</strong> and open the <strong>Digital Signatures</strong> tab. The signer should be <strong>SignPath Foundation</strong>. Download Invoiso only from this website or the GitHub releases page.</p>
+              </section>
+
+              <section class="privacy-card" id="privacy">
+                <div class="privacy-card-heading">
+                  <i class="fas fa-shield-halved" aria-hidden="true"></i>
+                  <h2>Privacy</h2>
+                </div>
+                <p>This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it, except:</p>
+                <ul class="privacy-list">
+                  <li><strong>Install check-in</strong> — at sign-in, an anonymous installation ID, the operating system and the app version, used only to count active installations.</li>
+                  <li><strong>Update check</strong> — when the dashboard opens, the app reads the latest public release from the GitHub API. Nothing about you or your business is sent.</li>
+                  <li><strong>Premium templates</strong> — only if you activate a template licence, the app contacts the licence server as described in the privacy policy.</li>
+                </ul>
+                <p>Invoices, customers, products and other billing data are never sent. Full details are in the <a href="privacy.html" class="primary-text">Privacy Policy</a>.</p>
+              </section>
+
+              <section class="privacy-card" id="report">
+                <div class="privacy-card-heading">
+                  <i class="fas fa-flag" aria-hidden="true"></i>
+                  <h2>Report a problem</h2>
+                </div>
+                <p>If you believe a file signed for Invoiso was not built from this project, or breaks this policy, contact us:</p>
+                <a href="mailto:anooppkrishnan96@gmail.com" class="privacy-contact-link">
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                  anooppkrishnan96@gmail.com
+                </a>
+                <p>You can also report it to SignPath at <a href="mailto:support@signpath.io" class="primary-text">support@signpath.io</a>.</p>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container mx-auto px-6 max-w-7xl site-footer-inner">
+        <div class="site-footer-top">
+          <div class="site-footer-brand">
+            <a href="/" class="site-footer-logo">
+              <img src="assets/images/logo.svg" alt="Invoiso" aria-hidden="true" />
+              <span>Invoiso</span>
+            </a>
+            <p class="site-footer-text">Free, open-source billing software for small businesses. Create GST-ready invoices offline on Windows, Linux, and macOS.</p>
+            <div class="site-footer-badges" aria-label="Product highlights">
+              <span class="site-footer-badge"><i class="fas fa-check-circle" aria-hidden="true"></i> Free forever</span>
+              <span class="site-footer-badge"><i class="fas fa-wifi-slash" aria-hidden="true"></i> Offline first</span>
+              <span class="site-footer-badge"><i class="fab fa-github" aria-hidden="true"></i> Open source</span>
+            </div>
+          </div>
+
+          <div class="site-footer-grid">
+            <div>
+              <h2 class="site-footer-title">Product</h2>
+              <ul class="site-footer-links">
+                <li><a href="download.html" class="site-footer-link"><i class="fas fa-download" aria-hidden="true"></i>Download app</a></li>
+                <li><a href="invoice-maker.html" class="site-footer-link"><i class="fas fa-file-invoice" aria-hidden="true"></i>Invoice maker</a></li>
+                <li><a href="free-gst-billing-software.html" class="site-footer-link"><i class="fas fa-receipt" aria-hidden="true"></i>GST billing</a></li>
+                <li><a href="offline-billing-software.html" class="site-footer-link"><i class="fas fa-database" aria-hidden="true"></i>Offline billing</a></li>
+                <li><a href="index.html#features" class="site-footer-link"><i class="fas fa-layer-group" aria-hidden="true"></i>Features</a></li>
+                <li><a href="pricing.html" class="site-footer-link"><i class="fas fa-tag" aria-hidden="true"></i>Pricing</a></li>
+                <li><a href="https://marketplace.invoiso.co.in/" class="site-footer-link"><i class="fas fa-palette" aria-hidden="true"></i>Invoice templates</a></li>
+              </ul>
+            </div>
+            <div>
+              <h2 class="site-footer-title">Resources</h2>
+              <ul class="site-footer-links">
+                <li><a href="blog/" class="site-footer-link"><i class="fas fa-book-open" aria-hidden="true"></i>Blog</a></li>
+                <li><a href="faq.html" class="site-footer-link"><i class="fas fa-circle-question" aria-hidden="true"></i>FAQ</a></li>
+                <li><a href="docs.html" class="site-footer-link"><i class="fas fa-book" aria-hidden="true"></i>Docs</a></li>
+                <li><a href="changelog.html" class="site-footer-link"><i class="fas fa-clock-rotate-left" aria-hidden="true"></i>Updates</a></li>
+                <li><a href="zoho-alternative.html" class="site-footer-link"><i class="fas fa-right-left" aria-hidden="true"></i>Zoho alternative</a></li>
+                <li><a href="vyapar-alternative.html" class="site-footer-link"><i class="fas fa-right-left" aria-hidden="true"></i>Vyapar alternative</a></li>
+                <li><a href="invoice-software-for-linux.html" class="site-footer-link"><i class="fab fa-linux" aria-hidden="true"></i>Linux invoice app</a></li>
+                <li><a href="customization.html" class="site-footer-link"><i class="fas fa-sliders" aria-hidden="true"></i>Customization</a></li>
+              </ul>
+            </div>
+            <div>
+              <h2 class="site-footer-title">Community</h2>
+              <ul class="site-footer-links">
+                <li><a href="review.html" class="site-footer-link"><i class="fas fa-star" aria-hidden="true"></i>Write a review</a></li>
+                <li><a href="https://github.com/Anooppandikashala/invoiso" target="_blank" rel="noopener noreferrer" class="site-footer-link"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
+                <li><a href="https://github.com/Anooppandikashala/invoiso/issues" target="_blank" rel="noopener noreferrer" class="site-footer-link"><i class="fas fa-bug" aria-hidden="true"></i>Report issue</a></li>
+                <li><a href="https://buymeacoffee.com/anoopp" target="_blank" rel="noopener noreferrer" class="site-footer-link"><i class="fas fa-mug-hot" aria-hidden="true"></i>Support project</a></li>
+              </ul>
+            </div>
+            <div>
+              <h2 class="site-footer-title">Contact</h2>
+              <ul class="site-footer-links">
+                <li><a href="contact.html" class="site-footer-link"><i class="fas fa-headset" aria-hidden="true"></i>Contact support</a></li>
+                <li><a href="mailto:anooppkrishnan96@gmail.com" class="site-footer-link"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a></li>
+                <li><a href="customization.html" class="site-footer-link"><i class="fas fa-briefcase" aria-hidden="true"></i>Custom work</a></li>
+                <li><a href="privacy.html" class="site-footer-link"><i class="fas fa-shield-halved" aria-hidden="true"></i>Privacy</a></li>
+                <li><a href="code-signing-policy.html" class="site-footer-link"><i class="fas fa-file-signature" aria-hidden="true"></i>Code signing policy</a></li>
+                <li><a href="terms.html" class="site-footer-link"><i class="fas fa-file-contract" aria-hidden="true"></i>Terms</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="site-footer-bottom">
+          <div>
+            <p class="site-footer-copy">© <span id="year"></span> Invoiso. All rights reserved.</p>
+            <p class="site-footer-note">Offline-first billing software. No account required.</p>
+          </div>
+          <div class="site-footer-social" aria-label="Social links">
+            <a href="https://github.com/Anooppandikashala/invoiso" target="_blank" rel="noopener noreferrer" aria-label="Invoiso on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+            <a href="https://buymeacoffee.com/anoopp" target="_blank" rel="noopener noreferrer" aria-label="Support Invoiso"><i class="fas fa-mug-hot" aria-hidden="true"></i></a>
+            <a href="mailto:anooppkrishnan96@gmail.com" aria-label="Email Invoiso"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      window.addEventListener('scroll', function () {
+        document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50);
+      });
+
+      var hamburgerBtn = document.getElementById('hamburger-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      hamburgerBtn.addEventListener('click', function () {
+        var isOpen = !mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        hamburgerBtn.setAttribute('aria-expanded', String(!isOpen));
+      });
+      mobileMenu.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          mobileMenu.classList.add('hidden');
+          hamburgerBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    </script>
+  </body>
+</html>

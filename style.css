@@ -4496,6 +4496,25 @@ body {
     overflow: hidden;
 }
 
+.testimonial-reply {
+    margin: 12px 0 0;
+    padding: 8px 12px;
+    border-left: 3px solid var(--tcard-accent, var(--primary));
+    background: var(--surface);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.testimonial-reply a { color: var(--tcard-accent, var(--primary)); font-weight: 600; }
+
+.testimonial-love {
+    margin: 12px 0 0;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.testimonial-love i { color: #ef4444; }
+
 .testimonial-showmore {
     display: block;
     margin: 8px 0 0;

@@ -157,6 +157,19 @@ var testimonials = [
     text: 'Working good',
     stars: 5,
   },
+  {
+    name: 'Suman',
+    location: '',
+    text: 'i need one addition column MRP in the invoice , example : SI.NO,ITEM NAME,HSN,QTY,MRP,DISCOUNT,SALE PRICE,TOTAL it help us to increase the  customare sales',
+    stars: 4,
+    reply: 'Thanks for the suggestion, Suman! Please <a href="contact.html">contact support</a> and we\'ll help you set up the MRP column in your invoice.',
+  },
+  {
+    name: 'Vivek',
+    location: '',
+    text: 'Nice Working',
+    stars: 5,
+  },
   // {
   //   name: '',
   //   location: '',
@@ -196,7 +209,9 @@ var testimonials = [
         '</div>' +
       '</div>' +
       '<p class="testimonial-text' + (t.text.length > 220 ? ' clamped' : '') + '">' + t.text + '</p>' +
-      (t.text.length > 220 ? '<button type="button" class="testimonial-showmore">Show more</button>' : '');
+      (t.text.length > 220 ? '<button type="button" class="testimonial-showmore">Show more</button>' : '') +
+      '<p class="testimonial-love"><i class="fas fa-heart" aria-hidden="true"></i> Loved by Invoiso</p>' +
+      (t.reply ? '<p class="testimonial-reply"><strong>Reply from Invoiso:</strong> ' + t.reply + '</p>' : '');
     grid.appendChild(card);
   });
 

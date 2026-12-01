@@ -666,7 +666,7 @@
       "name": "Release Notes & Updates - Invoiso",
       "description": "Release notes and version history for Invoiso, including new features, improvements, and fixes for the free offline invoice software.",
       "inLanguage": "en",
-      "dateModified": "2026-10-31",
+      "dateModified": "2026-11-29",
       "publisher": {
         "@type": "Organization",
         "name": "Invoiso",
@@ -847,6 +847,89 @@
 
           <div class="timeline">
 
+            <!-- November 2026 -->
+            <div class="release-card fade-in-up">
+              <div class="timeline-dot" aria-hidden="true"></div>
+
+              <div class="release-card-header">
+                <div class="release-card-header-left">
+                  <span class="version-badge">
+                    <i class="far fa-calendar-alt" aria-hidden="true"></i>
+                    November 2026
+                  </span>
+                </div>
+                <span class="release-date">v4.5.4</span>
+              </div>
+
+              <div class="release-body">
+
+                <!-- New Features -->
+                <div class="cl-section">
+                  <div class="cl-section-title">
+                    <span class="icon-wrap icon-features"><i class="fas fa-bolt" aria-hidden="true"></i></span>
+                    <span class="title-features">New Features</span>
+                  </div>
+                  <ul class="cl-list" aria-label="New features in November 2026">
+                    <li><span><strong>Invoice photo attachments</strong> — attach photos to any invoice, receipt, quotation or credit/debit note. Customer photos (up to 10) print under an Attachments heading after the invoice in Grid or List layout; Private photos are never printed. Camera and gallery on Android. Turn on in Settings → Accessibility → Invoice Attachments</span></li>
+                    <li><span><strong>Uploaded payment QR images</strong> — use your own QR codes (PayPal, Wise, bank QR…) instead of a UPI QR; pick the QR per invoice and it prints on all six templates with the amount due</span></li>
+                    <li><span><strong>Private notes</strong> — a second, locked notes box shown only inside Invoiso, never printed or sent to the customer</span></li>
+                    <li><span><strong>Decimal tax rates</strong> — product, invoice and default tax rates accept two decimals (8.5%, 10.25%); CGST/SGST split shows halves like 4.25%</span></li>
+                    <li><span><strong>GSTR-1 export</strong> — Reports → Tax → GSTR-1: monthly or quarterly preview of every section with "Check before filing" warnings; export Excel in the GST Offline Tool layout or PDF</span></li>
+                    <li><span><strong>GSTR-3B summary</strong> — tables 3.1, 3.2, 4 (eligible ITC), 5 and 6.1 for the same period, ready to type into the portal, with PDF export</span></li>
+                    <li><span><strong>Purchases reports</strong> — purchase register with input tax credit (ITC Y / N / RCM), payables aging by due date and a supplier statement with running balance; CSV and PDF</span></li>
+                    <li><span><strong>Place of Supply &amp; Reverse Charge</strong> on invoices, customer State (GST) from GSTIN, and GST unit (UQC) / Nil-Exempt-Non-GST type on products, printed on every template and thermal receipt</span></li>
+                    <li><span><strong>GST on freight &amp; other charges</strong> — mark charges as Taxable with their own rate and HSN/SAC; choose whether the amount typed is Tax extra or Tax included</span></li>
+                    <li><span><strong>Purchase bills</strong> — optional Due date, Reverse charge switch and the supplier's GSTIN saved on each bill</span></li>
+                    <li><span><strong>Product search by SKU</strong> — billing, Products and purchase bill search also match SKU and alias name</span></li>
+                    <li><span><strong>Supplier CSV import / export</strong> with preview and sample file, a duplicate-SKU warning, and new columns for products, customers and the invoice CSV (Place of Supply, Discount, Charges, Paid, Balance Due)</span></li>
+                    <li><span><strong>Choose CSV columns</strong> — invoice CSV export remembers which columns you pick, with new Notes and Private Notes columns</span></li>
+                    <li><span><strong>Settings → Customer Details</strong> — customer fields get their own settings screen, plus one-click copy of document numbers and customer / product names</span></li>
+                  </ul>
+                </div>
+
+                <!-- UI Improvements -->
+                <div class="cl-section">
+                  <div class="cl-section-title">
+                    <span class="icon-wrap icon-ui"><i class="fas fa-paint-brush" aria-hidden="true"></i></span>
+                    <span class="title-ui">UI &amp; UX Improvements</span>
+                  </div>
+                  <ul class="cl-list" aria-label="UI improvements in November 2026">
+                    <li><span>Redesigned login screen: brand panel on wide windows, remembered username per company and a Caps Lock warning</span></li>
+                    <li><span>Redesigned Manage Companies: "Signed in to" card, created date on each company, duplicate names rejected</span></li>
+                    <li><span>Reports → Tax and Receivables split into sub-tabs that load only when opened; HSN summary gets B2B / B2C filter, search and paging</span></li>
+                    <li><span>"New Invoice" is now "New Document"; tax type and rate on one row; Attachments and Private notes buttons in the form's action bar</span></li>
+                    <li><span>Description fields open at 5 lines with an expand button; limit raised to 1000 characters</span></li>
+                    <li><span>Database backups include invoice photos</span></li>
+                    <li><span>Invoice lists and purchase bill search are faster with many invoices and products</span></li>
+                    <li><span>"Show GST Fields" renamed to "Enable GST"; new FAQs on GSTR-1, GSTR-3B, ITC, place of supply and reverse charge</span></li>
+                  </ul>
+                </div>
+
+                <!-- Bug Fixes — full width -->
+                <div class="cl-section" style="grid-column: 1 / -1; border-top: 1px solid var(--border); padding-top: 20px;">
+                  <div class="cl-section-title">
+                    <span class="icon-wrap icon-fixes"><i class="fas fa-wrench" aria-hidden="true"></i></span>
+                    <span class="title-fixes">Bug Fixes</span>
+                  </div>
+                  <ul class="cl-list" aria-label="Bug fixes in November 2026" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 6px 24px;">
+                    <li><span>App freezing on the dashboard or Reports when an invoice had an extremely large amount; number fields now capped at 10 digits</span></li>
+                    <li><span>CSV overwrite import no longer wipes stock, SKU, address or GSTIN when those columns are missing from the file</span></li>
+                    <li><span>Rows repeated inside one CSV file are skipped instead of inserted twice</span></li>
+                    <li><span>Totals add up for tax-inclusive products: discount shown excluding tax, correct per-row CGST/SGST</span></li>
+                    <li><span>Thermal receipt always shows the Subtotal; round off no longer shows -0.00</span></li>
+                    <li><span>Global tax of 8.5% printed as "Tax (9%)"</span></li>
+                    <li><span>Grid Classic A6: signature cut off at the right edge</span></li>
+                    <li><span>Pressing Enter quickly in billing search could add the previous product</span></li>
+                    <li><span>Editing a product cleared its last purchase date</span></li>
+                    <li><span>"ID newest/oldest" sort didn't put a new customer on top</span></li>
+                    <li><span>Android: saving CSV / PDF exports from Products and Customers failed</span></li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+            <!-- / November 2026 -->
+
             <!-- October 2026 -->
             <div class="release-card fade-in-up">
               <div class="timeline-dot" aria-hidden="true"></div>
@@ -858,10 +941,15 @@
                     October 2026
                   </span>
                 </div>
-                <span class="release-date">v4.5.0</span>
+                <div style="display:flex;align-items:center;gap:12px;">
+                  <span class="release-date">v4.5.0</span>
+                  <button class="cl-toggle-btn" data-target="october-body" aria-label="Toggle October 2026 release notes" aria-expanded="false">
+                    <i class="fas fa-chevron-down"></i>
+                  </button>
+                </div>
               </div>
 
-              <div class="release-body">
+              <div class="release-body cl-collapsed" id="october-body">
 
                 <!-- New Features -->
                 <div class="cl-section">
