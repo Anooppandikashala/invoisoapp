@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 
 <head>
   <meta charset="UTF-8" />
@@ -9,13 +9,13 @@
     content="Offline billing software for Windows, Linux, and macOS. Create invoices, manage customers, export PDFs, and keep business data local without cloud sync." />
   <meta name="author" content="Invoiso" />
   <meta name="robots" content="index, follow" />
-  <title>Offline Billing Software for Windows, Linux &amp; macOS | Invoiso</title>
+  <title>Offline Billing Software for Windows, Linux, Mac | Invoiso</title>
   <link rel="canonical" href="https://invoiso.co.in/offline-billing-software.html" />
   <meta name="theme-color" content="#06080f" />
   <meta property="og:title" content="Offline Billing Software | Invoiso" />
   <meta property="og:description"
     content="Run billing on your desktop without cloud sync, mandatory login, or monthly subscription." />
-  <meta property="og:image" content="https://invoiso.co.in/assets/images/invoiso_banner.webp" />
+  <meta property="og:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
   <meta property="og:url" content="https://invoiso.co.in/offline-billing-software.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Invoiso" />
@@ -23,7 +23,7 @@
   <meta name="twitter:title" content="Offline Billing Software | Invoiso" />
   <meta name="twitter:description"
     content="Run billing on your desktop without cloud sync, mandatory login, or monthly subscription." />
-  <meta name="twitter:image" content="https://invoiso.co.in/assets/images/invoiso_banner.webp" />
+  <meta name="twitter:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
   <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://invoiso.co.in/"},{"@type":"ListItem","position":2,"name":"Offline Billing Software","item":"https://invoiso.co.in/offline-billing-software.html"}]}
   </script>
@@ -36,7 +36,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" />
   <link rel="stylesheet" href="tailwind.css" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.min.css" />
   <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style"
     onload="this.onload=null;this.rel='stylesheet'" />
   <noscript>
@@ -120,7 +120,7 @@
       <div class="container mx-auto px-6 max-w-7xl">
         <div class="seo-grid seo-grid-two">
           <article class="seo-card">
-            <h2>When offline billing is a good fit</h2>
+            <h2>When is offline billing a good fit?</h2>
             <ul>
               <li>Billing counters with unstable internet</li>
               <li>Small businesses that do not want forced logins</li>
@@ -129,7 +129,7 @@
             </ul>
           </article>
           <article class="seo-card">
-            <h2>When cloud billing may be better</h2>
+            <h2>When is cloud billing the better choice?</h2>
             <p>If your team needs real-time multi-device sync, accountant access from anywhere, or mobile app workflows,
               a cloud product may be more suitable. Invoiso focuses on simple local billing and PDF invoice creation.
             </p>
@@ -147,7 +147,7 @@
       <div class="container mx-auto px-6 max-w-7xl">
         <div class="seo-grid seo-grid-two">
           <article class="seo-card">
-            <h2>How offline storage actually works</h2>
+            <h2>How does offline storage work?</h2>
             <p>Invoiso installs as a native desktop app for Windows, Linux, or macOS. When you add a customer,
               create a product, or generate an invoice, that record is written to a local database file that lives
               on your machine — not on a remote server you have to trust. There is no mandatory sign-in screen, no
@@ -171,7 +171,7 @@
       <div class="container mx-auto px-6 max-w-7xl">
         <div class="seo-grid seo-grid-two">
           <article class="seo-card">
-            <h2>Who relies on offline billing day to day</h2>
+            <h2>Who uses offline billing day to day?</h2>
             <ul>
               <li>Shop counters and warehouses where Wi-Fi is patchy or unavailable</li>
               <li>Field service and repair businesses billing from a laptop on-site</li>
@@ -181,7 +181,7 @@
             </ul>
           </article>
           <article class="seo-card">
-            <h2>What you still get without the cloud</h2>
+            <h2>What do you still get without the cloud?</h2>
             <p>Skipping a cloud backend doesn't mean skipping features. Invoiso's offline app includes multiple PDF
               invoice templates, company and customer records, product catalogs, tax fields, payment tracking, and
               backup/restore — all running locally. You get a complete billing workflow; you just don't pay for it
@@ -257,7 +257,7 @@
 
           <div class="site-footer-grid">
             <div>
-              <h2 class="site-footer-title">Product</h2>
+              <p class="site-footer-title">Product</p>
               <ul class="site-footer-links">
                 <li><a href="download.html" class="site-footer-link"><i class="fas fa-download" aria-hidden="true"></i>Download app</a></li>
                 <li><a href="invoice-maker.html" class="site-footer-link"><i class="fas fa-file-invoice" aria-hidden="true"></i>Invoice maker</a></li>
@@ -269,20 +269,22 @@
               </ul>
             </div>
             <div>
-              <h2 class="site-footer-title">Resources</h2>
+              <p class="site-footer-title">Resources</p>
               <ul class="site-footer-links">
                 <li><a href="blog/" class="site-footer-link"><i class="fas fa-book-open" aria-hidden="true"></i>Blog</a></li>
+                <li><a href="about.html" class="site-footer-link"><i class="fas fa-user" aria-hidden="true"></i>About</a></li>
                 <li><a href="faq.html" class="site-footer-link"><i class="fas fa-circle-question" aria-hidden="true"></i>FAQ</a></li>
                 <li><a href="docs.html" class="site-footer-link"><i class="fas fa-book" aria-hidden="true"></i>Docs</a></li>
                 <li><a href="changelog.html" class="site-footer-link"><i class="fas fa-clock-rotate-left" aria-hidden="true"></i>Updates</a></li>
                 <li><a href="zoho-alternative.html" class="site-footer-link"><i class="fas fa-right-left" aria-hidden="true"></i>Zoho alternative</a></li>
                 <li><a href="vyapar-alternative.html" class="site-footer-link"><i class="fas fa-right-left" aria-hidden="true"></i>Vyapar alternative</a></li>
                 <li><a href="invoice-software-for-linux.html" class="site-footer-link"><i class="fab fa-linux" aria-hidden="true"></i>Linux invoice app</a></li>
+                <li><a href="open-source-invoice-software.html" class="site-footer-link"><i class="fab fa-github" aria-hidden="true"></i>Open source app</a></li>
                 <li><a href="customization.html" class="site-footer-link"><i class="fas fa-sliders" aria-hidden="true"></i>Customization</a></li>
               </ul>
             </div>
             <div>
-              <h2 class="site-footer-title">Community</h2>
+              <p class="site-footer-title">Community</p>
               <ul class="site-footer-links">
                 <li><a href="review.html" class="site-footer-link"><i class="fas fa-star" aria-hidden="true"></i>Write a review</a></li>
                 <li><a href="https://github.com/Anooppandikashala/invoiso" target="_blank" rel="noopener noreferrer" class="site-footer-link"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
@@ -291,7 +293,7 @@
               </ul>
             </div>
             <div>
-              <h2 class="site-footer-title">Contact</h2>
+              <p class="site-footer-title">Contact</p>
               <ul class="site-footer-links">
                 <li><a href="contact.html" class="site-footer-link"><i class="fas fa-headset" aria-hidden="true"></i>Contact support</a></li>
                 <li><a href="mailto:anooppkrishnan96@gmail.com" class="site-footer-link"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a></li>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 
 <head>
   <meta charset="UTF-8" />
@@ -15,21 +15,21 @@
   <meta property="og:title" content="Free GST Billing Software for India | Invoiso" />
   <meta property="og:description"
     content="Create GST-ready PDF invoices offline with GSTIN, HSN codes, taxes, payment tracking, and UPI QR support." />
-  <meta property="og:image" content="https://invoiso.co.in/assets/images/invoiso_banner.webp" />
+  <meta property="og:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
   <meta property="og:url" content="https://invoiso.co.in/free-gst-billing-software.html" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Free GST Billing Software for India | Invoiso" />
   <meta name="twitter:description"
     content="GST-ready offline billing software for small businesses, shops, freelancers, and consultants." />
-  <meta name="twitter:image" content="https://invoiso.co.in/assets/images/invoiso_banner.webp" />
+  <meta name="twitter:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
   <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg" />
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" />
   <link rel="stylesheet" href="tailwind.css" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.min.css" />
   <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style"
     onload="this.onload=null;this.rel='stylesheet'" />
   <noscript>
@@ -44,6 +44,20 @@
   <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Invoiso valid for GST invoicing?","acceptedAnswer":{"@type":"Answer","text":"Invoiso lets you add all the fields a GST invoice needs — GSTIN, HSN/SAC codes, tax rates, and a CGST/SGST/IGST breakup — and generates a clean PDF you can hand to a customer or your accountant. It is billing software, not a GST filing or return-preparation tool, so you should confirm your invoice format with your accountant or the GST portal for your specific compliance needs."}},{"@type":"Question","name":"Does Invoiso calculate CGST, SGST, and IGST automatically?","acceptedAnswer":{"@type":"Answer","text":"Yes. Set a tax rate on a product or invoice line, and Invoiso computes the tax amount and shows it as CGST + SGST (same state) or IGST (interstate) on the PDF, based on how you configure the invoice."}},{"@type":"Question","name":"Can I add HSN or SAC codes to every product?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each product record has an HSN/SAC code field. Once saved, the code carries into every invoice line for that product, so you do not have to retype it each time."}},{"@type":"Question","name":"Do I need a GST number to use Invoiso?","acceptedAnswer":{"@type":"Answer","text":"No. The GSTIN and tax fields are optional. Non-GST-registered freelancers and small sellers can leave them blank and use Invoiso as plain invoicing software; GST-registered businesses can fill them in for compliant invoices."}},{"@type":"Question","name":"Is the GST billing feature really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. GST fields, HSN/SAC codes, tax calculation, and PDF export are part of the free, open-source Invoiso app — no subscription or paid tier is required to use them."}}]}
     </script>
+  <style>
+    .compare-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin-top: 24px; }
+    .compare-table th {
+      padding: 10px 16px; text-align: left; color: var(--text-muted);
+      font-weight: 700; font-size: 0.78rem; text-transform: uppercase;
+      letter-spacing: 0.07em; border-bottom: 1px solid rgba(226,232,240,0.10);
+    }
+    .compare-table td {
+      padding: 10px 16px; border-bottom: 1px solid rgba(226,232,240,0.06);
+      color: rgba(226,232,240,0.85); vertical-align: middle;
+    }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table td:first-child { color: var(--text); font-weight: 600; }
+  </style>
 </head>
 
 <body class="font-sans">
@@ -158,7 +172,7 @@
       <div class="container mx-auto px-6 max-w-7xl">
         <div class="seo-grid seo-grid-two">
           <article class="seo-card">
-            <h2>What a GST-ready invoice needs</h2>
+            <h2>What does a GST-ready invoice need?</h2>
             <p>A valid GST invoice carries specific fields, and Invoiso gives each one a place on the invoice
               form: your business name, address, and GSTIN; the customer's name, billing address, and GSTIN (for
               B2B sales); an invoice number and date; HSN or SAC codes for every line item; the taxable value per
@@ -180,15 +194,24 @@
       <div class="container mx-auto px-6 max-w-7xl">
         <div class="seo-grid seo-grid-two">
           <article class="seo-card">
-            <h2>CGST, SGST, and IGST calculation</h2>
+            <h2>How are CGST, SGST, and IGST calculated?</h2>
             <p>Set a tax rate on a product or invoice line, and Invoiso works out the tax automatically. For sales
               within the same state, it splits the rate into CGST and SGST components on the PDF. For interstate
               sales, it applies the rate as IGST instead. You don't calculate percentages by hand or maintain a
               separate spreadsheet to check your tax math — the invoice total, tax breakup, and grand total update
               as you edit line items.</p>
+            <table class="compare-table" aria-label="Example: 18% GST on a ₹10,000 sale">
+              <thead>
+                <tr><th>Sale type</th><th>Tax applied</th><th>Tax on ₹10,000</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Within the same state</td><td>CGST 9% + SGST 9%</td><td>₹900 + ₹900 = ₹1,800</td></tr>
+                <tr><td>To another state</td><td>IGST 18%</td><td>₹1,800</td></tr>
+              </tbody>
+            </table>
           </article>
           <article class="seo-card">
-            <h2>Who needs GST billing software</h2>
+            <h2>Who needs GST billing software?</h2>
             <p>Any business registered under GST — or approaching the registration threshold — needs invoices that
               show GSTIN, HSN/SAC codes, and a correct tax breakup. That covers retail shops billing walk-in and
               wholesale customers, traders and distributors moving goods across states, service providers like
@@ -267,7 +290,7 @@
 
           <div class="site-footer-grid">
             <div>
-              <h2 class="site-footer-title">Product</h2>
+              <p class="site-footer-title">Product</p>
               <ul class="site-footer-links">
                 <li><a href="download.html" class="site-footer-link"><i class="fas fa-download" aria-hidden="true"></i>Download app</a></li>
                 <li><a href="invoice-maker.html" class="site-footer-link"><i class="fas fa-file-invoice" aria-hidden="true"></i>Invoice maker</a></li>
@@ -279,20 +302,22 @@
               </ul>
             </div>
             <div>
-              <h2 class="site-footer-title">Resources</h2>
+              <p class="site-footer-title">Resources</p>
               <ul class="site-footer-links">
                 <li><a href="blog/" class="site-footer-link"><i class="fas fa-book-open" aria-hidden="true"></i>Blog</a></li>
+                <li><a href="about.html" class="site-footer-link"><i class="fas fa-user" aria-hidden="true"></i>About</a></li>
                 <li><a href="faq.html" class="site-footer-link"><i class="fas fa-circle-question" aria-hidden="true"></i>FAQ</a></li>
                 <li><a href="docs.html" class="site-footer-link"><i class="fas fa-book" aria-hidden="true"></i>Docs</a></li>
                 <li><a href="changelog.html" class="site-footer-link"><i class="fas fa-clock-rotate-left" aria-hidden="true"></i>Updates</a></li>
                 <li><a href="zoho-alternative.html" class="site-footer-link"><i class="fas fa-right-left" aria-hidden="true"></i>Zoho alternative</a></li>
                 <li><a href="vyapar-alternative.html" class="site-footer-link"><i class="fas fa-right-left" aria-hidden="true"></i>Vyapar alternative</a></li>
                 <li><a href="invoice-software-for-linux.html" class="site-footer-link"><i class="fab fa-linux" aria-hidden="true"></i>Linux invoice app</a></li>
+                <li><a href="open-source-invoice-software.html" class="site-footer-link"><i class="fab fa-github" aria-hidden="true"></i>Open source app</a></li>
                 <li><a href="customization.html" class="site-footer-link"><i class="fas fa-sliders" aria-hidden="true"></i>Customization</a></li>
               </ul>
             </div>
             <div>
-              <h2 class="site-footer-title">Community</h2>
+              <p class="site-footer-title">Community</p>
               <ul class="site-footer-links">
                 <li><a href="review.html" class="site-footer-link"><i class="fas fa-star" aria-hidden="true"></i>Write a review</a></li>
                 <li><a href="https://github.com/Anooppandikashala/invoiso" target="_blank" rel="noopener noreferrer" class="site-footer-link"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
@@ -301,7 +326,7 @@
               </ul>
             </div>
             <div>
-              <h2 class="site-footer-title">Contact</h2>
+              <p class="site-footer-title">Contact</p>
               <ul class="site-footer-links">
                 <li><a href="contact.html" class="site-footer-link"><i class="fas fa-headset" aria-hidden="true"></i>Contact support</a></li>
                 <li><a href="mailto:anooppkrishnan96@gmail.com" class="site-footer-link"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a></li>

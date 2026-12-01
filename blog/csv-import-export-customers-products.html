@@ -1,28 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="dark" />
   <meta name="description" content="Bulk import customers CSV and product catalog CSV import in Invoiso: duplicate detection, type field, round-trip export, and setup tips." />
-  <meta name="author" content="Invoiso" />
+  <meta name="author" content="Anoop P" />
   <meta name="robots" content="index, follow" />
   <title>Bulk Import Customers and Products with CSV | Invoiso Blog</title>
   <link rel="canonical" href="https://invoiso.co.in/blog/csv-import-export-customers-products.html" />
   <meta name="theme-color" content="#06080f" />
   <meta property="og:title" content="Bulk Import Customers and Products with CSV in Invoiso" />
   <meta property="og:description" content="Switch from a spreadsheet or another tool in one pass: bulk import customers CSV, product catalog CSV import, and export with round-trip compatibility." />
-  <meta property="og:image" content="https://invoiso.co.in/assets/images/invoiso_banner.webp" />
+  <meta property="og:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://invoiso.co.in/blog/csv-import-export-customers-products.html" />
   <meta property="og:site_name" content="Invoiso" />
   <meta property="article:published_time" content="2026-08-22T09:00:00+05:30" />
-  <meta property="article:modified_time" content="2026-08-22T09:00:00+05:30" />
+  <meta property="article:modified_time" content="2026-12-01T09:00:00+05:30" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Bulk Import Customers and Products with CSV | Invoiso Blog" />
   <meta name="twitter:description" content="Switch from a spreadsheet or another tool in one pass: bulk import customers CSV, product catalog CSV import, and export with round-trip compatibility." />
-  <meta name="twitter:image" content="https://invoiso.co.in/assets/images/invoiso_banner.webp" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Bulk Import Customers and Products with CSV in Invoiso","description":"Bulk import customers CSV and product catalog CSV import in Invoiso: duplicate detection, type field, round-trip export, and setup tips.","image":"https://invoiso.co.in/assets/images/invoiso_banner.webp","datePublished":"2026-08-22T09:00:00+05:30","dateModified":"2026-08-22T09:00:00+05:30","author":{"@type":"Organization","name":"Invoiso","url":"https://invoiso.co.in/"},"publisher":{"@type":"Organization","name":"Invoiso","url":"https://invoiso.co.in/","logo":{"@type":"ImageObject","url":"https://invoiso.co.in/assets/images/apple-touch-icon.png","width":180,"height":180}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://invoiso.co.in/blog/csv-import-export-customers-products.html"}}</script>
+  <meta name="twitter:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Bulk Import Customers and Products with CSV in Invoiso","description":"Bulk import customers CSV and product catalog CSV import in Invoiso: duplicate detection, type field, round-trip export, and setup tips.","image":"https://invoiso.co.in/assets/images/invoiso_banner.webp","datePublished":"2026-08-22T09:00:00+05:30","dateModified":"2026-12-01T09:00:00+05:30","author":{"@type":"Person","name":"Anoop P","url":"https://invoiso.co.in/about.html","sameAs":["https://github.com/Anooppandikashala"]},"publisher":{"@type":"Organization","name":"Invoiso","url":"https://invoiso.co.in/","logo":{"@type":"ImageObject","url":"https://invoiso.co.in/assets/images/apple-touch-icon.png","width":180,"height":180}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://invoiso.co.in/blog/csv-import-export-customers-products.html"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://invoiso.co.in/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://invoiso.co.in/blog/"},{"@type":"ListItem","position":3,"name":"Bulk Import Customers and Products with CSV in Invoiso","item":"https://invoiso.co.in/blog/csv-import-export-customers-products.html"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does Invoiso handle duplicate customers during CSV import?","acceptedAnswer":{"@type":"Answer","text":"Invoiso's customer CSV import includes duplicate detection. When a row in your CSV matches an existing customer, you get a per-row choice to skip that row or overwrite the existing record with the CSV data, so you control exactly what happens instead of the import silently creating duplicates or silently overwriting data."}},{"@type":"Question","name":"What is the product 'type' field used for in CSV import?","acceptedAnswer":{"@type":"Answer","text":"The Product/Service type field, added in v4.0.5, marks a catalogue row as either a physical product or a service line item, and it's used for filtering your catalogue. The product CSV export includes this type column along with default_discount, and the sample CSV includes a worked example service row so the format is clear."}},{"@type":"Question","name":"Can I export my product catalog and re-import it without losing data?","acceptedAnswer":{"@type":"Answer","text":"Yes. Product CSV export was improved to include the type and default_discount columns specifically so a catalogue could be exported and re-imported — round-tripped — without losing information. The downloadable sample CSV was updated to eight columns to match."}},{"@type":"Question","name":"Is the CSV import for customers and products the same as exporting invoices to CSV?","acceptedAnswer":{"@type":"Answer","text":"No, they're separate features. Customer and product CSV import/export manages your catalogue and customer list. Invoices have their own, separate CSV export from the Invoice Management screen — an Export CSV button for all invoices plus a bulk export for a selection, opened through a date-range filter dialog and type-aware between invoices and quotations."}}]}</script>
   <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg" />
@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" />
   <link rel="stylesheet" href="../tailwind.css" />
-  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="../style.min.css" />
   <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
 </head>
@@ -53,7 +53,7 @@
           <div class="blog-kicker"><i class="fas fa-file-csv" aria-hidden="true"></i> Product Guide</div>
           <h1>Bulk Import Customers and Products with CSV in Invoiso</h1>
           <p>Switching from a spreadsheet, another billing tool, or paper records? Load your entire customer list and product catalogue into Invoiso in one pass instead of retyping every row by hand.</p>
-          <div class="blog-meta-row"><span><i class="fas fa-user" aria-hidden="true"></i>Invoiso Team</span><span><i class="fas fa-calendar" aria-hidden="true"></i>August 2026</span><span><i class="fas fa-clock" aria-hidden="true"></i>8 min read</span></div>
+          <div class="blog-meta-row"><span><i class="fas fa-user" aria-hidden="true"></i><a href="../about.html" rel="author">Anoop P</a></span><span><i class="fas fa-calendar" aria-hidden="true"></i>August 2026</span><span><i class="fas fa-clock" aria-hidden="true"></i>8 min read</span></div>
         </div>
       </div>
     </section>

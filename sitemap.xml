@@ -3,322 +3,329 @@
 
   <url>
     <loc>https://invoiso.co.in/</loc>
-    <lastmod>2026-05-17</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/download.html</loc>
-    <lastmod>2026-05-17</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/invoice-maker.html</loc>
-    <lastmod>2026-05-17</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/customization.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
+    <loc>https://invoiso.co.in/about.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
     <loc>https://invoiso.co.in/contact.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/review.html</loc>
-    <lastmod>2026-07-06</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/faq.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/privacy.html</loc>
-    <lastmod>2026-07-31</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/terms.html</loc>
-    <lastmod>2026-07-31</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/changelog.html</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/pricing.html</loc>
-    <lastmod>2026-06-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/zoho-alternative.html</loc>
-    <lastmod>2026-06-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/docs.html</loc>
-    <lastmod>2026-06-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/free-gst-billing-software.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/offline-billing-software.html</loc>
-    <lastmod>2026-06-17</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/vyapar-alternative.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/open-source-invoice-software.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/invoice-software-for-linux.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/</loc>
-    <lastmod>2026-07-31</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/dark-mode-coming-to-invoiso.html</loc>
-    <lastmod>2026-07-31</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/reports-coming-next-month.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/essential-reports-for-small-business.html</loc>
-    <lastmod>2026-06-19</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/how-to-customize-invoice-pdf-templates.html</loc>
-    <lastmod>2026-06-19</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/how-to-switch-dashboard-layouts.html</loc>
-    <lastmod>2026-06-19</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/how-to-create-gst-invoice.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/offline-vs-cloud-billing-software.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/vyapar-vs-invoiso.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/how-to-add-upi-qr-code-to-invoice.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/free-invoice-software-for-linux.html</loc>
-    <lastmod>2026-06-17</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/invoiso-cloud-version.html</loc>
-    <lastmod>2026-06-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/zoho-books-vs-invoiso.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/how-to-track-payments-invoice.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/gst-2-0-new-tax-slabs-invoicing.html</loc>
-    <lastmod>2026-08-17</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/6-digit-hsn-code-mandate.html</loc>
-    <lastmod>2026-08-17</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/invoice-templates-by-business-type.html</loc>
-    <lastmod>2026-08-17</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/export-invoice-multi-currency-billing.html</loc>
-    <lastmod>2026-08-17</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/gst-invoice-vs-bill-of-supply.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/invoice-numbering-format-guide.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/how-to-backup-restore-invoice-data.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/best-invoice-software-small-business-india.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/forgot-password-invoiso.html</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/quotation-vs-invoice-guide.html</loc>
-    <lastmod>2026-08-22</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/receipts-thermal-printer-support.html</loc>
-    <lastmod>2026-08-22</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/csv-import-export-customers-products.html</loc>
-    <lastmod>2026-08-22</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/marg-erp-vs-invoiso.html</loc>
-    <lastmod>2026-09-18</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://invoiso.co.in/blog/multi-language-support-coming-to-invoiso.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

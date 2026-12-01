@@ -5,7 +5,8 @@
   "scripts": {
     "build:css": "tailwindcss -i tailwind-input.css -o tailwind.css --minify",
     "watch:css": "tailwindcss -i tailwind-input.css -o tailwind.css --watch",
-    "build": "npm run build:css"
+    "build:style": "cleancss -O1 -o style.min.css style.css",
+    "build": "npm run build:css && npm run build:style"
   },
   "devDependencies": {
     "clean-css-cli": "^5.6.3",

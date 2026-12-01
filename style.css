@@ -354,6 +354,8 @@ body {
     gap: 8px;
 }
 
+.blog-meta-row a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
 .blog-featured {
     display: grid;
     grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);

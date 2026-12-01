@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <!-- Basic Metadata -->
     <meta charset="UTF-8" />
@@ -25,7 +25,7 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:title" content="Free Billing Software | Invoiso" />
     <meta property="og:description" content="Free billing software for small business. Create GST-ready PDF invoices, track payments, manage customers and products offline. Open source, no subscription." />
-    <meta property="og:image" content="https://invoiso.co.in/assets/images/invoiso_banner.webp" />
+    <meta property="og:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Invoiso — Offline Invoicing Software for Windows, Linux and macOS" />
@@ -38,7 +38,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Free Billing Software | Invoiso" />
     <meta name="twitter:description" content="Free billing software for small business. GST-ready PDF invoices, payment tracking and offline customer management. Open source, no subscription." />
-    <meta name="twitter:image" content="https://invoiso.co.in/assets/images/invoiso_banner.webp" />
+    <meta name="twitter:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
     <meta name="twitter:image:alt" content="Invoiso — Offline Invoicing Software" />
 
     <!-- Favicon & Icons -->
@@ -54,7 +54,7 @@
 
     <!-- CSS: critical (local, render-blocking) -->
     <link rel="stylesheet" href="tailwind.css" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.min.css" />
 
     <!-- CSS: non-critical (deferred, does not block render) -->
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
@@ -75,6 +75,20 @@
     }
     </script>
 
+    <!-- Structured Data: WebPage (speakable) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Free Billing Software | Open Source Offline App | Invoiso",
+      "url": "https://invoiso.co.in/",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [".hero-lead", "#faq .faq-answer"]
+      }
+    }
+    </script>
+
     <!-- Structured Data: Organization -->
     <script type="application/ld+json">
     {
@@ -82,15 +96,21 @@
       "@type": "Organization",
       "name": "Invoiso",
       "url": "https://invoiso.co.in/",
-      "description": "Invoiso is a free, open-source offline billing and invoice software for Windows, Linux, and macOS. The official website is invoiso.co.in — not invoiso.com or invoiso.ai, which are unrelated third-party products.",
+      "description": "Invoiso is a free, open-source offline billing and invoice software for Windows, Linux, and macOS. The desktop app works 100% offline; Invoiso Cloud is a separate hosted edition available on request. The official website is invoiso.co.in — not invoiso.com or invoiso.ai, which are unrelated third-party products.",
       "logo": "https://invoiso.co.in/assets/images/logo.svg",
       "founder": {
         "@type": "Person",
-        "name": "Anoop Pandikashala"
+        "name": "Anoop P",
+        "url": "https://invoiso.co.in/about.html",
+        "sameAs": [
+          "https://github.com/Anooppandikashala",
+          "https://www.youtube.com/@anooptube"
+        ]
       },
       "sameAs": [
         "https://github.com/Anooppandikashala/invoiso",
-        "https://www.producthunt.com/products/invoiso"
+        "https://www.producthunt.com/products/invoiso",
+        "https://sourceforge.net/projects/invoiso/"
       ]
     }
     </script>
@@ -105,7 +125,7 @@
       "applicationCategory": "BusinessApplication",
       "description": "Free billing software and open source offline invoicing app for Windows, Linux and macOS. Create GST-ready PDF invoices, manage customers, products and payments without internet access.",
       "applicationSubCategory": "Billing software",
-      "softwareVersion": "4.2.7",
+      "softwareVersion": "4.5.4",
       "releaseNotes": "https://invoiso.co.in/changelog.html",
       "license": "https://github.com/Anooppandikashala/invoiso/blob/main/LICENSE",
       "codeRepository": "https://github.com/Anooppandikashala/invoiso",
@@ -137,11 +157,11 @@
         "Custom quantity label — rename the Qty column to Hrs, Kg, or any unit",
         "No subscription or fees — free forever",
         "No account or registration required",
-        "Data never leaves your device"
+        "Invoices, customers and products stay on your device"
       ],
       "author": {
         "@type": "Person",
-        "name": "Anoop Pandikashala"
+        "name": "Anoop P"
       },
       "image": "https://invoiso.co.in/assets/images/invoiso_banner.webp",
       "url": "https://invoiso.co.in/",
@@ -641,7 +661,7 @@
             <p class="text-lg md:text-xl mb-4 max-w-2xl mx-auto leading-relaxed font-bold tracking-wide" style="color:var(--primary);letter-spacing:0.08em;">
               Simple. Fast. Offline.
             </p>
-            <p class="text-base md:text-lg mb-12 max-w-2xl mx-auto leading-relaxed" style="color:rgba(226,232,240,0.80)">
+            <p class="hero-lead text-base md:text-lg mb-12 max-w-2xl mx-auto leading-relaxed" style="color:rgba(226,232,240,0.80)">
               Invoiso lets you create GST-ready PDF invoices, manage clients and products, track payments, and run your billing entirely offline on Windows, Linux, and macOS. It is free forever, open source, and requires no subscription, cloud account, or registration.
             </p>
             <div class="hero-actions flex flex-col md:flex-row justify-center gap-6 mb-6">
@@ -1112,7 +1132,7 @@
             <div class="open-source-copy">
               <span class="section-eyebrow">For teams that need more</span>
               <h2 class="section-title text-3xl font-bold mb-3 primary-text">Invoiso Cloud Is Now Available</h2>
-              <p>Need multi-device access, team login, and centralised billing data? Invoiso Cloud is a hosted version built for businesses that cannot run offline-only. Available for select clients on request — not a self-serve subscription.</p>
+              <p>The free Invoiso desktop app stays 100% offline. For businesses that need multi-device access, team login, and centralised billing data, Invoiso Cloud is a separate hosted edition — available for select clients on request, not a self-serve subscription.</p>
               <a href="customization.html" class="btn-primary font-semibold px-6 py-3 rounded-lg inline-flex items-center justify-center gap-2 mt-6" style="text-decoration:none;">Request Cloud Access <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
             <div class="open-source-cards">
@@ -1619,7 +1639,7 @@
 
           <div class="site-footer-grid">
             <div>
-              <h2 class="site-footer-title">Product</h2>
+              <p class="site-footer-title">Product</p>
               <ul class="site-footer-links">
                 <li><a href="download.html" class="site-footer-link"><i class="fas fa-download" aria-hidden="true"></i>Download app</a></li>
                 <li><a href="invoice-maker.html" class="site-footer-link"><i class="fas fa-file-invoice" aria-hidden="true"></i>Invoice maker</a></li>
@@ -1631,20 +1651,22 @@
               </ul>
             </div>
             <div>
-              <h2 class="site-footer-title">Resources</h2>
+              <p class="site-footer-title">Resources</p>
               <ul class="site-footer-links">
                 <li><a href="blog/" class="site-footer-link"><i class="fas fa-book-open" aria-hidden="true"></i>Blog</a></li>
+                <li><a href="about.html" class="site-footer-link"><i class="fas fa-user" aria-hidden="true"></i>About</a></li>
                 <li><a href="faq.html" class="site-footer-link"><i class="fas fa-circle-question" aria-hidden="true"></i>FAQ</a></li>
                 <li><a href="docs.html" class="site-footer-link"><i class="fas fa-book" aria-hidden="true"></i>Docs</a></li>
                 <li><a href="changelog.html" class="site-footer-link"><i class="fas fa-clock-rotate-left" aria-hidden="true"></i>Updates</a></li>
                 <li><a href="zoho-alternative.html" class="site-footer-link"><i class="fas fa-right-left" aria-hidden="true"></i>Zoho alternative</a></li>
                 <li><a href="vyapar-alternative.html" class="site-footer-link"><i class="fas fa-right-left" aria-hidden="true"></i>Vyapar alternative</a></li>
                 <li><a href="invoice-software-for-linux.html" class="site-footer-link"><i class="fab fa-linux" aria-hidden="true"></i>Linux invoice app</a></li>
+                <li><a href="open-source-invoice-software.html" class="site-footer-link"><i class="fab fa-github" aria-hidden="true"></i>Open source app</a></li>
                 <li><a href="customization.html" class="site-footer-link"><i class="fas fa-sliders" aria-hidden="true"></i>Customization</a></li>
               </ul>
             </div>
             <div>
-              <h2 class="site-footer-title">Community</h2>
+              <p class="site-footer-title">Community</p>
               <ul class="site-footer-links">
                 <li><a href="review.html" class="site-footer-link"><i class="fas fa-star" aria-hidden="true"></i>Write a review</a></li>
                 <li><a href="https://github.com/Anooppandikashala/invoiso" target="_blank" rel="noopener noreferrer" class="site-footer-link"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
@@ -1653,7 +1675,7 @@
               </ul>
             </div>
             <div>
-              <h2 class="site-footer-title">Contact</h2>
+              <p class="site-footer-title">Contact</p>
               <ul class="site-footer-links">
                 <li><a href="contact.html" class="site-footer-link"><i class="fas fa-headset" aria-hidden="true"></i>Contact support</a></li>
                 <li><a href="mailto:anooppkrishnan96@gmail.com" class="site-footer-link"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a></li>

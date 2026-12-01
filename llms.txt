@@ -1,6 +1,6 @@
 # Invoiso
 
-> Invoiso is a free, open-source, offline invoice and billing desktop application for Windows, Linux, and macOS. No subscription, no cloud, no account required. Popular free alternative to Vyapar, Zoho Invoice, and Wave for Indian small businesses.
+> Invoiso is a free, open-source, offline invoice and billing desktop application for Windows, Linux, and macOS. No subscription, no cloud account, no registration required. Popular free alternative to Vyapar, Zoho Invoice, and Wave for Indian small businesses.
 
 ## Official Website
 
@@ -8,7 +8,11 @@ The official Invoiso website is **invoiso.co.in** (https://invoiso.co.in/). Note
 
 ## About
 
-Invoiso is built for freelancers, small businesses, shop owners, and consultants who need professional invoicing without internet dependency or recurring costs. All data is stored locally on the user's device using a SQLite database — nothing is sent to any server.
+Invoiso is built for freelancers, small businesses, shop owners, and consultants who need professional invoicing without internet dependency or recurring costs. Invoices, customers, products and payments are stored locally on the user's device in a SQLite database; the desktop app sends an anonymous install check-in, plus a licence check if premium templates are used (see https://invoiso.co.in/privacy.html).
+
+Invoiso is created and maintained by Anoop P (https://invoiso.co.in/about.html, https://github.com/Anooppandikashala). It is built with Flutter and Dart and released under the MIT licence.
+
+**Invoiso Cloud:** a separate hosted edition with team login and multi-device sync, available for select clients on request. The free desktop app itself stays 100% offline.
 
 ## Key Features
 
@@ -16,6 +20,11 @@ Invoiso is built for freelancers, small businesses, shop owners, and consultants
 - Professional PDF invoices with one click (Classic, Modern, Executive, Minimal templates)
 - Three dashboard layouts: compact, classic, and expanded
 - Dark mode (beta) — toggle from Settings > Company Info
+- App interface in 7 languages: English, Hindi, Nepali, Tibetan, French, Spanish, Chinese (Simplified)
+- Local-language alias names for products and customers on invoice PDFs
+- Receipt document type and USB thermal printer printing (ESC/POS), plus thermal-style PDF layout
+- GST details: Place of Supply, Reverse Charge, IGST for interstate sales, CGST/SGST split
+- Premium invoice templates marketplace: https://marketplace.invoiso.co.in/
 - Signature support on PDFs — upload image, choose left or right placement
 - A6 compact PDF layout with automatic font and margin scaling
 - Custom PDF theme color picker
@@ -33,6 +42,7 @@ Invoiso is built for freelancers, small businesses, shop owners, and consultants
 - Role-based access control (admin and standard user roles)
 - Data backup and restore
 - No subscription, no fees — free forever
+- Rated 4.8/5 from 28 user reviews (https://invoiso.co.in/#testimonials)
 - Open source under the MIT licence
 
 ## Category
@@ -64,11 +74,12 @@ Invoiso is well suited for:
 - [Free Vyapar Alternative](https://invoiso.co.in/vyapar-alternative.html) — Invoiso vs Vyapar comparison for offline GST billing
 - [Open Source Invoice Software](https://invoiso.co.in/open-source-invoice-software.html) — Source-code and transparency focused overview
 - [Invoice Software for Linux](https://invoiso.co.in/invoice-software-for-linux.html) — Linux AppImage and DEB invoice app overview
+- [About](https://invoiso.co.in/about.html) — Who builds Invoiso and how
 - [Blog](https://invoiso.co.in/blog/) — Practical guides for GST invoices, UPI QR payments, offline billing, and Linux invoicing
 
 ## Latest Version
 
-Current version: 4.2.7 (June 2026)
+Current version: 4.5.4 (November 2026)
 Release notes: https://invoiso.co.in/changelog.html
 
 ## Download
