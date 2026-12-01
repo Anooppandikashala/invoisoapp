@@ -244,17 +244,58 @@ var testimonials = [
       '<div class="reviews-bars">' + bars + '</div>';
   }
 
-  // Collapse long walls behind a "Show all" toggle
+  // Show latest 6; every few seconds a random card flips to one of the remaining reviews
   var toggle = document.getElementById('testimonials-toggle');
-  if (toggle && testimonials.length > 6) {
+  var VISIBLE = 6;
+  if (toggle && testimonials.length > VISIBLE) {
+    var cards = [].slice.call(grid.children);
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var label = 'Show all ' + testimonials.length + ' reviews';
-    grid.classList.add('collapsed');
+    var pool = [], timer;
+    // Masonry: each card spans as many 8px grid rows as its height (+24px gap)
+    if (window.ResizeObserver) {
+      var ro = new ResizeObserver(function (entries) {
+        entries.forEach(function (e) {
+          e.target.style.gridRowEnd = 'span ' + Math.ceil((e.target.offsetHeight + 24) / 8);
+        });
+      });
+      cards.forEach(function (c) { ro.observe(c); });
+    }
+    var reset = function (showAll) {
+      clearInterval(timer);
+      cards.forEach(function (c, i) {
+        c.hidden = !showAll && i >= VISIBLE;
+        c.classList.remove('swap-out', 'swap-in');
+        grid.appendChild(c);
+      });
+      pool = showAll ? [] : cards.slice(VISIBLE);
+      grid.classList.toggle('rotating', !showAll);
+      if (!showAll && !reduce) timer = setInterval(swap, 4000);
+    };
+    var swap = function () {
+      if (document.hidden || grid.matches(':hover')) return;
+      var shown = cards.filter(function (c) { return !c.hidden && !c.classList.contains('swap-out'); });
+      var old = shown[Math.floor(Math.random() * shown.length)];
+      var next = pool.shift();
+      old.classList.add('swap-out');
+      setTimeout(function () {
+        grid.insertBefore(next, old);
+        next.hidden = false;
+        next.classList.add('swap-in');
+        old.hidden = true;
+        old.classList.remove('swap-out', 'swap-in');
+        grid.appendChild(old);
+        pool.push(old);
+      }, 400);
+    };
     toggle.hidden = false;
     toggle.textContent = label;
+    reset(false);
     toggle.addEventListener('click', function () {
-      var collapsed = grid.classList.toggle('collapsed');
-      toggle.textContent = collapsed ? label : 'Show fewer reviews';
-      if (collapsed) document.getElementById('testimonials').scrollIntoView({ behavior: 'smooth' });
+      var showAll = grid.classList.contains('rotating');
+      reset(showAll);
+      toggle.textContent = showAll ? 'Show fewer reviews' : label;
+      if (!showAll) document.getElementById('testimonials').scrollIntoView({ behavior: 'smooth' });
     });
   }
 })();

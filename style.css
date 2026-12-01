@@ -3264,6 +3264,7 @@ body {
     background: rgba(255,255,255,0.02);
     text-decoration: none;
     color: var(--text);
+    overflow-wrap: anywhere;
     transition: all 0.25s ease;
 }
 
@@ -4427,6 +4428,30 @@ body {
     transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
 }
 
+.testimonial-card[hidden] { display: none !important; }
+
+.testimonials-grid.rotating {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, max(320px, calc((100% - 48px) / 3))), 1fr));
+    grid-auto-rows: 8px;
+    column-gap: 24px;
+    align-items: start;
+}
+
+.testimonials-grid.rotating .testimonial-card { margin: 0; }
+
+.testimonial-card.swap-out { animation: tcard-flip-out 0.4s ease-in forwards; }
+.testimonial-card.swap-in  { animation: tcard-flip-in 0.5s ease-out; }
+
+@keyframes tcard-flip-out {
+    to { opacity: 0; transform: perspective(800px) rotateY(90deg); }
+}
+
+@keyframes tcard-flip-in {
+    from { opacity: 0; transform: perspective(800px) rotateY(-90deg); }
+    to   { opacity: 1; transform: none; }
+}
+
 .testimonial-card:nth-child(5n+1) { --tcard-accent: #4f8ef7; }
 .testimonial-card:nth-child(5n+2) { --tcard-accent: #a855f7; }
 .testimonial-card:nth-child(5n+3) { --tcard-accent: #14b8a6; }
@@ -4483,6 +4508,7 @@ body {
 }
 
 .testimonial-text {
+    overflow-wrap: anywhere;
     color: var(--text-muted);
     font-size: 0.95rem;
     line-height: 1.7;
@@ -4532,12 +4558,6 @@ body {
     color: var(--text);
 }
 
-.testimonials-grid.collapsed {
-    max-height: 640px;
-    overflow: hidden;
-    -webkit-mask-image: linear-gradient(to bottom, #000 65%, transparent);
-    mask-image: linear-gradient(to bottom, #000 65%, transparent);
-}
 
 .testimonials-toggle {
     margin-top: 8px;
