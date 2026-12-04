@@ -185,6 +185,14 @@
         },
         {
           "@type": "Question",
+          "name": "Windows says \"VCRUNTIME140_1.dll was not found\" when I open Invoiso",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your PC is missing the Microsoft Visual C++ Redistributable, which Invoiso needs on Windows. Download it from Microsoft at https://aka.ms/vs/17/release/vc_redist.x64.exe, run it and press Install (restart if asked), then open Invoiso again. Your data is not affected and there is no need to reinstall Invoiso."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Is Invoiso a free alternative to Vyapar?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -520,6 +528,22 @@
               </summary>
               <div class="faq-answer">
                 <p>The Linux build is distributed as an <strong>AppImage</strong> — fully portable, no installation needed. Download the <code>.AppImage</code> file, mark it executable, and run it. The Windows build uses a standard installer.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                Windows says "VCRUNTIME140_1.dll was not found" when I open Invoiso
+                <i class="fas fa-chevron-down faq-chevron" aria-hidden="true"></i>
+              </summary>
+              <div class="faq-answer">
+                <p>Your PC is missing the <strong>Microsoft Visual C++ Redistributable</strong>, which Invoiso needs on Windows. Most PCs already have it; new or freshly installed ones sometimes don't.</p>
+                <ol class="list-decimal list-inside space-y-1 mt-2">
+                  <li>Download it from Microsoft: <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe" target="_blank" rel="noopener noreferrer">vc_redist.x64.exe</a></li>
+                  <li>Run it and press <strong>Install</strong> (restart if asked).</li>
+                  <li>Open Invoiso again.</li>
+                </ol>
+                <p class="mt-2">Your data is not affected — no need to reinstall Invoiso.</p>
               </div>
             </details>
 
