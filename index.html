@@ -594,7 +594,7 @@
           <li><a href="blog/" class="transition-colors duration-300">Blog</a></li>
           <li><a href="faq.html" class="transition-colors duration-300">FAQ</a></li>
           <li><a href="changelog.html" class="transition-colors duration-300">Updates</a></li>
-          <li><a href="https://marketplace.invoiso.co.in/" class="nav-highlight transition-colors duration-300">Templates<span class="nav-new">New</span></a></li>
+          <li><a href="https://marketplace.invoiso.co.in/" target="_blank" rel="noopener" class="nav-highlight transition-colors duration-300">Templates<span class="nav-new">New</span></a></li>
         </ul>
         <div class="nav-actions hidden md:flex">
           <a href="customization.html" class="nav-btn">Customization</a>
@@ -625,7 +625,7 @@
             <li><a href="blog/" class="mob-nav-link">Blog</a></li>
             <li><a href="faq.html" class="mob-nav-link">FAQ</a></li>
             <li><a href="changelog.html" class="mob-nav-link">Updates</a></li>
-            <li><a href="https://marketplace.invoiso.co.in/" class="mob-nav-link nav-highlight">Templates<span class="nav-new">New</span></a></li>
+            <li><a href="https://marketplace.invoiso.co.in/" target="_blank" rel="noopener" class="mob-nav-link nav-highlight">Templates<span class="nav-new">New</span></a></li>
           </ul>
           <div class="mob-nav-ctas">
             <a href="customization.html" class="mob-nav-btn-outline">Customization</a>
@@ -679,7 +679,6 @@
             </div>
             <!-- Trust indicators -->
             <div class="hero-trust-strip" style="margin-top:32px;">
-              <span id="gh-star-chip" class="trust-chip" style="display:none;"><i class="fas fa-star" style="color:#fbbf24" aria-hidden="true"></i> <span id="gh-star-chip-count"></span> stars on GitHub</span>
               <span class="trust-chip"><i class="fas fa-plug-circle-xmark" aria-hidden="true"></i> Works offline</span>
               <span class="trust-chip"><i class="fas fa-user-slash" aria-hidden="true"></i> No registration</span>
               <span class="trust-chip"><i class="fas fa-file-invoice" aria-hidden="true"></i> GST ready</span>
@@ -1647,7 +1646,7 @@
                 <li><a href="offline-billing-software.html" class="site-footer-link"><i class="fas fa-database" aria-hidden="true"></i>Offline billing</a></li>
                 <li><a href="index.html#features" class="site-footer-link"><i class="fas fa-layer-group" aria-hidden="true"></i>Features</a></li>
                 <li><a href="pricing.html" class="site-footer-link"><i class="fas fa-tag" aria-hidden="true"></i>Pricing</a></li>
-                <li><a href="https://marketplace.invoiso.co.in/" class="site-footer-link"><i class="fas fa-palette" aria-hidden="true"></i>Invoice templates</a></li>
+                <li><a href="https://marketplace.invoiso.co.in/" target="_blank" rel="noopener" class="site-footer-link"><i class="fas fa-palette" aria-hidden="true"></i>Invoice templates</a></li>
               </ul>
             </div>
             <div>
@@ -1724,10 +1723,7 @@
         var label = count >= 1000 ? (count / 1000).toFixed(1) + 'k' : String(count);
         var badge = document.getElementById('gh-star-badge');
         var badgeCount = document.getElementById('gh-star-count');
-        var chip = document.getElementById('gh-star-chip');
-        var chipCount = document.getElementById('gh-star-chip-count');
         if (badge && badgeCount) { badgeCount.textContent = label; badge.style.display = 'inline-flex'; }
-        if (chip && chipCount) { chipCount.textContent = label; chip.style.display = 'inline-flex'; }
       }
 
       function fetchStars() {
