@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="description" content="Billing software with multiple users: give each cashier and staff member their own login in Invoiso, hide purchase prices, lock stock and check cash daily." />
+  <meta name="author" content="Anoop P" />
+  <meta name="robots" content="index, follow" />
+  <title>Billing Software with Multiple Users: How to Give Your Cashier Their Own Login | Invoiso Blog</title>
+  <link rel="canonical" href="https://invoiso.co.in/blog/billing-software-multiple-users-staff-login.html" />
+  <meta name="theme-color" content="#06080f" />
+  <meta property="og:title" content="Billing Software with Multiple Users: How to Give Your Cashier Their Own Login" />
+  <meta property="og:description" content="Give every cashier and helper their own login. Admin vs staff accounts, admin-only settings, recovery codes and a daily cash check in Invoiso." />
+  <meta property="og:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://invoiso.co.in/blog/billing-software-multiple-users-staff-login.html" />
+  <meta property="og:site_name" content="Invoiso" />
+  <meta property="article:published_time" content="2026-12-18T09:00:00+05:30" />
+  <meta property="article:modified_time" content="2026-12-18T09:00:00+05:30" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Billing Software with Multiple Users: How to Give Your Cashier Their Own Login | Invoiso Blog" />
+  <meta name="twitter:description" content="Give every cashier and helper their own login. Admin vs staff accounts, admin-only settings, recovery codes and a daily cash check in Invoiso." />
+  <meta name="twitter:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Billing Software with Multiple Users: How to Give Your Cashier Their Own Login","description":"Billing software with multiple users: give each cashier and staff member their own login in Invoiso, hide purchase prices, lock stock and check cash daily.","image":"https://invoiso.co.in/assets/images/invoiso_banner.webp","datePublished":"2026-12-18T09:00:00+05:30","dateModified":"2026-12-18T09:00:00+05:30","author":{"@type":"Person","name":"Anoop P","url":"https://invoiso.co.in/about.html","sameAs":["https://github.com/Anooppandikashala"]},"publisher":{"@type":"Organization","name":"Invoiso","url":"https://invoiso.co.in/","logo":{"@type":"ImageObject","url":"https://invoiso.co.in/assets/images/apple-touch-icon.png","width":180,"height":180}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://invoiso.co.in/blog/billing-software-multiple-users-staff-login.html"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://invoiso.co.in/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://invoiso.co.in/blog/"},{"@type":"ListItem","position":3,"name":"Billing Software with Multiple Users: How to Give Your Cashier Their Own Login","item":"https://invoiso.co.in/blog/billing-software-multiple-users-staff-login.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can Invoiso have more than one user login?","acceptedAnswer":{"@type":"Answer","text":"Yes. Invoiso has admin and staff accounts. An admin manages system users in Settings → Users, so each cashier or helper can sign in with their own username and password on the same installation."}},{"@type":"Question","name":"Can I hide purchase price and profit from my cashier?","acceptedAnswer":{"@type":"Answer","text":"Yes. In Settings → Product Columns, turn on Purchase Price: Admins Only. Staff can still see products, selling prices and available stock, but not the purchase price, cost, profit or stock value."}},{"@type":"Question","name":"Can I stop staff from changing stock or opening Reports?","acceptedAnswer":{"@type":"Answer","text":"Yes. Turn on Settings → Product Columns → Stock Editing: Admins Only and Settings → Accessibility → Reports: Admins Only. Staff then cannot set or change stock quantities or import products from CSV, and the Reports menu is hidden from them. Invoices still update stock automatically."}},{"@type":"Question","name":"What happens if a staff member forgets their password?","acceptedAnswer":{"@type":"Answer","text":"Staff users do not get a recovery code. They ask an admin, who sets a new password for them in Settings → Users. Admins can reset their own password with their saved recovery code, or by sending the Installation ID to support for a one-time response code."}}]}</script>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg" />
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" />
+  <link rel="stylesheet" href="../tailwind.css" />
+  <link rel="stylesheet" href="../style.min.css" />
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
+</head>
+<body class="font-sans blog-page">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="navbar fixed w-full z-50">
+    <nav class="nav-shell container mx-auto px-4 md:px-6 max-w-7xl" aria-label="Main navigation">
+      <a href="../" class="logo-link nav-brand" style="text-decoration:none;"><span class="nav-logo-mark"><img src="../assets/images/logo.svg" alt="Invoiso" aria-hidden="true" /></span><span class="nav-brand-text logo-text-accent">Invoiso</span></a>
+      <ul class="nav-links hidden md:flex"><li><a href="../">Home</a></li><li><a href="./" aria-current="page">Blog</a></li><li><a href="../faq.html">FAQ</a></li></ul>
+      <div class="nav-actions hidden md:flex"><a href="../invoice-maker.html" class="nav-btn">Try Online</a><a href="../download.html" class="nav-cta">Download</a></div>
+      <button class="mobile-menu-toggle md:hidden" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu"><svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg></button>
+    </nav>
+    <div class="mobile-menu hidden md:hidden" id="mobile-menu"><div class="mobile-menu-panel"><ul class="mob-nav-list"><li><a href="../" class="mob-nav-link">Home</a></li><li><a href="./" class="mob-nav-link mob-nav-active">Blog</a></li><li><a href="../download.html" class="mob-nav-link">Download</a></li></ul></div></div>
+  </header>
+  <main id="main-content" class="blog-nav-spacer">
+    <section class="blog-article-hero">
+      <div class="container mx-auto px-6 max-w-7xl"><a href="./" class="blog-back-link"><i class="fas fa-arrow-left" aria-hidden="true"></i>Back to blog</a>
+        <div class="blog-article-heading">
+          <div class="blog-kicker"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i> App Guides</div>
+          <h1>Billing Software with Multiple Users: How to Give Your Cashier Their Own Login</h1>
+          <p>Stop sharing one password at the counter. Here is how admin and staff logins work in Invoiso, what you can hide from staff, and a setup checklist for a small shop.</p>
+          <div class="blog-meta-row"><span><i class="fas fa-user" aria-hidden="true"></i><a href="../about.html" rel="author">Anoop P</a></span><span><i class="fas fa-calendar" aria-hidden="true"></i>December 2026</span><span><i class="fas fa-clock" aria-hidden="true"></i>10 min read</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="pb-20">
+      <div class="container mx-auto px-6 max-w-7xl">
+        <figure class="blog-article-cover"><img src="../assets/images/screenshots/system_users_management.png" alt="Invoiso user management screen for adding admin and staff logins" /></figure>
+        <div class="blog-article-layout">
+          <article class="blog-article">
+            <p>In most small shops the billing computer has one password, and everyone knows it. The owner types it in the morning, the cashier uses it at the counter all afternoon, the helper who enters new stock uses it in the evening, and the person who does the accounts once a week uses it too. It feels simple, until something goes wrong: a price changes without anyone remembering who changed it, a bill disappears, or the stock count stops matching the shelf. When everyone shares one login, every person in the shop has exactly the same access as the owner.</p>
+            <p>Good <strong>billing software with multiple users</strong> fixes this by giving each person their own username and password, and by letting the owner decide what staff can and cannot see. This guide explains how that works in Invoiso, the free and offline billing app, which settings an admin can lock down for staff, how to handle passwords and recovery codes, and how to run a quick end-of-day check before the cashier goes home. It finishes with a setup checklist you can follow in one sitting.</p>
+
+            <h2>Why a shared login is a problem in a small shop</h2>
+            <p>A shared password is not just a security issue. It changes how the shop runs day to day:</p>
+            <ul>
+              <li><strong>Everyone sees everything.</strong> If the cashier logs in as the owner, they can see purchase prices, profit and every report. Most owners do not want counter staff to know the margin on each product.</li>
+              <li><strong>Anyone can change stock.</strong> A wrong number typed into the stock field is easy to make and hard to find later. With one shared login, there is no way to keep stock editing in fewer hands.</li>
+              <li><strong>Changing the password is painful.</strong> When a staff member leaves, the only safe move is to change the shared password and then tell everyone else the new one.</li>
+              <li><strong>Forgotten passwords block the whole shop.</strong> If the one person who changed the password is not around, nobody can bill.</li>
+            </ul>
+            <p>Separate logins solve each of these. Each person signs in as themselves, staff accounts can be limited, and the owner can reset one person's password without touching anyone else's.</p>
+
+            <h2>Admin and staff: the two account types in Invoiso</h2>
+            <p>Invoiso has two kinds of user account: <strong>admin</strong> and <strong>staff</strong>. An admin manages system users in <strong>Settings → Users</strong> and can see every part of the app. Staff are the everyday users, such as the cashier at the counter or the helper who adds products, and they see only what the admin allows.</p>
+            <p>All accounts live inside your local Invoiso data on the shop computer. There is no cloud account, no phone signup and no monthly per-user fee, so adding a second or third login costs nothing. If you run more than one business from the same install, each company has its own database and its own admin. Switching companies logs you out and returns to the login screen, so each person signs in with the right account for that company.</p>
+            <figure class="blog-inline-figure">
+              <img src="../assets/images/screenshots/login.png" alt="Invoiso login screen where each staff member signs in with their own username and password" />
+              <figcaption>Each person signs in with their own username. The login screen remembers the username per company and warns when Caps Lock is on.</figcaption>
+            </figure>
+
+            <p>A sensible rule for a small shop is to keep admin accounts to the owner, plus perhaps one trusted partner or family member. Everyone else gets a staff account. Even the owner can keep a staff login for counter work, and use the admin login only for settings and reports.</p>
+
+            <h2>What an admin can restrict for staff</h2>
+            <p>Invoiso gives admins four switches that limit what staff accounts can do. All of them are <strong>off by default</strong>, so a new install behaves as if every user can do everything until you turn them on:</p>
+            <ol>
+              <li><strong>Settings → Product Columns → Purchase Price: Admins Only.</strong> Staff can still see products, selling prices and available stock, but not the purchase price, cost, profit or stock value. Admins see everything.</li>
+              <li><strong>Settings → Product Columns → Stock Editing: Admins Only.</strong> Staff cannot set or change stock quantities and cannot import products from CSV. Invoices still update stock automatically, so the cashier can keep billing normally. The same rule applies when a staff member adds a new product from the create-invoice screen: they cannot set its stock.</li>
+              <li><strong>Settings → Accessibility → Reports: Admins Only.</strong> The <strong>Reports</strong> menu is hidden from staff.</li>
+              <li><strong>Settings → Accessibility → Purchase Bills &amp; Suppliers: Admins Only.</strong> The Purchase Bills and Suppliers menus are hidden from staff. This only matters once Purchase Bills &amp; Suppliers is turned on.</li>
+            </ol>
+            <figure class="blog-inline-figure">
+              <img src="../assets/images/screenshots/accessibility_screen.png" alt="Invoiso Accessibility settings screen with admin-only options for Reports and Purchase Bills" />
+              <figcaption>The Accessibility settings hold the admin-only switches for Reports and Purchase Bills &amp; Suppliers.</figcaption>
+            </figure>
+
+            <p>If your shop uses <strong>Cash Exchange Services</strong> (turned on in Settings → Accessibility → Optional features) to handle UPI-to-cash and cash-to-UPI swaps for a fee, there is a built-in split there too. Staff can record exchange entries, but they do not see the Cash and UPI/Bank balances or the service income. Admins see each day's net Cash and UPI/Bank in <strong>Reports → Daily Report</strong>.</p>
+
+            <h2>Matching staff jobs to the right account</h2>
+            <p>Most small shops have three kinds of work at the computer: billing at the counter, entering stock, and keeping the accounts. Invoiso does not have a separate role for each job. Every staff account follows the same staff limits, and the switches above apply to all staff at once. In practice this works well if you plan it like this:</p>
+            <ul>
+              <li><strong>Cashier.</strong> Give them a staff login. Turn on Purchase Price: Admins Only and Stock Editing: Admins Only, so they can bill, take payments and print bills, but cannot see your margins or change stock by hand.</li>
+              <li><strong>Stock entry helper.</strong> If you want stock changes to stay with one trusted person, keep Stock Editing: Admins Only on and let the admin do bulk updates, such as a CSV product import or purchase bills. If the helper must edit stock every day, you either leave Stock Editing open for all staff, or make that helper an admin. Decide which risk you are more comfortable with.</li>
+              <li><strong>Accounts person.</strong> Reports, GST summaries and supplier payables are admin territory once Reports: Admins Only and Purchase Bills &amp; Suppliers: Admins Only are on. An accountant or family member who handles the books usually needs an admin account. Give one only to someone you trust with the full picture.</li>
+            </ul>
+            <p>The key point is that each person still has their own login, even if two of them have the same type of account. That keeps password resets and staff changes clean, and it means you can lock a staff account down without affecting how you work as the owner.</p>
+
+            <h2>Passwords, usernames and the recovery code</h2>
+            <p>Separate logins only help if the passwords stay private. A few habits go a long way:</p>
+            <ul>
+              <li><strong>One person, one password.</strong> Do not write the cashier's password on a sticky note on the monitor, and do not let staff share logins when someone is on leave.</li>
+              <li><strong>Staff forget passwords too.</strong> Staff users ask an admin, and the admin sets a new password for them in <strong>Settings → Users</strong>. No reinstall, and no data is lost.</li>
+              <li><strong>Admins should save a recovery code.</strong> A recovery code lets an admin reset a forgotten password without contacting support. You get one after your first password change, or when the app offers it after login. You can make a new one any time in <strong>Settings → Users → Recovery code</strong>, and the old code then stops working.</li>
+              <li><strong>Treat the recovery code like a key.</strong> It is shown only once. Copy it, save it as a .txt file or print it, and keep it somewhere safe away from the computer. Anyone with the code can reset that admin password. Only a scrambled (hashed) copy is stored in your data, so backups carry it.</li>
+              <li><strong>No recovery code? There is still a way back.</strong> On the login screen, Forgot password? shows an Installation ID. Send it to support, and they send back a one-time response code that lets you set a new password.</li>
+            </ul>
+            <p>If someone forgets their username instead, Forgot username? on the login screen can show it after they prove one detail they filled in themselves, such as the company email or phone, or their own password. After five wrong tries the screen makes you wait 1 minute, then 2 minutes, then 30 minutes, which slows down guessing. The <a href="forgot-password-invoiso.html" class="primary-text">forgot password guide</a> covers the full recovery flow.</p>
+
+            <h2>The end-of-day cash check</h2>
+            <p>Separate logins pay off most at closing time. Before the cashier leaves, the admin can compare the money in the drawer with what Invoiso says was received:</p>
+            <ol>
+              <li><strong>Open Reports → Collections and pick Today.</strong> It counts money on the day it was received, whatever the bill's date, so a payment today on last week's bill shows under today. The cards show Received, Refunds and Net received, with totals by method such as Cash, UPI and Bank Transfer.</li>
+              <li><strong>Count the cash drawer and check it against the Cash total.</strong> Check the UPI total against the payment app on your phone.</li>
+              <li><strong>Look at unpaid and partly paid bills.</strong> The invoice status report lists invoices as Paid, Partial or Unpaid, so you can see which credit sales the counter made today.</li>
+              <li><strong>If you run Cash Exchange Services,</strong> open Reports → Daily Report for the day's net Cash and UPI/Bank.</li>
+            </ol>
+            <figure class="blog-inline-figure">
+              <img src="../assets/images/screenshots/report_invoice_status.png" alt="Invoiso invoice status report showing paid, partial and unpaid invoices" />
+              <figcaption>The invoice status report shows which bills are paid, part paid or still unpaid at the end of the day.</figcaption>
+            </figure>
+
+            <p>One more closing habit matters when several people bill: wrong bills should be cancelled, not deleted. In Invoiso, <strong>⋮ → Cancel / Void</strong> on an invoice or receipt keeps it in the list marked Declined, keeps its number, and takes it out of reports and balances. Moving a bill to Trash only hides it and never changes stock. Train staff to use Cancel / Void, so your numbering has no gaps and the owner can always see what happened.</p>
+
+            <h2>Back up before you change users or settings</h2>
+            <p>Adding a user, changing an account type or turning on admin-only switches is routine, but it is still a good moment to take a backup. Go to <strong>Settings → Backup</strong>, create a backup file and save it somewhere other than the shop computer, such as a USB drive. Invoiso keeps each company's data in one local SQLite database, and the backup is a copy of it, so your invoices, customers, products and settings are all covered, along with the stored copy of your recovery code. You can restore it from the same screen without internet. See <a href="how-to-backup-restore-invoice-data.html" class="primary-text">how to back up and restore invoice data</a> for the full steps.</p>
+
+            <h2>Setup checklist for a small shop</h2>
+            <p>Here is the whole setup in order. It takes about fifteen minutes:</p>
+            <ol>
+              <li>Take a backup in Settings → Backup.</li>
+              <li>Log in as the admin and save your recovery code (Settings → Users → Recovery code) somewhere safe away from the computer.</li>
+              <li>In Settings → Users, add a separate staff login for each cashier and helper. Keep admin accounts to the owner and one trusted person.</li>
+              <li>Turn on Settings → Product Columns → Purchase Price: Admins Only.</li>
+              <li>Turn on Settings → Product Columns → Stock Editing: Admins Only, unless a staff member must edit stock every day.</li>
+              <li>Turn on Settings → Accessibility → Reports: Admins Only, and Purchase Bills &amp; Suppliers: Admins Only if you use purchase bills.</li>
+              <li>Log in once with a staff account and check that the hidden menus and columns really are hidden.</li>
+              <li>Show staff how to use Cancel / Void instead of Trash for wrong bills.</li>
+              <li>Make the end-of-day Collections check part of closing, and take a fresh backup at the end of the day.</li>
+            </ol>
+            <p>For the rest of the counter routine, from opening stock to closing cash, see the <a href="kirana-shop-billing-daily-guide.html" class="primary-text">kirana and small shop billing guide</a>.</p>
+
+
+            <h2>Frequently asked questions</h2>
+            <h3>Can Invoiso have more than one user login?</h3>
+            <p>Yes. Invoiso has admin and staff accounts. An admin manages system users in Settings → Users, so each cashier or helper can sign in with their own username and password on the same installation.</p>
+            <h3>Can I hide purchase price and profit from my cashier?</h3>
+            <p>Yes. In Settings → Product Columns, turn on Purchase Price: Admins Only. Staff can still see products, selling prices and available stock, but not the purchase price, cost, profit or stock value.</p>
+            <h3>Can I stop staff from changing stock or opening Reports?</h3>
+            <p>Yes. Turn on Settings → Product Columns → Stock Editing: Admins Only and Settings → Accessibility → Reports: Admins Only. Staff then cannot set or change stock quantities or import products from CSV, and the Reports menu is hidden from them. Invoices still update stock automatically.</p>
+            <h3>What happens if a staff member forgets their password?</h3>
+            <p>Staff users do not get a recovery code. They ask an admin, who sets a new password for them in Settings → Users. Admins can reset their own password with their saved recovery code, or by sending the Installation ID to support for a one-time response code.</p>
+            <div class="blog-article-cta">
+              <p>Give every staff member their own login with Invoiso, the free offline billing app. Try Invoiso's <a href="../free-gst-billing-software.html" class="primary-text">free GST billing software</a> or <a href="../download.html" class="primary-text">download the desktop app</a>.</p>
+            </div>
+          </article>
+          <aside class="blog-sidebar">
+            <div class="blog-sidebar-box">
+              <h2>Related reading</h2>
+              <a href="forgot-password-invoiso.html">Forgot Password in Invoiso: How Account Recovery Works</a>
+              <a href="how-to-backup-restore-invoice-data.html">Backup and Restore Invoice Data</a>
+              <a href="kirana-shop-billing-daily-guide.html">Kirana &amp; Small Shop Billing Guide: Daily Routine from Opening to Closing</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container mx-auto px-6 max-w-7xl site-footer-inner">
+      <div class="site-footer-bottom">
+        <p class="site-footer-copy">© <span id="year"></span> Invoiso. <a href="./" class="primary-text">Blog</a> · <a href="../download.html" class="primary-text">Download</a></p>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear(); window.addEventListener('scroll', function () { document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50); }); var hamburgerBtn = document.getElementById('hamburger-btn'); var mobileMenu = document.getElementById('mobile-menu'); hamburgerBtn.addEventListener('click', function () { var isOpen = !mobileMenu.classList.contains('hidden'); mobileMenu.classList.toggle('hidden'); hamburgerBtn.setAttribute('aria-expanded', String(!isOpen)); });</script>
+</body>
+</html>

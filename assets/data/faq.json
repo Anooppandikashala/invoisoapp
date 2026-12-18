@@ -1,6 +1,6 @@
 {
-  "version": 18,
-  "updated_at": "2026-12-04",
+  "version": 21,
+  "updated_at": "2026-12-18",
   "categories": [
     { "id": "general", "label": "General" },
     { "id": "data-privacy", "label": "Data & Privacy" },
@@ -181,8 +181,22 @@
       "id": "faq_forgot_password",
       "category": "technical",
       "question": "What do I do if I forgot my password?",
-      "answer": "Use the built-in self-service reset — no reinstalling and no losing your invoices, customers, or data. Click \"Forgot password?\" on the login screen, then copy the **Installation ID** shown there and send it to support. Support will send back a **one-time response code**; enter that code in the app and set a new password, and you're back in.",
-      "keywords": ["forgot password", "reset password", "login failed", "installation id", "one time code", "locked out", "admin admin"]
+      "answer": "Use the built-in reset — no reinstalling and no losing your invoices, customers, or data. Click \"Forgot password?\" on the login screen, then:\n\n- **Recovery code** (admins): enter your username and the recovery code you saved, then set a new password. A new recovery code is shown straight away — save it, the old one is used up.\n- **Ask support**: copy the **Installation ID** shown there and send it to support. Support sends back a **one-time response code**; enter it and set a new password.\n\nStaff users: ask your admin to set a new password in **Settings → Users**.",
+      "keywords": ["forgot password", "reset password", "login failed", "installation id", "one time code", "locked out", "admin admin", "recovery code"]
+    },
+    {
+      "id": "faq_forgot_username",
+      "category": "technical",
+      "question": "I forgot my username. How do I find it?",
+      "answer": "Click **\"Forgot username?\"** on the login screen (check the company selected there first), then prove one thing you filled in yourself:\n\n- the **company email** or **company phone** from Company Info — shows the admin username(s);\n- or **your password** — shows the username it belongs to.\n\nThe sample email and phone a new company starts with don't count. Remember none of them? Tap **\"Get a code from support\"**, send the **Installation ID** to support and enter the response code they send back. Tap **Use this username** to fill it in on the login screen.\n\nAfter 5 wrong tries you wait 1 minute, then 2 minutes, then 30 minutes.",
+      "keywords": ["forgot username", "lost username", "find username", "which username", "login name", "user name"]
+    },
+    {
+      "id": "faq_recovery_code",
+      "category": "technical",
+      "question": "What is a recovery code and how do I get one?",
+      "answer": "A recovery code lets an **admin** reset a forgotten password themselves, with no need to contact support. It looks like `K7QM-2XRP-9WDT-HF4C`.\n\n- You get one after your first password change, or when the app offers it after login (**Later** asks again in 7 days).\n- Make a new one any time in **Settings → Users → Recovery code** — the old code then stops working.\n- It is shown **only once**: **Copy**, **Save as .txt** or **Print** it, and keep it somewhere safe away from the computer. Anyone with the code can reset that password.\n\nOnly a scrambled (hashed) copy is stored, inside your data, so backups carry it. Staff users don't get one — an admin resets their password.",
+      "keywords": ["recovery code", "backup code", "reset code", "lost password", "save code", "print code"]
     },
     {
       "id": "faq_source",
@@ -281,6 +295,20 @@
       "question": "Can I save an invoice as a draft and finish it later?",
       "answer": "Yes. Click **Save Draft** at the bottom of the create screen. A draft:\n\n- has **no invoice number** yet — the header only previews the number it's likely to get,\n- **doesn't reduce stock**,\n- doesn't count in reports, balances or payments,\n- shows a **DRAFT** badge in the list,\n- can be checked with **PDF Preview** (the number shows as **DRAFT**), but can't be downloaded or printed until it's finalized.\n\nTo finish it, click **Edit** on the draft, make your changes and click **Finalize** (for example **Finalize Invoice**). That gives it the next number, reduces stock and records any payment chosen in the **Payment** section. If the draft is dated before today, Invoiso asks whether to keep that date or use today's, so numbers stay in date order.\n\nDrafts work the same way for receipts, quotations and credit/debit notes. A purchase bill draft doesn't add stock until you open it and click **Save Purchase Bill**.",
       "keywords": ["draft", "save draft", "finish later", "unfinished invoice", "finalize", "pending invoice"]
+    },
+    {
+      "id": "faq_collections",
+      "category": "features",
+      "question": "How do I see how much money I received today, including payments on old bills?",
+      "answer": "Open **Reports → Collections**. It counts money on the day it was **received**, whatever the bill's date — so a payment today on last week's bill shows under today.\n\n- Pick **Today**, **Last 30 days**, a **month**, or **Custom Range** (one day or up to 31 days); **×** clears the range.\n- Cards show **Received**, **Refunds**, **Net received** and the number of payments, plus totals by method (Cash, UPI, Bank Transfer…).\n- Click a day to see each payment: invoice, customer, receipt number and an orange **Bill date** tag when it paid an older bill.\n- **Export PDF** for the period.\n\nCredit-note settlements, customer credit and write-offs aren't money received, so they're left out. **Revenue → Collected** uses the same figures.",
+      "keywords": ["collections", "daily collection", "money received", "payment date", "cash received today", "old bill payment", "receipts by day"]
+    },
+    {
+      "id": "faq_write_off",
+      "category": "features",
+      "question": "A customer will never pay the balance. How do I write it off as bad debt?",
+      "answer": "Open the invoice's **Apply Payment** dialog and click **Write off**. Pick the date and add a reason (optional, e.g. *Shop closed*), then confirm. The whole remaining balance is closed:\n\n- The invoice shows **Written off** (nothing was paid) or **Partly written off** (part paid, rest written off) and drops out of outstanding, aging and the overdue / due-soon lists. It still counts under the **Paid** filter.\n- It is **not money received** — Collections, Revenue → Collected and the dashboard leave it out.\n- **Reports → Written Off** lists every write-off by write-off date, with the reason — export the PDF for your accountant.\n- The customer statement shows a **Written off** line.\n- Invoice PDFs and receipts still print the real **Balance Due** (and the UPI QR still asks for it) — a write-off is your own book entry, not a discount for the customer.\n\nIf the customer pays later, click the undo icon on the write-off row (**Cancel write-off**) to bring the balance back, then record the payment.",
+      "keywords": ["write off", "bad debt", "unrecoverable", "customer won't pay", "written off", "cancel write-off", "irrecoverable balance"]
     },
     {
       "id": "faq_cancel_invoice",
@@ -442,6 +470,34 @@
       "question": "How do I move a template licence to another computer?",
       "answer": "A licence works on **one computer** at a time.\n\n1. On the old computer: **Settings → Licences → Deactivate**.\n2. On the new computer: **Enter licence key** with the same key and email.\n\nIf the old computer is lost, deactivate it from your **Account** page on the Invoiso Templates website. Restoring a backup on a new computer brings the template file, but the licence must be activated again.",
       "keywords": ["move licence", "new computer", "deactivate", "transfer licence", "active elsewhere"]
+    },
+    {
+      "id": "faq_delivery_notes",
+      "category": "features",
+      "question": "How do I make a delivery note (delivery challan)?",
+      "answer": "Turn on **Settings → Accessibility → Delivery Notes / Challans**. A **Delivery Notes** menu appears.\n\n- **For a billed sale:** on the invoice row choose **Create Delivery Note**. The customer and lines are copied (you can change quantities for a part dispatch) and the note shows **Against Invoice #…**.\n- **Before billing:** create a note from the Delivery Notes screen, then **Convert to Invoice** when you bill.\n\nUse **Mark as Delivered** once the goods arrive, or **Cancel Delivery Note** (final). Delivery notes never change stock and are not counted in reports, the dashboard or GSTR-1.",
+      "keywords": ["delivery note", "delivery challan", "challan", "dispatch", "goods sent", "DC"]
+    },
+    {
+      "id": "faq_delivery_challan_gst",
+      "category": "india",
+      "question": "Does the delivery challan show the values GST asks for?",
+      "answer": "Yes. In **Invoice Settings → Titles & Layouts → Delivery note layout** pick:\n\n- **Simple challan (with values, GST)** — HSN, quantity, rate, taxable value, tax and total, as GST Rule 55 asks for a challan, plus a receiver's signature box.\n- **Simple challan (no prices)** — quantities only, for a packing slip.\n- **Same as invoice** — your normal invoice template, without bank or UPI payment details.\n\nThe title can be **Delivery Note** or **Delivery Challan** (default in the same panel, or per note).",
+      "keywords": ["rule 55", "delivery challan gst", "challan values", "taxable value", "without price", "packing slip"]
+    },
+    {
+      "id": "faq_quotation_title",
+      "category": "features",
+      "question": "Can a quotation print as Proforma Invoice or Estimate?",
+      "answer": "Yes. Choose **Quotation**, **Estimate** or **Proforma Invoice** in the title dropdown when you create the quotation. Set the default for new quotations in **Invoice Settings → Titles & Layouts**.",
+      "keywords": ["proforma", "proforma invoice", "estimate", "quotation title"]
+    },
+    {
+      "id": "faq_computer_generated",
+      "category": "features",
+      "question": "How do I remove \"This is a computer-generated invoice\" from my PDF?",
+      "answer": "Turn off **Invoice Settings → Branding → Computer-generated line**. It's on by default and prints the line in the page footer of every PDF (with the document's title, such as \"…tax invoice\" or \"…delivery challan\") and at the end of thermal receipts.\n\nStore templates that print the line in their own design follow the same switch after you update them from your account page.",
+      "keywords": ["computer generated", "computer-generated", "system generated", "footer line", "signature not required"]
     }
   ]
 }

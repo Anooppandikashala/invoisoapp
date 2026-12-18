@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="description" content="IGST vs CGST SGST on an invoice: how place of supply decides the tax, with worked rupee examples, B2C rules, common mistakes and how to fix them." />
+  <meta name="author" content="Anoop P" />
+  <meta name="robots" content="index, follow" />
+  <title>Place of Supply Explained: When to Charge CGST+SGST vs IGST on an Invoice | Invoiso Blog</title>
+  <link rel="canonical" href="https://invoiso.co.in/blog/igst-vs-cgst-sgst-place-of-supply.html" />
+  <meta name="theme-color" content="#06080f" />
+  <meta property="og:title" content="Place of Supply Explained: When to Charge CGST+SGST vs IGST on an Invoice" />
+  <meta property="og:description" content="Same state or different state? Learn how place of supply decides CGST+SGST or IGST, with worked invoice examples and the mistakes that cost refunds." />
+  <meta property="og:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://invoiso.co.in/blog/igst-vs-cgst-sgst-place-of-supply.html" />
+  <meta property="og:site_name" content="Invoiso" />
+  <meta property="article:published_time" content="2026-12-18T09:00:00+05:30" />
+  <meta property="article:modified_time" content="2026-12-18T09:00:00+05:30" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Place of Supply Explained: When to Charge CGST+SGST vs IGST on an Invoice | Invoiso Blog" />
+  <meta name="twitter:description" content="Same state or different state? Learn how place of supply decides CGST+SGST or IGST, with worked invoice examples and the mistakes that cost refunds." />
+  <meta name="twitter:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Place of Supply Explained: When to Charge CGST+SGST vs IGST on an Invoice","description":"IGST vs CGST SGST on an invoice: how place of supply decides the tax, with worked rupee examples, B2C rules, common mistakes and how to fix them.","image":"https://invoiso.co.in/assets/images/invoiso_banner.webp","datePublished":"2026-12-18T09:00:00+05:30","dateModified":"2026-12-18T09:00:00+05:30","author":{"@type":"Person","name":"Anoop P","url":"https://invoiso.co.in/about.html","sameAs":["https://github.com/Anooppandikashala"]},"publisher":{"@type":"Organization","name":"Invoiso","url":"https://invoiso.co.in/","logo":{"@type":"ImageObject","url":"https://invoiso.co.in/assets/images/apple-touch-icon.png","width":180,"height":180}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://invoiso.co.in/blog/igst-vs-cgst-sgst-place-of-supply.html"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://invoiso.co.in/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://invoiso.co.in/blog/"},{"@type":"ListItem","position":3,"name":"Place of Supply Explained: When to Charge CGST+SGST vs IGST on an Invoice","item":"https://invoiso.co.in/blog/igst-vs-cgst-sgst-place-of-supply.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I know whether to charge IGST or CGST plus SGST?","acceptedAnswer":{"@type":"Answer","text":"Compare the state of the supplier with the place of supply. If both are in the same state, the supply is intra-state and you charge CGST plus SGST, each at half the GST rate. If the place of supply is in a different state, the supply is inter-state and you charge IGST at the full rate."}},{"@type":"Question","name":"Does the total tax change between IGST and CGST plus SGST?","acceptedAnswer":{"@type":"Answer","text":"No. The total is the same. On a taxable value of Rs 10,000 at 18 percent, an intra-state invoice shows CGST Rs 900 and SGST Rs 900, while an inter-state invoice shows IGST Rs 1,800. Only the split, and the government that receives the tax, changes."}},{"@type":"Question","name":"What happens if I charged CGST plus SGST when IGST was due?","acceptedAnswer":{"@type":"Answer","text":"You must pay the correct tax, IGST, and claim a refund of the CGST and SGST you paid wrongly under Section 77 of the CGST Act and Section 19 of the IGST Act. No interest is charged on the correct tax in this situation. Time limits for the refund apply, so check the current CBIC notification or ask your CA."}},{"@type":"Question","name":"What is the place of supply for a walk-in customer without a GSTIN?","acceptedAnswer":{"@type":"Answer","text":"For goods handed over at your counter, the place of supply is normally your own location, so you charge CGST plus SGST. For goods delivered to the buyer in another state, it is where the delivery ends, so IGST applies. For services to an unregistered buyer, it is the address on record, or your location if there is no address."}}]}</script>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg" />
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" />
+  <link rel="stylesheet" href="../tailwind.css" />
+  <link rel="stylesheet" href="../style.min.css" />
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
+</head>
+<body class="font-sans blog-page">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="navbar fixed w-full z-50">
+    <nav class="nav-shell container mx-auto px-4 md:px-6 max-w-7xl" aria-label="Main navigation">
+      <a href="../" class="logo-link nav-brand" style="text-decoration:none;"><span class="nav-logo-mark"><img src="../assets/images/logo.svg" alt="Invoiso" aria-hidden="true" /></span><span class="nav-brand-text logo-text-accent">Invoiso</span></a>
+      <ul class="nav-links hidden md:flex"><li><a href="../">Home</a></li><li><a href="./" aria-current="page">Blog</a></li><li><a href="../faq.html">FAQ</a></li></ul>
+      <div class="nav-actions hidden md:flex"><a href="../invoice-maker.html" class="nav-btn">Try Online</a><a href="../download.html" class="nav-cta">Download</a></div>
+      <button class="mobile-menu-toggle md:hidden" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu"><svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg></button>
+    </nav>
+    <div class="mobile-menu hidden md:hidden" id="mobile-menu"><div class="mobile-menu-panel"><ul class="mob-nav-list"><li><a href="../" class="mob-nav-link">Home</a></li><li><a href="./" class="mob-nav-link mob-nav-active">Blog</a></li><li><a href="../download.html" class="mob-nav-link">Download</a></li></ul></div></div>
+  </header>
+  <main id="main-content" class="blog-nav-spacer">
+    <section class="blog-article-hero">
+      <div class="container mx-auto px-6 max-w-7xl"><a href="./" class="blog-back-link"><i class="fas fa-arrow-left" aria-hidden="true"></i>Back to blog</a>
+        <div class="blog-article-heading">
+          <div class="blog-kicker"><i class="fas fa-scale-balanced" aria-hidden="true"></i> GST &amp; Compliance</div>
+          <h1>Place of Supply Explained: When to Charge CGST+SGST vs IGST on an Invoice</h1>
+          <p>One field on your invoice decides whether you split GST into CGST and SGST or charge it all as IGST. Here is how place of supply works for goods and services, with worked rupee examples and the mistakes that lead to refunds and re-payment.</p>
+          <div class="blog-meta-row"><span><i class="fas fa-user" aria-hidden="true"></i><a href="../about.html" rel="author">Anoop P</a></span><span><i class="fas fa-calendar" aria-hidden="true"></i>December 2026</span><span><i class="fas fa-clock" aria-hidden="true"></i>11 min read</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="pb-20">
+      <div class="container mx-auto px-6 max-w-7xl">
+        <figure class="blog-article-cover"><img src="../assets/images/screenshots/create_new_invoice2.png" alt="Invoiso create invoice screen with customer details, items and tax settings" /></figure>
+        <div class="blog-article-layout">
+          <article class="blog-article">
+            <p>Every GST invoice in India carries a quiet decision: is this sale <strong>intra-state</strong> or <strong>inter-state</strong>? Get it right and the tax lands with the correct government, your buyer claims input tax credit without trouble, and your GSTR-1 matches theirs. Get it wrong and you may have to pay the tax again under the right head and then wait for a refund of the amount you paid wrongly.</p>
+            <p>The rule that decides it is called <strong>place of supply</strong>. This guide explains the IGST vs CGST SGST question in plain language: what the law says, how it applies to goods and to services, what changes for walk-in customers, and how to check an invoice before you send it. Every example uses round rupee figures so you can follow the arithmetic.</p>
+
+            <h2>The basic rule in one sentence</h2>
+            <p>Compare two places: the <strong>location of the supplier</strong> (your registered state) and the <strong>place of supply</strong>. If they are in the same state, the supply is intra-state and you charge <strong>CGST + SGST</strong>. If they are in different states, the supply is inter-state and you charge <strong>IGST</strong>.</p>
+            <p>This comes from Sections 7 and 8 of the Integrated Goods and Services Tax Act, 2017 (IGST Act). Section 7 defines inter-state supply and Section 8 defines intra-state supply. Note what the rule does <em>not</em> look at: the buyer's billing address alone, the state printed in the buyer's GSTIN alone, or the place where payment is made. Those are clues, but the test is always the place of supply as worked out under the Act.</p>
+            <p>In Union Territories without a legislature, such as Chandigarh or Ladakh, UTGST takes the place of SGST, but the same logic applies.</p>
+
+            <h2>What the tax split looks like</h2>
+            <p>The total GST does not change. Only the split changes, and with it the government that finally receives the money. CGST goes to the Centre, SGST to your state, and IGST is collected by the Centre and later settled with the consuming state.</p>
+            <table>
+              <thead>
+                <tr><th>Taxable value</th><th>GST rate</th><th>Intra-state (CGST + SGST)</th><th>Inter-state (IGST)</th><th>Invoice total</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>₹10,000</td><td>18%</td><td>CGST ₹900 + SGST ₹900</td><td>IGST ₹1,800</td><td>₹11,800</td></tr>
+                <tr><td>₹10,000</td><td>5%</td><td>CGST ₹250 + SGST ₹250</td><td>IGST ₹500</td><td>₹10,500</td></tr>
+                <tr><td>₹42,500</td><td>18%</td><td>CGST ₹3,825 + SGST ₹3,825</td><td>IGST ₹7,650</td><td>₹50,150</td></tr>
+              </tbody>
+            </table>
+            <p>Because the buyer pays the same total either way, many small sellers assume the choice does not matter. It does. The tax heads are separate ledgers on the GST portal, and money paid under the wrong head cannot simply be moved across. For current rate slabs, see our note on <a href="gst-2-0-new-tax-slabs-invoicing.html" class="primary-text">GST 2.0 tax slabs and invoicing</a>.</p>
+
+            <h2>Place of supply for goods (Section 10, IGST Act)</h2>
+            <p>For goods moving within India, Section 10 of the IGST Act gives a short list of rules. The ones a small business meets most often are these:</p>
+            <ul>
+              <li><strong>Goods that are moved:</strong> the place of supply is where the movement ends for delivery to the buyer. If you ship from Kochi to a buyer in Coimbatore, the place of supply is Tamil Nadu.</li>
+              <li><strong>Bill-to, ship-to:</strong> when you deliver goods to a third person on the instructions of your buyer, the place of supply is the principal place of business of the buyer who gave the instruction, under Section 10(1)(b). The ship-to address does not decide it.</li>
+              <li><strong>Counter sales:</strong> when the buyer takes delivery at your premises, delivery happens in your state, so the place of supply is your state. A customer from Karnataka who buys at your shop counter in Kerala is generally treated as an intra-state sale for you.</li>
+              <li><strong>Goods not moved at all:</strong> under Section 10(1)(c), the place of supply is the location of the goods at the time of delivery, for example a machine sold while it stays in the buyer's factory.</li>
+              <li><strong>Goods assembled or installed at site:</strong> the place of supply is where they are installed.</li>
+            </ul>
+            <h3>Worked example: three sales from one Kerala shop</h3>
+            <p>A furniture shop registered in Kerala (state code 32) sells a ₹20,000 table, taxed at 18%.</p>
+            <ol>
+              <li><strong>Buyer from Bengaluru picks it up at the shop.</strong> The buyer takes delivery at the counter in Kerala. Intra-state: CGST ₹1,800 + SGST ₹1,800.</li>
+              <li><strong>Shop ships it to the same buyer in Bengaluru.</strong> Movement ends in Karnataka. Inter-state: IGST ₹3,600.</li>
+              <li><strong>A Kochi company orders it and asks the shop to deliver it to its branch in Chennai.</strong> Bill-to, ship-to: the place of supply is the Kochi buyer's principal place of business, Kerala. Intra-state: CGST ₹1,800 + SGST ₹1,800.</li>
+            </ol>
+            <p>The same table, the same price, and three different answers. This is why place of supply belongs on each invoice and not in a fixed setting.</p>
+
+            <h2>Place of supply for services (Section 12, IGST Act)</h2>
+            <p>Services do not move on a truck, so Section 12 of the IGST Act uses different tests when both supplier and recipient are in India. The general rule in Section 12(2) is:</p>
+            <ul>
+              <li><strong>Registered recipient:</strong> the place of supply is the location of the recipient. A Kerala web designer billing a GST-registered client in Pune charges IGST.</li>
+              <li><strong>Unregistered recipient:</strong> the place of supply is the address of the recipient on record, if there is one. If there is no address on record, it is the location of the supplier.</li>
+            </ul>
+            <p>Section 12 then has specific rules that override the general one. A few you are likely to meet:</p>
+            <ul>
+              <li>Services related to <strong>immovable property</strong>, such as repairs, interior work or hotel stays: where the property is located.</li>
+              <li><strong>Restaurant, catering, beauty and fitness</strong> services: where the service is actually performed.</li>
+              <li><strong>Training</strong> to a registered business: the recipient's location; to an unregistered person, where the training is held.</li>
+              <li><strong>Admission to events</strong>: where the event is held.</li>
+            </ul>
+            <p>Services to buyers outside India follow Section 13 instead and are generally treated as exports. If you bill foreign clients, our guide to <a href="export-invoice-multi-currency-billing.html" class="primary-text">export invoices and multi-currency billing</a> covers that side.</p>
+
+            <h2>B2C and unregistered buyers</h2>
+            <p>A common belief is that walk-in customers always get CGST + SGST. That is true only when the goods are handed over in your state. Once you courier goods to a consumer in another state, the movement ends there, and the sale is inter-state even though the buyer has no GSTIN.</p>
+            <p>This matters most for online sellers and shops that ship orders. Three points to keep in mind:</p>
+            <ul>
+              <li>For an inter-state sale, the invoice must show the <strong>place of supply with the name of the state</strong>. Rule 46 of the CGST Rules lists this among the required invoice fields.</li>
+              <li>Inter-state sales to unregistered buyers are reported state-wise in your returns. GSTR-1 has separate sections for B2C sales, and GSTR-3B Table 3.2 asks for inter-state supplies to unregistered persons by state.</li>
+              <li>For larger B2C invoices, more buyer details such as name, address and state are required. The value limits have changed over time, so check the current CBIC notification rather than relying on an old figure.</li>
+            </ul>
+            <p>If you are not sure which document to issue in the first place, read <a href="gst-invoice-vs-bill-of-supply.html" class="primary-text">GST invoice vs bill of supply</a>.</p>
+
+            <h2>A worked invoice, line by line</h2>
+            <p>Here is how an inter-state invoice from a Kerala stationery wholesaler to a registered retailer in Tamil Nadu should read.</p>
+            <table>
+              <thead>
+                <tr><th>Field</th><th>What it shows</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Supplier GSTIN</td><td>Starts with 32 (Kerala)</td></tr>
+                <tr><td>Recipient GSTIN</td><td>Starts with 33 (Tamil Nadu)</td></tr>
+                <tr><td>Place of Supply</td><td>33-Tamil Nadu</td></tr>
+                <tr><td>Line 1</td><td>A4 paper, HSN 4802, 100 reams at ₹250 = ₹25,000, IGST 18% = ₹4,500</td></tr>
+                <tr><td>Line 2</td><td>Notebooks, HSN 4820, 200 at ₹50 = ₹10,000, IGST 18% = ₹1,800</td></tr>
+                <tr><td>Taxable value</td><td>₹35,000</td></tr>
+                <tr><td>IGST</td><td>₹6,300</td></tr>
+                <tr><td>Invoice total</td><td>₹41,300</td></tr>
+              </tbody>
+            </table>
+            <p>If the same order went to a retailer in Thrissur, the place of supply would read 32-Kerala and the tax lines would become CGST ₹3,150 and SGST ₹3,150, still ₹6,300 in total. HSN codes are a separate requirement; see the <a href="6-digit-hsn-code-mandate.html" class="primary-text">6-digit HSN code mandate</a> for how many digits you need.</p>
+
+            <h2>Common mistakes and how to fix them</h2>
+            <h3>1. Wrong state on the customer record</h3>
+            <p>The first two digits of a GSTIN are the state code: 27 is Maharashtra, 29 Karnataka, 32 Kerala, 33 Tamil Nadu, 07 Delhi. A typo in the GSTIN, or a customer record saved with the wrong state, sends every later invoice to the wrong tax head. Check the state code each time you add a new business customer.</p>
+            <h3>2. Using the billing address for bill-to, ship-to</h3>
+            <p>Sellers often look at the delivery address and charge IGST when the goods cross a border, even though the buyer who ordered them is in the seller's own state. Under Section 10(1)(b), the buyer's location decides. Read the order carefully when the bill-to and ship-to parties differ.</p>
+            <h3>3. Treating every walk-in buyer as local</h3>
+            <p>Counter sales are intra-state, but shipped orders to other states are not, even for consumers. Look at where the goods are delivered.</p>
+            <h3>4. Charging the wrong head and then trying to adjust</h3>
+            <p>If you charged CGST + SGST on what was really an inter-state supply, or IGST on an intra-state one, you cannot just move the money between ledgers. Section 77 of the CGST Act and Section 19 of the IGST Act set out the fix: pay the tax under the correct head, then claim a refund of the tax paid under the wrong head. No interest is charged on the correct tax in this situation. The buyer may also need to reverse and re-claim credit. Refunds have time limits, so check the current CBIC notification or talk to your CA before acting.</p>
+            <p>When you catch the error before filing, the cleaner path is usually to correct the invoice in your records or issue a credit note and a fresh invoice. Our guide to <a href="credit-note-vs-debit-note-gst.html" class="primary-text">credit notes and debit notes</a> walks through that.</p>
+
+            <h2>How Invoiso picks CGST + SGST or IGST</h2>
+            <p>Invoiso is a free, open-source and offline billing app for Indian small businesses. With <strong>Invoice Settings → Enable GST</strong> turned on, each invoice has a <strong>Place of Supply</strong> field under <strong>Tax settings</strong> in the invoice form.</p>
+            <ol>
+              <li>A new invoice starts with your company's state, taken from your GSTIN.</li>
+              <li>When you pick a customer, Place of Supply switches to that customer's <strong>State</strong>, which you set in the customer form or which is taken from their GSTIN.</li>
+              <li>If the place of supply differs from your company's state, <strong>Inter-state</strong> turns on and the invoice shows <strong>IGST</strong>. Otherwise it shows <strong>CGST + SGST</strong>.</li>
+              <li>You can change both by hand, which is what you need for counter sales to out-of-state visitors or bill-to, ship-to orders.</li>
+            </ol>
+            <figure class="blog-inline-figure"><img src="../assets/images/screenshots/edit_customer.png" alt="Invoiso edit customer dialog with name, email, phone, GSTIN and address fields" /><figcaption>The customer form holds the GSTIN, which is where Invoiso can take the customer's state from.</figcaption></figure>
+            <p>The PDF prints the place of supply in the form <strong>Place of Supply: 32-Kerala</strong>, as GST invoices require for inter-state sales. There is also a <strong>Reverse charge</strong> switch on the invoice for the few notified supplies where the buyer pays the tax.</p>
+            <figure class="blog-inline-figure"><img src="../assets/images/screenshots/invoice_pdf_view.png" alt="Invoice PDF preview in Invoiso" /><figcaption>Check the place of supply and tax lines on the PDF before you send it.</figcaption></figure>
+            <p>At return time, <strong>Reports → Tax → GSTR-1</strong> builds the Excel file for the GST Offline Tool. Its preview has a <strong>Not included</strong> list, and an invoice with a missing place of supply shows up there, so you can fix it before filing. <strong>Reports → Tax → GSTR-3B</strong> shows Table 3.2, inter-state sales to unregistered buyers by state. For the full invoice workflow, see <a href="how-to-create-gst-invoice.html" class="primary-text">how to create a GST invoice</a>.</p>
+
+            <h2>Quick checklist before you send an invoice</h2>
+            <ul>
+              <li>Is your own GSTIN and state correct in company settings?</li>
+              <li>Does the customer's state match the first two digits of their GSTIN?</li>
+              <li>Were the goods handed over at your premises or shipped? If shipped, where does delivery end?</li>
+              <li>Is this a bill-to, ship-to order? If so, use the ordering buyer's location.</li>
+              <li>For services, does a specific Section 12 rule apply, such as property or events?</li>
+              <li>Does the PDF print the place of supply with the state name?</li>
+              <li>Do the tax lines show IGST for inter-state and CGST + SGST for intra-state?</li>
+            </ul>
+
+            <h2>Frequently asked questions</h2>
+            <h3>How do I know whether to charge IGST or CGST plus SGST?</h3>
+            <p>Compare the state of the supplier with the place of supply. If both are in the same state, the supply is intra-state and you charge CGST plus SGST, each at half the GST rate. If the place of supply is in a different state, the supply is inter-state and you charge IGST at the full rate.</p>
+            <h3>Does the total tax change between IGST and CGST plus SGST?</h3>
+            <p>No. The total is the same. On a taxable value of Rs 10,000 at 18 percent, an intra-state invoice shows CGST Rs 900 and SGST Rs 900, while an inter-state invoice shows IGST Rs 1,800. Only the split, and the government that receives the tax, changes.</p>
+            <h3>What happens if I charged CGST plus SGST when IGST was due?</h3>
+            <p>You must pay the correct tax, IGST, and claim a refund of the CGST and SGST you paid wrongly under Section 77 of the CGST Act and Section 19 of the IGST Act. No interest is charged on the correct tax in this situation. Time limits for the refund apply, so check the current CBIC notification or ask your CA.</p>
+            <h3>What is the place of supply for a walk-in customer without a GSTIN?</h3>
+            <p>For goods handed over at your counter, the place of supply is normally your own location, so you charge CGST plus SGST. For goods delivered to the buyer in another state, it is where the delivery ends, so IGST applies. For services to an unregistered buyer, it is the address on record, or your location if there is no address.</p>
+            <div class="blog-article-cta">
+              <p>Let the place of supply pick the right tax for you. Try Invoiso as <a href="../free-gst-billing-software.html" class="primary-text">free GST billing software</a> or <a href="../download.html" class="primary-text">download the desktop app</a>.</p>
+            </div>
+          </article>
+          <aside class="blog-sidebar">
+            <div class="blog-sidebar-box">
+              <h2>Related reading</h2>
+              <a href="how-to-create-gst-invoice.html">How to Create a GST Invoice</a>
+              <a href="gst-invoice-vs-bill-of-supply.html">GST Invoice vs Bill of Supply</a>
+              <a href="delivery-challan-format-gst.html">Delivery Challan Under GST: Format and Rule 55</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container mx-auto px-6 max-w-7xl site-footer-inner">
+      <div class="site-footer-bottom">
+        <p class="site-footer-copy">© <span id="year"></span> Invoiso. <a href="./" class="primary-text">Blog</a> · <a href="../download.html" class="primary-text">Download</a></p>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear(); window.addEventListener('scroll', function () { document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50); }); var hamburgerBtn = document.getElementById('hamburger-btn'); var mobileMenu = document.getElementById('mobile-menu'); hamburgerBtn.addEventListener('click', function () { var isOpen = !mobileMenu.classList.contains('hidden'); mobileMenu.classList.toggle('hidden'); hamburgerBtn.setAttribute('aria-expanded', String(!isOpen)); });</script>
+</body>
+</html>

@@ -360,4 +360,39 @@
     <priority>0.7</priority>
   </url>
 
+  <url>
+    <loc>https://invoiso.co.in/blog/invoiso-templates-marketplace.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://invoiso.co.in/blog/billing-software-multiple-users-staff-login.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://invoiso.co.in/blog/kirana-shop-billing-daily-guide.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://invoiso.co.in/blog/igst-vs-cgst-sgst-place-of-supply.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://invoiso.co.in/blog/delivery-challan-format-gst.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
 </urlset>

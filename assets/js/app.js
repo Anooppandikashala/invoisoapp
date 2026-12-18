@@ -170,6 +170,24 @@ var testimonials = [
     text: 'Nice Working',
     stars: 5,
   },
+  {
+    name: 'Arun Sarkar',
+    location: '',
+    text: 'A wonderful software for small shop. Thank you for your generous offer for a user friendly Free Software.',
+    stars: 5,
+  },
+  {
+    name: 'vishal kushwaha',
+    location: '',
+    text: '............',
+    stars: 5,
+  },
+  {
+    name: 'vignesh',
+    location: '',
+    text: 'i will get  lag to use and add the user loing limit control to casher , stock entry , accont now it will make only user not have any controls pls  add it i will loved to use',
+    stars: 5,
+  },
   // {
   //   name: '',
   //   location: '',
