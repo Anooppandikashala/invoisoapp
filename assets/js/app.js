@@ -188,6 +188,12 @@ var testimonials = [
     text: 'i will get  lag to use and add the user loing limit control to casher , stock entry , accont now it will make only user not have any controls pls  add it i will loved to use',
     stars: 5,
   },
+  {
+    name: 'Mechart',
+    location: 'Kerala, India',
+    text: 'Excellent Invoice Software! A very user-friendly and efficient invoicing software. Easy to use, with a clean interface and all the essential features needed for smooth billing and invoice management. Saves time, simplifies daily business operations, and makes professional invoice generation effortless. Highly recommended for businesses looking for a reliable and hassle-free billing solution! 👍',
+    stars: 5,
+  },
   // {
   //   name: '',
   //   location: '',
