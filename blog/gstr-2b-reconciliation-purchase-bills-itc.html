@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="description" content="GSTR-2B reconciliation in plain steps: match purchase bills, fix missing or wrong invoices, and claim the right ITC, with a worked mismatch table." />
+  <meta name="author" content="Anoop P" />
+  <meta name="robots" content="index, follow" />
+  <title>How to Match Purchase Bills with GSTR-2B and Claim the Right ITC | Invoiso Blog</title>
+  <link rel="canonical" href="https://invoiso.co.in/blog/gstr-2b-reconciliation-purchase-bills-itc.html" />
+  <meta name="theme-color" content="#06080f" />
+  <meta property="og:title" content="How to Match Purchase Bills with GSTR-2B and Claim the Right ITC" />
+  <meta property="og:description" content="Match your purchase bills with GSTR-2B by hand or in a spreadsheet. A worked table shows what to do with matched, missing and wrong invoices before GSTR-3B." />
+  <meta property="og:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://invoiso.co.in/blog/gstr-2b-reconciliation-purchase-bills-itc.html" />
+  <meta property="og:site_name" content="Invoiso" />
+  <meta property="article:published_time" content="2026-12-23T23:30:00+05:30" />
+  <meta property="article:modified_time" content="2026-12-23T23:30:00+05:30" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Match Purchase Bills with GSTR-2B and Claim the Right ITC | Invoiso Blog" />
+  <meta name="twitter:description" content="Match your purchase bills with GSTR-2B by hand or in a spreadsheet. A worked table shows what to do with matched, missing and wrong invoices before GSTR-3B." />
+  <meta name="twitter:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How to Match Purchase Bills with GSTR-2B and Claim the Right ITC","description":"GSTR-2B reconciliation in plain steps: match purchase bills, fix missing or wrong invoices, and claim the right ITC, with a worked mismatch table.","image":"https://invoiso.co.in/assets/images/invoiso_banner.webp","datePublished":"2026-12-23T23:30:00+05:30","dateModified":"2026-12-23T23:30:00+05:30","author":{"@type":"Person","name":"Anoop P","url":"https://invoiso.co.in/about.html","sameAs":["https://github.com/Anooppandikashala"]},"publisher":{"@type":"Organization","name":"Invoiso","url":"https://invoiso.co.in/","logo":{"@type":"ImageObject","url":"https://invoiso.co.in/assets/images/apple-touch-icon.png","width":180,"height":180}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://invoiso.co.in/blog/gstr-2b-reconciliation-purchase-bills-itc.html"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://invoiso.co.in/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://invoiso.co.in/blog/"},{"@type":"ListItem","position":3,"name":"How to Match Purchase Bills with GSTR-2B and Claim the Right ITC","item":"https://invoiso.co.in/blog/gstr-2b-reconciliation-purchase-bills-itc.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I claim ITC if the invoice is not in GSTR-2B?","acceptedAnswer":{"@type":"Answer","text":"Generally no. Section 16(2)(aa) of the CGST Act requires the supplier to have reported the invoice and its details to have been communicated to you. Keep the bill on a pending list, ask the supplier to report it, and claim the credit in the period when it appears, within the Section 16(4) time limit."}},{"@type":"Question","name":"Is GSTR-3B ITC locked from July 2026?","acceptedAnswer":{"@type":"Answer","text":"We found no GSTN advisory or CBIC notification that locked ITC from July 2026. The note on the GST Council's October 2026 proposal says taxpayers can currently edit auto-populated ITC in GSTR-3B before filing. A tighter system is proposed from the April 2027 return, so check the portal before you file."}},{"@type":"Question","name":"Is it mandatory to take action in the Invoice Management System?","acceptedAnswer":{"@type":"Answer","text":"GSTN says you need to act only to reject a record or keep it pending. A record with no action is treated as accepted when GSTR-2B is generated. If you change anything after the draft GSTR-2B is generated on the 14th, you must recompute GSTR-2B before filing GSTR-3B."}},{"@type":"Question","name":"Does Invoiso match purchase bills with GSTR-2B automatically?","acceptedAnswer":{"@type":"Answer","text":"No. Invoiso is an offline app and does not connect to the GST portal, download GSTR-2B or match it. It keeps your purchase bills and exports a purchase register. You download GSTR-2B from the portal yourself and compare the two by hand or in a spreadsheet."}}]}</script>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg" />
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" />
+  <link rel="stylesheet" href="../tailwind.css" />
+  <link rel="stylesheet" href="../style.min.css" />
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
+</head>
+<body class="font-sans blog-page">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="navbar fixed w-full z-50">
+    <nav class="nav-shell container mx-auto px-4 md:px-6 max-w-7xl" aria-label="Main navigation">
+      <a href="../" class="logo-link nav-brand" style="text-decoration:none;"><span class="nav-logo-mark"><img src="../assets/images/logo.svg" alt="Invoiso" aria-hidden="true" /></span><span class="nav-brand-text logo-text-accent">Invoiso</span></a>
+      <ul class="nav-links hidden md:flex"><li><a href="../">Home</a></li><li><a href="./" aria-current="page">Blog</a></li><li><a href="../faq.html">FAQ</a></li></ul>
+      <div class="nav-actions hidden md:flex"><a href="../invoice-maker.html" class="nav-btn">Try Online</a><a href="../download.html" class="nav-cta">Download</a></div>
+      <button class="mobile-menu-toggle md:hidden" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu"><svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg></button>
+    </nav>
+    <div class="mobile-menu hidden md:hidden" id="mobile-menu"><div class="mobile-menu-panel"><ul class="mob-nav-list"><li><a href="../" class="mob-nav-link">Home</a></li><li><a href="./" class="mob-nav-link mob-nav-active">Blog</a></li><li><a href="../download.html" class="mob-nav-link">Download</a></li></ul></div></div>
+  </header>
+  <main id="main-content" class="blog-nav-spacer">
+    <section class="blog-article-hero">
+      <div class="container mx-auto px-6 max-w-7xl"><a href="./" class="blog-back-link"><i class="fas fa-arrow-left" aria-hidden="true"></i>Back to blog</a>
+        <div class="blog-article-heading">
+          <div class="blog-kicker"><i class="fas fa-scale-balanced" aria-hidden="true"></i> GST &amp; Compliance</div>
+          <h1>How to Match Purchase Bills with GSTR-2B and Claim the Right ITC</h1>
+          <p>Put your purchase register next to GSTR-2B, sort every bill into one of five groups, and claim only what both the law and your bills support. The method below comes with a worked table and a monthly routine.</p>
+          <div class="blog-meta-row"><span><i class="fas fa-user" aria-hidden="true"></i><a href="../about.html" rel="author">Anoop P</a></span><span><i class="fas fa-calendar" aria-hidden="true"></i>December 2026</span><span><i class="fas fa-clock" aria-hidden="true"></i>10 min read</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="pb-20">
+      <div class="container mx-auto px-6 max-w-7xl">
+        <figure class="blog-article-cover"><img src="../assets/images/screenshots/report_screen_with_multiple_types.png" alt="Invoiso Reports screen showing the revenue report, with a list of report types including Tax on the left and an Export CSV button" /></figure>
+        <div class="blog-article-layout">
+          <article class="blog-article">
+            <p><strong>GSTR-2B reconciliation</strong> means comparing the purchase bills in your books with the invoices your suppliers reported to the GST portal. Download GSTR-2B for the month, place it beside your purchase register, and match each bill by supplier GSTIN, invoice number, date, taxable value and tax. Claim input tax credit (ITC) on bills that match and meet the other legal conditions. Hold the rest until fixed.</p>
+            <p>A bill in your file is not enough to claim credit, and a line in GSTR-2B is not enough either. You need both.</p>
+
+            <h2>What the law asks for before you claim ITC</h2>
+            <p>Section 16(2) of the CGST Act lists the conditions. In plain words, you need all of these:</p>
+            <ul>
+              <li><strong>A valid document.</strong> You hold the tax invoice or debit note.</li>
+              <li><strong>The supplier has reported it.</strong> Clause (aa), in force since 1 January 2022, says the supplier must have furnished the invoice in the statement of outward supplies and its details must have been communicated to you. GSTR-2B is where you see this.</li>
+              <li><strong>The credit is not restricted</strong> in the statement communicated to you.</li>
+              <li><strong>You have received the goods or services.</strong> If goods come in lots, credit is available on receiving the last lot.</li>
+              <li><strong>The tax has actually been paid</strong> to the Government by the supplier.</li>
+              <li><strong>You have filed your own return.</strong></li>
+            </ul>
+            <p>The purchase must also be for business, and not blocked under Section 17(5). So a bill can match perfectly and still give no ITC. You can read the wording in this <a href="https://www.cggst.com/uploads/document/1756722740-section-16.pdf" class="primary-text" target="_blank" rel="noopener">annotated copy of Section 16</a>.</p>
+
+            <h2>What GSTR-2B shows, and what it leaves out</h2>
+            <p>GSTR-2B is a read-only statement. The portal builds it from what your suppliers file in GSTR-1, GSTR-1A and the Invoice Furnishing Facility (IFF), plus a few other sources. A draft is generated on the 14th of the following month. If you file quarterly under QRMP, your GSTR-2B is quarterly too. The next GSTR-2B is not generated until you have filed GSTR-3B for the previous period.</p>
+            <p>You can download it in Excel from <strong>Services &gt; Returns &gt; Returns Dashboard</strong>. The <a href="https://tutorial.gst.gov.in/userguide/returns/FAQ_gstr2b.htm" class="primary-text" target="_blank" rel="noopener">GST portal FAQ</a> tells taxpayers to reconcile it with their own books.</p>
+            <p>Check two things first:</p>
+            <ul>
+              <li><strong>ITC not available.</strong> GSTR-2B has a separate part for credit you cannot take, for example because of place of supply rules or the time limit. Do not add it to your claim.</li>
+              <li><strong>Reverse charge.</strong> Bills reported by registered suppliers under reverse charge sit in their own section. Purchases from unregistered suppliers do not come through a supplier's GSTR-1 at all. See our guide to the <a href="reverse-charge-invoice-format-rcm.html" class="primary-text">reverse charge invoice format</a> and keep these out of the normal match.</li>
+            </ul>
+
+            <h2>How to do the match in a spreadsheet</h2>
+            <ol>
+              <li><strong>Export your purchase register</strong> for the month. In Invoiso, save it as CSV.</li>
+              <li><strong>Download GSTR-2B</strong> in Excel from the GST portal for the same period.</li>
+              <li><strong>Put both lists in one workbook,</strong> on two sheets. Bring the columns into the same order: supplier GSTIN, invoice number, date, taxable value, IGST, CGST and SGST. Take any missing detail from the bill.</li>
+              <li><strong>Clean the invoice numbers.</strong> Suppliers may report INV/045 while you typed INV-45. Make the style consistent, but keep the original in another column.</li>
+              <li><strong>Create a matching key</strong> from GSTIN and invoice number, for example <code>=A2&amp;"|"&amp;B2</code>.</li>
+              <li><strong>Look up each key</strong> in the other sheet with XLOOKUP, VLOOKUP or COUNTIF. Do it both ways: one finds bills missing in GSTR-2B, the other finds bills missing in your books.</li>
+              <li><strong>Compare the amounts</strong> where the key is found. Agree with your accountant what counts as rounding.</li>
+            </ol>
+
+
+            <h2>Worked example: five bills, five results</h2>
+            <p>Suppose a shop checks its November 2026 purchases. All items are taxed at 18%, and all goods have arrived. The figures are examples.</p>
+            <table>
+              <thead>
+                <tr><th>Result</th><th>Bill</th><th>ITC in books</th><th>ITC in GSTR-2B</th><th>What to do</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Matched</td><td>A: taxable ₹50,000</td><td>₹9,000</td><td>₹9,000</td><td>Claim ₹9,000 if the other Section 16 conditions are met.</td></tr>
+                <tr><td>Missing in GSTR-2B</td><td>B: taxable ₹20,000</td><td>₹3,600</td><td>Nil</td><td>Do not claim yet. Ask the supplier when it was, or will be, reported. Carry it to next month's list.</td></tr>
+                <tr><td>Missing in books</td><td>C: taxable ₹8,000</td><td>Nil</td><td>₹1,440</td><td>Look for the bill and goods. If the purchase is yours, enter it and then claim. If not, reject the record in IMS. If you are still checking, keep it pending.</td></tr>
+                <tr><td>Wrong value</td><td>D: books ₹30,000, GSTR-2B ₹25,000</td><td>₹5,400</td><td>₹4,500</td><td>Check the paper bill first. If your entry is right, ask the supplier to correct the report. Do not claim the extra ₹900 now.</td></tr>
+                <tr><td>Wrong GSTIN</td><td>E: taxable ₹10,000</td><td>₹1,800</td><td>Nil</td><td>The supplier reported it against another GSTIN. Ask them to amend it. Claim after it appears against yours.</td></tr>
+              </tbody>
+            </table>
+            <p>ITC in the books is ₹9,000 + ₹3,600 + ₹5,400 + ₹1,800 = <strong>₹19,800</strong>. GSTR-2B shows ₹9,000 + ₹1,440 + ₹4,500 = <strong>₹14,940</strong>.</p>
+            <p>Now reconcile them: ₹19,800 less ₹3,600 (B), less ₹900 (D), less ₹1,800 (E), plus ₹1,440 (C) = ₹14,940.</p>
+            <p>Say bill C cannot be found by the filing date. The shop keeps it pending in the Invoice Management System and recomputes GSTR-2B. A cautious claim for the month is ₹9,000 for A and ₹4,500 for D, a total of <strong>₹13,500</strong>. The shop follows up on the other ₹6,300 in its books (₹3,600 + ₹900 + ₹1,800). Ask your accountant how to treat a part-reported bill such as D, since the invoice you hold and the supplier's report do not yet agree.</p>
+
+            <h2>How to fix each type of mismatch</h2>
+            <h3>Bill missing in GSTR-2B</h3>
+            <p>The supplier may have filed late, forgotten the bill, or treated you as an unregistered customer. A supplier who files quarterly may also show up later than you expect. Send the invoice number, date, value and your GSTIN, and ask in which month it was reported.</p>
+            <h3>Bill missing in your books</h3>
+            <p>The bill may still be in an email or a delivery bag. If you do not know the supplier, do not claim the credit just because it appears.</p>
+            <h3>Wrong value or tax</h3>
+            <p>If you typed the bill wrongly, correct your books. If the supplier reported it wrongly, they must correct their return. If GSTR-2B is <em>higher</em> than the bill, claim only what the bill supports. If the price really changed after billing, the supplier should issue a <a href="credit-note-vs-debit-note-gst.html" class="primary-text">credit note or debit note</a>.</p>
+            <h3>Wrong GSTIN</h3>
+            <p>First check that the bill carries your correct GSTIN. According to the <a href="https://tutorial.gst.gov.in/userguide/returns/FAQs_Creation_of_Outward_Supplies_Return_in_GSTR-1A.htm" class="primary-text" target="_blank" rel="noopener">GSTR-1A FAQ on the GST portal</a>, a recipient's GSTIN cannot be corrected through GSTR-1A. The supplier has to amend it in a later GSTR-1, so expect the credit later.</p>
+            <h3>Wrong type of tax</h3>
+            <p>If one side shows IGST and the other CGST and SGST, check the <a href="igst-vs-cgst-sgst-place-of-supply.html" class="primary-text">place of supply</a> first.</p>
+            <figure class="blog-inline-figure"><img src="../assets/images/screenshots/Company_settings_page.png" alt="Invoiso Company Information settings with fields for company name, GSTIN, PAN, phone, email and address" loading="lazy" /><figcaption>Your GSTIN is stored in Company Information in Invoiso. Copy it from your registration certificate and send suppliers the same number in writing.</figcaption></figure>
+
+            <h2>Is the Invoice Management System mandatory?</h2>
+            <p>Articles disagree on this. The Invoice Management System (IMS) lets you accept, reject or keep pending the invoices suppliers report. In its <a href="https://tutorial.gst.gov.in/downloads/news/revised_advisory_on_ims.pdf" class="primary-text" target="_blank" rel="noopener">advisory on IMS</a>, GSTN says a record with no action is <strong>deemed accepted</strong> when GSTR-2B is generated, and you need to step in only to reject a record or keep it pending.</p>
+            <p>So you do not have to click Accept on every bill. But silence has a result: a wrong invoice you ignore flows into your credit. If you act after the draft GSTR-2B is generated on the 14th, you must recompute GSTR-2B before you file GSTR-3B. Once GSTR-3B is filed, you cannot act on that month's records.</p>
+
+            <h2>Did ITC in GSTR-3B become locked from July 2026?</h2>
+            <p>Several websites said Table 4 of GSTR-3B would be locked from July 2026. <strong>We could not find a GSTN advisory or CBIC notification that confirms this.</strong></p>
+            <p>A note on the changes recommended by the GST Council on 8 October 2026 says that taxpayers can <em>currently</em> edit auto-populated tax liability and available ITC in GSTR-3B before filing. You can read <a href="https://taxguru.in/wp-content/uploads/2026/11/note-on-proposed-alternate-mechanism-for-making-amendment-of-liabilities-and.pdf" class="primary-text" target="_blank" rel="noopener">the note, as hosted by TaxGuru</a>. It proposes that ITC on ordinary purchases should not differ from GSTR-2B, with corrections made through IMS.</p>
+            <p>The Council recommended starting this with the <strong>April 2027 return</strong>, according to its <a href="https://tutorial.gst.gov.in/downloads/news/press_release.pdf" class="primary-text" target="_blank" rel="noopener">press release</a>. At the time of writing it is a recommendation, not a rule in force. We cover it in <a href="gstr-1-gstr-3b-changes-april-2027.html" class="primary-text">GSTR-1 and GSTR-3B changes for April 2027</a>. Being able to edit a figure does not make an extra claim lawful.</p>
+            <p>One separate check may already affect you. A GSTN advisory of 29 December 2025 said the portal would "shortly" stop returns that reclaim more reversed credit, or more reverse charge credit, than the balances allow. We could not confirm the date it went live, so look for messages on the portal when you file.</p>
+
+            <h2>Two time limits to track</h2>
+            <h3>The last date to claim: Section 16(4)</h3>
+            <p>You cannot take ITC on an invoice after <strong>30 November following the end of its financial year</strong>, or after you file the annual return for that year, whichever comes first. For invoices of FY 2026-27, that means 30 November 2027 at the latest. For FY 2025-26, 30 November 2026 has already passed. Clear old pending bills early, using our <a href="gst-year-end-checklist-2027.html" class="primary-text">GST year-end checklist</a>.</p>
+            <h3>The 180-day payment rule</h3>
+            <p>If you do not pay the supplier the value and tax within <strong>180 days of the invoice date</strong>, you must pay back the ITC you claimed, with interest under Section 50. Rule 37 makes this proportionate to the unpaid amount. You can take the credit again once you pay the supplier. The rule does not apply to purchases taxed under reverse charge.</p>
+            <p>Example: a bill dated 10 June 2026 is for ₹20,000 plus ₹3,600 GST, a total of ₹23,600. The 180th day is 7 December 2026. If only ₹11,800 has been paid by then, half is unpaid, so ₹1,800 of ITC has to be reversed. Sources differ on the date from which interest runs, so ask your accountant to work out that part. Micro and small suppliers have a shorter income tax limit: see the <a href="msme-45-day-payment-rule-43bh.html" class="primary-text">MSME 45-day rule</a>.</p>
+
+            <h2>A monthly GSTR-2B routine</h2>
+            <ol>
+              <li><strong>Every week:</strong> enter purchase bills and check both GSTINs and the invoice number.</li>
+              <li><strong>By about the 10th:</strong> export last month's purchase register and remind suppliers who report late.</li>
+              <li><strong>On or after the 14th:</strong> download GSTR-2B and run the match.</li>
+              <li><strong>Before filing:</strong> reject or hold wrong records in IMS, and recompute GSTR-2B if you took any action after the 14th.</li>
+              <li><strong>While filing:</strong> compare ITC in GSTR-3B with your matched list.</li>
+              <li><strong>After filing:</strong> save GSTR-2B, your matched sheet and the pending list. Start next month with that list.</li>
+              <li><strong>Once a month:</strong> check unpaid supplier bills that are close to 180 days old.</li>
+            </ol>
+
+            <h2>Where Invoiso helps, and where it does not</h2>
+            <p>Invoiso has an optional purchase bills and suppliers feature. Each bill can carry the supplier's GSTIN, a due date and a reverse charge switch. The purchase register marks each bill's ITC as Y, N or RCM, and exports to CSV or PDF. The payables aging report shows unpaid bills by due date, but you still need to count the 180 days from the invoice date. The GSTR-3B summary includes Table 4 for you to type into the portal.</p>
+            <p>It does <strong>not</strong> connect to the GST portal, download GSTR-2B, match bills for you, act in IMS or file returns. An ITC mark of Y is your own book entry, not proof that the supplier reported the bill. For the sales side, see <a href="prepare-gstr-1-excel-offline-tool.html" class="primary-text">how to prepare GSTR-1 in Excel</a>.</p>
+            <p>GST rules and portal checks change often. Read the current CBIC notifications and GSTN advisories, and confirm large or unusual claims with your accountant before you file.</p>
+
+            <h2>Frequently asked questions</h2>
+            <h3>Can I claim ITC if the invoice is not in GSTR-2B?</h3>
+            <p>Generally no. Section 16(2)(aa) of the CGST Act requires the supplier to have reported the invoice and its details to have been communicated to you. Keep the bill on a pending list, ask the supplier to report it, and claim the credit in the period when it appears, within the Section 16(4) time limit.</p>
+            <h3>Is GSTR-3B ITC locked from July 2026?</h3>
+            <p>We found no GSTN advisory or CBIC notification that locked ITC from July 2026. The note on the GST Council's October 2026 proposal says taxpayers can currently edit auto-populated ITC in GSTR-3B before filing. A tighter system is proposed from the April 2027 return, so check the portal before you file.</p>
+            <h3>Is it mandatory to take action in the Invoice Management System?</h3>
+            <p>GSTN says you need to act only to reject a record or keep it pending. A record with no action is treated as accepted when GSTR-2B is generated. If you change anything after the draft GSTR-2B is generated on the 14th, you must recompute GSTR-2B before filing GSTR-3B.</p>
+            <h3>Does Invoiso match purchase bills with GSTR-2B automatically?</h3>
+            <p>No. Invoiso is an offline app and does not connect to the GST portal, download GSTR-2B or match it. It keeps your purchase bills and exports a purchase register. You download GSTR-2B from the portal yourself and compare the two by hand or in a spreadsheet.</p>
+
+            <div class="blog-article-cta">
+              <p>Keep your purchase bills and supplier GSTINs in one place before the next return. Try the <a href="../free-gst-billing-software.html" class="primary-text">free GST billing software</a> or <a href="../download.html" class="primary-text">download the desktop app</a>.</p>
+            </div>
+          </article>
+          <aside class="blog-sidebar">
+            <div class="blog-sidebar-box">
+              <h2>Related reading</h2>
+              <a href="reverse-charge-invoice-format-rcm.html">Reverse Charge Invoice Under GST: Format, Self-Invoice and Who Pays</a>
+              <a href="gstr-1-gstr-3b-changes-april-2027.html">GSTR-1 and GSTR-3B Changes From April 2027: What Small Businesses Should Prepare</a>
+              <a href="gst-year-end-checklist-2027.html">GST Year-End Checklist: What to Finish Before 31 March 2027</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container mx-auto px-6 max-w-7xl site-footer-inner">
+      <div class="site-footer-bottom">
+        <p class="site-footer-copy">© <span id="year"></span> Invoiso. <a href="./" class="primary-text">Blog</a> · <a href="../download.html" class="primary-text">Download</a></p>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear(); window.addEventListener('scroll', function () { document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50); }); var hamburgerBtn = document.getElementById('hamburger-btn'); var mobileMenu = document.getElementById('mobile-menu'); hamburgerBtn.addEventListener('click', function () { var isOpen = !mobileMenu.classList.contains('hidden'); mobileMenu.classList.toggle('hidden'); hamburgerBtn.setAttribute('aria-expanded', String(!isOpen)); });</script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="description" content="Stock register format for small shop owners: a sample register with running balance, reorder level formula, low-stock limits, monthly count and GST rules." />
+  <meta name="author" content="Anoop P" />
+  <meta name="robots" content="index, follow" />
+  <title>Stock Register for a Small Shop: Format, Reorder Level and Low-Stock Limits | Invoiso Blog</title>
+  <link rel="canonical" href="https://invoiso.co.in/blog/stock-register-low-stock-limits-small-shop.html" />
+  <meta name="theme-color" content="#06080f" />
+  <meta property="og:title" content="Stock Register for a Small Shop: Format, Reorder Level and Low-Stock Limits" />
+  <meta property="og:description" content="A sample stock register with running balance, the reorder level formula with two examples, low-stock limits by product type and a monthly count routine." />
+  <meta property="og:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://invoiso.co.in/blog/stock-register-low-stock-limits-small-shop.html" />
+  <meta property="og:site_name" content="Invoiso" />
+  <meta property="article:published_time" content="2026-12-23T23:30:00+05:30" />
+  <meta property="article:modified_time" content="2026-12-23T23:30:00+05:30" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Stock Register for a Small Shop: Format, Reorder Level and Low-Stock Limits | Invoiso Blog" />
+  <meta name="twitter:description" content="A sample stock register with running balance, the reorder level formula with two examples, low-stock limits by product type and a monthly count routine." />
+  <meta name="twitter:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Stock Register for a Small Shop: Format, Reorder Level and Low-Stock Limits","description":"Stock register format for small shop owners: a sample register with running balance, reorder level formula, low-stock limits, monthly count and GST rules.","image":"https://invoiso.co.in/assets/images/invoiso_banner.webp","datePublished":"2026-12-23T23:30:00+05:30","dateModified":"2026-12-23T23:30:00+05:30","author":{"@type":"Person","name":"Anoop P","url":"https://invoiso.co.in/about.html","sameAs":["https://github.com/Anooppandikashala"]},"publisher":{"@type":"Organization","name":"Invoiso","url":"https://invoiso.co.in/","logo":{"@type":"ImageObject","url":"https://invoiso.co.in/assets/images/apple-touch-icon.png","width":180,"height":180}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://invoiso.co.in/blog/stock-register-low-stock-limits-small-shop.html"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://invoiso.co.in/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://invoiso.co.in/blog/"},{"@type":"ListItem","position":3,"name":"Stock Register for a Small Shop: Format, Reorder Level and Low-Stock Limits","item":"https://invoiso.co.in/blog/stock-register-low-stock-limits-small-shop.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What columns should a small shop stock register have?","acceptedAnswer":{"@type":"Answer","text":"Use six columns: date, details, quantity in, quantity out, quantity lost or damaged, and running balance. Keep a separate page for each product, with its unit, supplier and reorder level at the top."}},{"@type":"Question","name":"What is the formula for reorder level?","acceptedAnswer":{"@type":"Answer","text":"Reorder level = average daily sales × supplier lead time in days + safety stock. If you sell 12 a day, delivery takes 4 days and safety stock is 24, the reorder level is 48 + 24 = 72."}},{"@type":"Question","name":"Is a stock register compulsory under GST?","acceptedAnswer":{"@type":"Answer","text":"Every GST-registered person must keep a true and correct account of stock under Section 35(1) of the CGST Act. Rule 56(2) adds a detailed stock account but leaves out composition taxpayers. Unregistered shops are not covered by these provisions."}},{"@type":"Question","name":"How long should I keep stock records under GST?","acceptedAnswer":{"@type":"Answer","text":"Keep them for 72 months from the due date of the annual return for that year. If the records relate to an appeal, other proceedings or an investigation, keep them for one year after it ends, if that is later."}}]}</script>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg" />
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" />
+  <link rel="stylesheet" href="../tailwind.css" />
+  <link rel="stylesheet" href="../style.min.css" />
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
+</head>
+<body class="font-sans blog-page">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="navbar fixed w-full z-50">
+    <nav class="nav-shell container mx-auto px-4 md:px-6 max-w-7xl" aria-label="Main navigation">
+      <a href="../" class="logo-link nav-brand" style="text-decoration:none;"><span class="nav-logo-mark"><img src="../assets/images/logo.svg" alt="Invoiso" aria-hidden="true" /></span><span class="nav-brand-text logo-text-accent">Invoiso</span></a>
+      <ul class="nav-links hidden md:flex"><li><a href="../">Home</a></li><li><a href="./" aria-current="page">Blog</a></li><li><a href="../faq.html">FAQ</a></li></ul>
+      <div class="nav-actions hidden md:flex"><a href="../invoice-maker.html" class="nav-btn">Try Online</a><a href="../download.html" class="nav-cta">Download</a></div>
+      <button class="mobile-menu-toggle md:hidden" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu"><svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg></button>
+    </nav>
+    <div class="mobile-menu hidden md:hidden" id="mobile-menu"><div class="mobile-menu-panel"><ul class="mob-nav-list"><li><a href="../" class="mob-nav-link">Home</a></li><li><a href="./" class="mob-nav-link mob-nav-active">Blog</a></li><li><a href="../download.html" class="mob-nav-link">Download</a></li></ul></div></div>
+  </header>
+  <main id="main-content" class="blog-nav-spacer">
+    <section class="blog-article-hero">
+      <div class="container mx-auto px-6 max-w-7xl"><a href="./" class="blog-back-link"><i class="fas fa-arrow-left" aria-hidden="true"></i>Back to blog</a>
+        <div class="blog-article-heading">
+          <div class="blog-kicker"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i> App Guides</div>
+          <h1>Stock Register for a Small Shop: Format, Reorder Level and Low-Stock Limits</h1>
+          <p>Copy a simple stock register format, work out when to reorder each product, set low-stock limits that suit your shop, and keep the stock records GST asks for.</p>
+          <div class="blog-meta-row"><span><i class="fas fa-user" aria-hidden="true"></i><a href="../about.html" rel="author">Anoop P</a></span><span><i class="fas fa-calendar" aria-hidden="true"></i>December 2026</span><span><i class="fas fa-clock" aria-hidden="true"></i>11 min read</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="pb-20">
+      <div class="container mx-auto px-6 max-w-7xl">
+        <figure class="blog-article-cover"><img src="../assets/images/screenshots/product_list.png" alt="Invoiso product list showing stock quantities, a Low Stock count and Low Stock and Out of Stock filters" /></figure>
+        <div class="blog-article-layout">
+          <article class="blog-article">
+            <p>A <strong>stock register for a small shop</strong> needs six columns: date, details, quantity in, quantity out, quantity lost or damaged, and running balance. Keep one page or sheet for each product and write a line whenever stock moves. The last balance should match what is on the shelf.</p>
+            <p>To know when to buy again, give each product a reorder level: <strong>average daily sales × supplier lead time in days + safety stock</strong>. When the balance falls to that number, place the order. This guide gives you a sample register, two worked examples of the formula, limits for different kinds of products, a monthly count routine, and the GST rules on stock records.</p>
+
+            <h2>Stock register format for a small shop</h2>
+            <p>Start each page with details that rarely change: product name, unit (pcs, kg or litre), supplier, usual purchase price and reorder level. Then record each movement below. This sample is for 1-litre sunflower oil pouches with a reorder level of 72.</p>
+            <table>
+              <thead>
+                <tr><th>Date</th><th>Details</th><th>In</th><th>Out</th><th>Lost / damaged</th><th>Balance</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1 Dec</td><td>Opening balance</td><td></td><td></td><td></td><td>110</td></tr>
+                <tr><td>1 Dec</td><td>Counter sales</td><td></td><td>12</td><td></td><td>98</td></tr>
+                <tr><td>2 Dec</td><td>Counter sales</td><td></td><td>11</td><td></td><td>87</td></tr>
+                <tr><td>3 Dec</td><td>Counter sales</td><td></td><td>14</td><td></td><td>73</td></tr>
+                <tr><td>3 Dec</td><td>2 pouches leaking</td><td></td><td></td><td>2</td><td>71 (order now)</td></tr>
+                <tr><td>4 Dec</td><td>Counter sales</td><td></td><td>13</td><td></td><td>58</td></tr>
+                <tr><td>5 Dec</td><td>Counter sales</td><td></td><td>10</td><td></td><td>48</td></tr>
+                <tr><td>6 Dec</td><td>Counter sales</td><td></td><td>15</td><td></td><td>33</td></tr>
+                <tr><td>7 Dec</td><td>Purchase bill 482</td><td>96</td><td></td><td></td><td>129</td></tr>
+                <tr><td>7 Dec</td><td>Counter sales</td><td></td><td>12</td><td></td><td>117</td></tr>
+                <tr><td>8 Dec</td><td>Physical count: 1 short</td><td></td><td></td><td>1</td><td>116</td></tr>
+              </tbody>
+            </table>
+            <p>The rule for every line is: <strong>new balance = old balance + in − out − lost</strong>. Check the page the same way. The shop started with 110, received 96, sold 87 and lost 3, so 110 + 96 − 87 − 3 = 116.</p>
+            <p>A few choices make this format easier to keep:</p>
+            <ul>
+              <li><strong>Write one sales total a day.</strong> For fast items, take the total from your bills at closing. For costly items, write each sale with its bill number.</li>
+              <li><strong>Always note the document.</strong> Write the purchase bill number, sales bill number or return reference, so you can trace a wrong balance.</li>
+              <li><strong>Keep losses apart from sales.</strong> If you mix leakage with sales, your daily average becomes wrong and so does your reorder level.</li>
+              <li><strong>Record returns.</strong> Goods returned by a customer in saleable condition go in the In column. Goods sent back to a supplier go in the Out column.</li>
+              <li><strong>Add a value column if you need one.</strong> 116 pouches at an assumed cost of ₹140 each are worth ₹16,240. Ask your accountant which cost method to use for year-end stock.</li>
+            </ul>
+
+            <h2>How to work out the reorder level</h2>
+            <p>You need three numbers for each product:</p>
+            <ol>
+              <li><strong>Average daily sales.</strong> Divide the quantity sold by the number of days the item was in stock. Leave out days when it had run out, or the average will be too low.</li>
+              <li><strong>Lead time.</strong> Count the days from placing the order to having the goods ready to sell. Use what your supplier really does, not what they promise.</li>
+              <li><strong>Safety stock.</strong> This is extra stock for a late delivery or a busy week. A simple method is average daily sales × extra days of cover.</li>
+            </ol>
+            <h3>Example 1: a fast-moving item</h3>
+            <p>The shop sells 360 pouches of oil in 30 days, an average of 12 a day. The supplier delivers in 4 days. The owner wants 2 extra days of cover.</p>
+            <ul>
+              <li>Sales during lead time: 12 × 4 = 48</li>
+              <li>Safety stock: 12 × 2 = 24</li>
+              <li><strong>Reorder level: 48 + 24 = 72 pouches</strong></li>
+            </ul>
+            <p>In the sample register, the balance fell to 71 on 3 December, so that was the day to order. The goods arrived on 7 December, when 33 pouches were left. The 24 pouches of safety stock were still untouched, so the shop could have coped with a late delivery.</p>
+            <h3>Example 2: a slow item with a long lead time</h3>
+            <p>The same shop sells 45 LED bulbs in 30 days, or 1.5 a day. The distributor takes 10 days. The owner wants 4 extra days of cover.</p>
+            <ul>
+              <li>Sales during lead time: 1.5 × 10 = 15</li>
+              <li>Safety stock: 1.5 × 4 = 6</li>
+              <li><strong>Reorder level: 15 + 6 = 21 bulbs</strong></li>
+            </ul>
+            <p>The bulbs sell far more slowly, but they still need a limit of 21 because the supplier is slow. This is why one limit for the whole shop does not work. If the result has a decimal, round up.</p>
+            <p>The reorder level tells you <em>when</em> to order, not <em>how much</em>. For quantity, think about pack size, shelf space, cash and expiry. If you order oil every 8 days, 12 × 8 = 96 pouches is a sensible order.</p>
+
+            <h2>Setting low-stock limits by product type</h2>
+            <p>You do not need a perfect number for every item on the first day. Work out the formula for your 20 best sellers, then use these starting points for the rest and adjust after a month.</p>
+            <table>
+              <thead>
+                <tr><th>Product type</th><th>How to set the limit</th><th>Watch out for</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Daily essentials: rice, oil, sugar</td><td>Full formula with 2 to 3 days of safety stock</td><td>Festival and month-start demand</td></tr>
+                <tr><td>Short shelf life: milk, bread, curd</td><td>Very small buffer, about one day of sales or less</td><td>Expiry costs more than a missed sale</td></tr>
+                <tr><td>Packaged goods: biscuits, soap</td><td>Full formula, then round up to a carton or box</td><td>Schemes that push you to overbuy</td></tr>
+                <tr><td>Slow movers: bulbs, stationery</td><td>Formula based on 60 to 90 days of sales</td><td>Long lead times</td></tr>
+                <tr><td>High-value items: mixers, phones</td><td>1 or 2 pieces, or order on demand</td><td>Cash blocked on the shelf</td></tr>
+                <tr><td>Seasonal goods: umbrellas, diyas</td><td>Raise before the season, cut to zero near the end</td><td>Leftover stock until next year</td></tr>
+              </tbody>
+            </table>
+            <p>These are practical starting points, not fixed rules. Review the limits when a supplier changes, when a season starts, and whenever an item runs out before the new stock arrives.</p>
+
+            <h2>A monthly physical count that takes one evening</h2>
+            <p>Even a careful register drifts from the shelf. Items break, bills are missed, and staff pick the wrong size. A monthly count finds the gap while people still remember what happened.</p>
+            <ol>
+              <li><strong>Pick a fixed time.</strong> Choose the last working evening of the month, after closing. Enter all bills and purchases first.</li>
+              <li><strong>Stop movement.</strong> Do not receive or sell goods during the count. Keep damaged and expired items in a separate box.</li>
+              <li><strong>Count without seeing the balance.</strong> Give the counter a list of product names only. People tend to find the number they expect.</li>
+              <li><strong>Count the shelf, store room and display.</strong> Tick each location, because stock in a second place is easy to miss.</li>
+              <li><strong>Compare and recount.</strong> For each difference, count again before you change anything.</li>
+              <li><strong>Find the reason.</strong> Look for an unbilled sale, a purchase entered twice, a wrong unit, damage or theft.</li>
+              <li><strong>Record the adjustment.</strong> Add a dated line with the reason. Do not rewrite old entries.</li>
+            </ol>
+            <p>If you have hundreds of products, count the costly and fast items every month and split the rest into three groups. Count one group each month, so everything is checked once a quarter. Do a full count on 31 March for your year-end accounts. The <a href="gst-year-end-checklist-2027.html" class="primary-text">GST year-end checklist</a> lists the other jobs for that week.</p>
+
+            <h2>What GST rules say about stock records</h2>
+            <p>These rules apply to GST-registered persons. If you are not registered, a stock register is still good practice, but it is not required by the provisions below.</p>
+            <ul>
+              <li><strong>Section 35(1) of the <a href="https://cbic-gst.gov.in/pdf/CGST-Act-Updated-31082021.pdf" class="primary-text" target="_blank" rel="noopener">CGST Act</a></strong> requires every registered person to keep a true and correct account of several things, including inward and outward supplies and stock of goods. Records may be electronic. If your registration lists more than one place of business, keep each place's accounts there.</li>
+              <li><strong>Rule 56(2) of the <a href="https://cbic-gst.gov.in/pdf/24092021-CGST-Rules-2017-Part-A-Rules.pdf" class="primary-text" target="_blank" rel="noopener">CGST Rules</a></strong> gives the detail. The stock account must show the opening balance, receipt, supply, goods lost, stolen, destroyed, written off or given as gifts or free samples, and the balance. That is why our format has a separate loss column.</li>
+              <li><strong>Rule 56(8)</strong> says entries must not be erased or overwritten. A wrong entry, other than a clerical one, is scored out under attestation and the correct one recorded. Electronic records need a log of edited and deleted entries.</li>
+              <li><strong>Rule 57</strong> requires a proper electronic backup if you keep records on a computer.</li>
+              <li><strong>Section 36</strong> sets the retention period: 72 months from the due date of the annual return for that year. If you are in an appeal, other proceedings or an investigation, keep the related records for one year after it ends, if that is later.</li>
+            </ul>
+            <h3>Are composition dealers exempt?</h3>
+            <p>Only partly. Rule 56(2) leaves out a person paying tax under Section 10, the composition scheme, so the detailed movement account is not required of them by that rule. Section 35(1) has no such exception and still lists stock of goods. The <a href="https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-booklet-msme.pdf" class="primary-text" target="_blank" rel="noopener">GST Council FAQ booklet for MSMEs</a> also says a manufacturer under the composition scheme must keep a true and correct account of stock. A composition dealer should therefore keep at least a simple register.</p>
+            <h3>Lost, damaged and expired goods</h3>
+            <p>Section 17(5)(h) blocks input tax credit on goods lost, stolen, destroyed, written off, or given away as gifts or free samples. If you claimed credit on such goods, ask your accountant about reversing it. The <a href="https://prsindia.org/files/bills_acts/bills_parliament/2026/CGST_(A)_Bill_2026.pdf" class="primary-text" target="_blank" rel="noopener">CGST (Amendment) Bill, 2026</a>, introduced in the Lok Sabha on 21 December 2026, proposes changes to this clause, including for some expired goods. We found no sign that it has been passed, so follow the present rule.</p>
+            <p>The Act and Rules linked here are CBIC copies from 2021. We looked for later changes to these stock provisions and found none, but check the current text on the CBIC site and ask your accountant before you rely on it.</p>
+
+            <h2>Common stock register mistakes</h2>
+            <ul>
+              <li><strong>Mixing units.</strong> You buy oil in cartons of 12 and sell pouches. Choose the selling unit and convert each purchase.</li>
+              <li><strong>Entering purchases days late.</strong> The balance goes below zero and nobody trusts the register again.</li>
+              <li><strong>Using one limit for every product.</strong> A limit of 10 is too low for oil and too high for a mixer grinder.</li>
+              <li><strong>Correcting the balance without a reason.</strong> You lose the only clue to theft or billing errors.</li>
+              <li><strong>Never updating limits.</strong> Sales from last summer say little about this winter.</li>
+            </ul>
+
+            <h2>Keeping the register in Invoiso</h2>
+            <p>A notebook or spreadsheet works for a few dozen items. Beyond that, billing software saves time because each sale can reduce the stock as you bill. Invoiso is free, works offline, and runs on Windows, macOS and Linux.</p>
+            <ul>
+              <li><strong>Low-stock limits.</strong> Give each product its own limit. Enter your reorder level there. If you leave it blank, the default is 10.</li>
+              <li><strong>Stock check.</strong> Before you save an invoice, Invoiso warns you if an item would go below zero.</li>
+              <li><strong>Purchases.</strong> Turn on the optional purchase bills and suppliers feature, and each purchase bill updates stock.</li>
+              <li><strong>History.</strong> The stock transaction history shows how a product reached its current number.</li>
+              <li><strong>CSV files.</strong> Export products to make a count sheet, or <a href="csv-import-export-customers-products.html" class="primary-text">import your product list from CSV</a> when you start.</li>
+            </ul>
+            <figure class="blog-inline-figure">
+              <img src="../assets/images/screenshots/dashboard.png" alt="Invoiso dashboard with an Out of Stock section listing three items at zero stock" />
+              <figcaption>An earlier version of the Invoiso dashboard, with items that have reached zero listed under Out of Stock. A sensible low-stock limit warns you before this point.</figcaption>
+            </figure>
+            <p>For the daily side of the job, such as the opening stock check, counter billing and closing, follow our <a href="kirana-shop-billing-daily-guide.html" class="primary-text">kirana shop daily billing guide</a>. Since stock records may be needed years later, also set up a regular <a href="how-to-backup-restore-invoice-data.html" class="primary-text">backup of your billing data</a>.</p>
+            <p>Start small: pick 20 products, count them tonight, and write the opening balance. After 30 days you will have real daily averages to put in the formula.</p>
+            <h2>Frequently asked questions</h2>
+            <h3>What columns should a small shop stock register have?</h3>
+            <p>Use six columns: date, details, quantity in, quantity out, quantity lost or damaged, and running balance. Keep a separate page for each product, with its unit, supplier and reorder level at the top.</p>
+            <h3>What is the formula for reorder level?</h3>
+            <p>Reorder level = average daily sales × supplier lead time in days + safety stock. If you sell 12 a day, delivery takes 4 days and safety stock is 24, the reorder level is 48 + 24 = 72.</p>
+            <h3>Is a stock register compulsory under GST?</h3>
+            <p>Every GST-registered person must keep a true and correct account of stock under Section 35(1) of the CGST Act. Rule 56(2) adds a detailed stock account but leaves out composition taxpayers. Unregistered shops are not covered by these provisions.</p>
+            <h3>How long should I keep stock records under GST?</h3>
+            <p>Keep them for 72 months from the due date of the annual return for that year. If the records relate to an appeal, other proceedings or an investigation, keep them for one year after it ends, if that is later.</p>
+            <div class="blog-article-cta">
+              <p>Track stock and get low-stock alerts offline. Try Invoiso's <a href="../free-gst-billing-software.html" class="primary-text">free GST billing software</a> or <a href="../download.html" class="primary-text">download the desktop app</a>.</p>
+            </div>
+          </article>
+          <aside class="blog-sidebar">
+            <div class="blog-sidebar-box">
+              <h2>Related reading</h2>
+              <a href="kirana-shop-billing-daily-guide.html">Kirana &amp; Small Shop Billing Guide</a>
+              <a href="csv-import-export-customers-products.html">Bulk Import Customers and Products with CSV</a>
+              <a href="gst-year-end-checklist-2027.html">GST Year-End Checklist 2027</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container mx-auto px-6 max-w-7xl site-footer-inner">
+      <div class="site-footer-bottom">
+        <p class="site-footer-copy">© <span id="year"></span> Invoiso. <a href="./" class="primary-text">Blog</a> · <a href="../download.html" class="primary-text">Download</a></p>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear(); window.addEventListener('scroll', function () { document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50); }); var hamburgerBtn = document.getElementById('hamburger-btn'); var mobileMenu = document.getElementById('mobile-menu'); hamburgerBtn.addEventListener('click', function () { var isOpen = !mobileMenu.classList.contains('hidden'); mobileMenu.classList.toggle('hidden'); hamburgerBtn.setAttribute('aria-expanded', String(!isOpen)); });</script>
+</body>
+</html>

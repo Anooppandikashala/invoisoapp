@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="description" content="Prepare GSTR-1 with Excel and the GST offline tool: which invoice goes in which table, what to check before filing, and the steps to upload the JSON file." />
+  <meta name="author" content="Anoop P" />
+  <meta name="robots" content="index, follow" />
+  <title>How to Prepare GSTR-1 With Excel and the GST Offline Tool | Invoiso Blog</title>
+  <link rel="canonical" href="https://invoiso.co.in/blog/prepare-gstr-1-excel-offline-tool.html" />
+  <meta name="theme-color" content="#06080f" />
+  <meta property="og:title" content="How to Prepare GSTR-1 With Excel and the GST Offline Tool" />
+  <meta property="og:description" content="Prepare GSTR-1 with Excel and the GST offline tool: which invoice goes in which table, what to check before filing, and the steps to upload the JSON file." />
+  <meta property="og:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://invoiso.co.in/blog/prepare-gstr-1-excel-offline-tool.html" />
+  <meta property="og:site_name" content="Invoiso" />
+  <meta property="article:published_time" content="2026-12-23T23:30:00+05:30" />
+  <meta property="article:modified_time" content="2026-12-23T23:30:00+05:30" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Prepare GSTR-1 With Excel and the GST Offline Tool | Invoiso Blog" />
+  <meta name="twitter:description" content="Prepare GSTR-1 with Excel and the GST offline tool: which invoice goes in which table, what to check before filing, and the steps to upload the JSON file." />
+  <meta name="twitter:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How to Prepare GSTR-1 From Your Invoices Using Excel and the GST Offline Tool","description":"Prepare GSTR-1 with Excel and the GST offline tool: which invoice goes in which table, what to check before filing, and the steps to upload the JSON file.","image":"https://invoiso.co.in/assets/images/invoiso_banner.webp","datePublished":"2026-12-23T23:30:00+05:30","dateModified":"2026-12-23T23:30:00+05:30","author":{"@type":"Person","name":"Anoop P","url":"https://invoiso.co.in/about.html","sameAs":["https://github.com/Anooppandikashala"]},"publisher":{"@type":"Organization","name":"Invoiso","url":"https://invoiso.co.in/","logo":{"@type":"ImageObject","url":"https://invoiso.co.in/assets/images/apple-touch-icon.png","width":180,"height":180}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://invoiso.co.in/blog/prepare-gstr-1-excel-offline-tool.html"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://invoiso.co.in/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://invoiso.co.in/blog/"},{"@type":"ListItem","position":3,"name":"How to Prepare GSTR-1 From Your Invoices Using Excel and the GST Offline Tool","item":"https://invoiso.co.in/blog/prepare-gstr-1-excel-offline-tool.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I upload an Excel file directly to the GST portal for GSTR-1?","acceptedAnswer":{"@type":"Answer","text":"No. The portal takes a JSON file. You import the Excel file into the Returns Offline Tool, generate the JSON file there, and upload it through Prepare Offline on the Returns Dashboard. You can also type the details into the portal instead."}},{"@type":"Question","name":"What is the B2C large limit in GSTR-1?","acceptedAnswer":{"@type":"Answer","text":"It is ₹1 lakh. From the August 2024 return period, an inter-state invoice to a buyer without a GSTIN goes in Table 5 if the invoice value, including tax, is more than ₹1 lakh. Smaller ones, and all sales within your state to such buyers, go in Table 7."}},{"@type":"Question","name":"Is Table 13 mandatory in GSTR-1?","acceptedAnswer":{"@type":"Answer","text":"Yes, since the May 2025 return period. If you report sales in the main tables but leave the documents issued table blank, the portal shows an error and does not generate the summary."}},{"@type":"Question","name":"Does Invoiso file GSTR-1 for me?","acceptedAnswer":{"@type":"Answer","text":"No. Invoiso prepares a preview, shows warnings and exports an Excel file in the GST Offline Tool layout. You or your accountant import it into the offline tool, upload the JSON file and file the return on the GST portal."}}]}</script>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg" />
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" />
+  <link rel="stylesheet" href="../tailwind.css" />
+  <link rel="stylesheet" href="../style.min.css" />
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
+</head>
+<body class="font-sans blog-page">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="navbar fixed w-full z-50">
+    <nav class="nav-shell container mx-auto px-4 md:px-6 max-w-7xl" aria-label="Main navigation">
+      <a href="../" class="logo-link nav-brand" style="text-decoration:none;"><span class="nav-logo-mark"><img src="../assets/images/logo.svg" alt="Invoiso" aria-hidden="true" /></span><span class="nav-brand-text logo-text-accent">Invoiso</span></a>
+      <ul class="nav-links hidden md:flex"><li><a href="../">Home</a></li><li><a href="./" aria-current="page">Blog</a></li><li><a href="../faq.html">FAQ</a></li></ul>
+      <div class="nav-actions hidden md:flex"><a href="../invoice-maker.html" class="nav-btn">Try Online</a><a href="../download.html" class="nav-cta">Download</a></div>
+      <button class="mobile-menu-toggle md:hidden" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu"><svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg></button>
+    </nav>
+    <div class="mobile-menu hidden md:hidden" id="mobile-menu"><div class="mobile-menu-panel"><ul class="mob-nav-list"><li><a href="../" class="mob-nav-link">Home</a></li><li><a href="./" class="mob-nav-link mob-nav-active">Blog</a></li><li><a href="../download.html" class="mob-nav-link">Download</a></li></ul></div></div>
+  </header>
+  <main id="main-content" class="blog-nav-spacer">
+    <section class="blog-article-hero">
+      <div class="container mx-auto px-6 max-w-7xl"><a href="./" class="blog-back-link"><i class="fas fa-arrow-left" aria-hidden="true"></i>Back to blog</a>
+        <div class="blog-article-heading">
+          <div class="blog-kicker"><i class="fas fa-scale-balanced" aria-hidden="true"></i> GST &amp; Compliance</div>
+          <h1>How to Prepare GSTR-1 From Your Invoices Using Excel and the GST Offline Tool</h1>
+          <p>Which sale goes in which GSTR-1 table, what to check first, and how to get from an Excel file to a filed return.</p>
+          <div class="blog-meta-row"><span><i class="fas fa-user" aria-hidden="true"></i><a href="../about.html" rel="author">Anoop P</a></span><span><i class="fas fa-calendar" aria-hidden="true"></i>December 2026</span><span><i class="fas fa-clock" aria-hidden="true"></i>10 min read</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="pb-20">
+      <div class="container mx-auto px-6 max-w-7xl">
+        <figure class="blog-article-cover"><img src="../assets/images/screenshots/report_screen_with_multiple_types.png" alt="Invoiso Reports screen open on the Revenue report, with Tax and other report types in the side menu" /></figure>
+        <div class="blog-article-layout">
+          <article class="blog-article">
+            <p>To prepare GSTR-1 with Excel and the GST offline tool, sort the month's invoices into the right GSTR-1 tables, import the Excel file into the government's free Returns Offline Tool, generate a JSON file, and upload that file to the GST portal. You then check the summary on the portal and file it with DSC or EVC. Nothing is filed until that last step.</p>
+            <p>Most of the work, and most of the errors, sit in the sorting: which sale is B2B, which is B2C large, where a credit note goes, and what to enter in the HSN and document tables. This guide covers that sorting first, then a check list, then the steps from Invoiso's Excel export to the portal.</p>
+
+            <h2>Who files GSTR-1, and by when</h2>
+            <p>GSTR-1 is the statement of your outward supplies, which means your sales. Regular GST-registered businesses file it even for a period with no sales. The usual due dates are:</p>
+            <table>
+            <thead><tr><th>Filer</th><th>What is filed</th><th>Usual due date</th><th>Example</th></tr></thead>
+            <tbody>
+            <tr><td>Monthly</td><td>GSTR-1 for the month</td><td>11th of the next month</td><td>December 2026: 11 January 2027</td></tr>
+            <tr><td>Quarterly (QRMP scheme, turnover up to ₹5 crore)</td><td>GSTR-1 for the quarter</td><td>13th of the month after the quarter</td><td>October to December 2026: 13 January 2027</td></tr>
+            <tr><td>Quarterly, optional</td><td>Invoice Furnishing Facility (IFF) for months 1 and 2</td><td>13th of the next month</td><td>January 2027: 13 February 2027</td></tr>
+            </tbody>
+            </table>
+            <p>The IFF lets a quarterly filer pass B2B invoices to buyers sooner, without waiting for the quarter to end. Invoices already sent through the IFF are not reported again in that quarter's GSTR-1. The government sometimes extends due dates, so check the portal before the last day.</p>
+
+            <h2>Which invoice goes in which GSTR-1 table</h2>
+            <p>Ask three questions about each sale. Does the buyer have a GSTIN? Is the sale within your state or to another state? If the buyer has no GSTIN and is in another state, is the invoice value above ₹1 lakh? The answers decide the table. The last column shows the sheet name used in the offline tool's Excel workbook.</p>
+            <table>
+            <thead><tr><th>Type of sale or document</th><th>GSTR-1 table</th><th>How it is reported</th><th>Offline tool sheet</th></tr></thead>
+            <tbody>
+            <tr><td>B2B: buyer has a GSTIN</td><td>4</td><td>Each invoice</td><td>b2b</td></tr>
+            <tr><td>B2C large: no GSTIN, another state, invoice value above ₹1 lakh</td><td>5</td><td>Each invoice</td><td>b2cl</td></tr>
+            <tr><td>B2C small: all other taxable sales to buyers without a GSTIN</td><td>7</td><td>Totals by state and tax rate, generally after deducting credit notes</td><td>b2cs</td></tr>
+            <tr><td>Exports</td><td>6A</td><td>Each invoice, with shipping bill details</td><td>exp</td></tr>
+            <tr><td>Nil-rated, exempt and non-GST sales</td><td>8</td><td>Totals</td><td>exemp</td></tr>
+            <tr><td>Credit and debit notes to buyers with a GSTIN</td><td>9B</td><td>Each note</td><td>cdnr</td></tr>
+            <tr><td>Credit and debit notes for B2C large sales and exports</td><td>9B</td><td>Each note</td><td>cdnur</td></tr>
+            <tr><td>HSN or SAC summary</td><td>12</td><td>Totals by HSN, unit and rate; B2B and B2C separately</td><td>hsn(b2b), hsn(b2c)</td></tr>
+            <tr><td>Documents issued</td><td>13</td><td>Number ranges, total, cancelled and net</td><td>docs</td></tr>
+            </tbody>
+            </table>
+            <p>Supplies to SEZ units and deemed exports go in Tables 6B and 6C, advances in Table 11, and sales through e-commerce operators in Table 14. If you have any of these, ask your accountant to check the first return with you.</p>
+
+            <h3>The B2C large limit is ₹1 lakh, not ₹2.5 lakh</h3>
+            <p>Many older guides give ₹2.5 lakh. Notification 12/2024-Central Tax cut the limit to ₹1 lakh from 1 August 2024, and the portal's GSTR-1 manual uses ₹1 lakh from the August 2024 return onwards. The portal's separate FAQ page still shows the old figure in one answer, so do not be misled by it.</p>
+            <p>The test uses the <strong>invoice value</strong>, which includes tax. A ₹90,000 item sold to a consumer in another state at 18% carries IGST of ₹16,200. The invoice value is ₹1,06,200, so it belongs in Table 5 even though the taxable value is below ₹1 lakh. A sale within your own state to a buyer without a GSTIN goes in Table 7 whatever its size. If unsure whether a sale is inter-state, read <a href="igst-vs-cgst-sgst-place-of-supply.html" class="primary-text">how place of supply decides IGST or CGST and SGST</a>.</p>
+
+            <h3>Table 12: HSN summary, split into B2B and B2C</h3>
+            <p>Since the May 2025 return period, Table 12 has had two tabs, and you report each HSN under B2B or B2C depending on who bought it. According to the GSTN advisory for that change:</p>
+            <ul>
+            <li>Use at least 4 digits if last year's aggregate turnover was up to ₹5 crore, and at least 6 digits if it was more.</li>
+            <li>On the portal, the code is picked from a list. Typing one in freely is no longer allowed.</li>
+            <li>If you report B2B sales in other tables, the B2B tab cannot be left empty.</li>
+            <li>The B2C tab was not mandatory when the advisory was issued. The portal warns you if it is empty but lets you continue. Filling it in is still sensible.</li>
+            <li>If Table 12 does not match the other tables, the portal shows a warning. It did not block filing at that stage, but look for the cause before you go on.</li>
+            </ul>
+            <p>The advisory says a further phase will follow, so check for newer instructions. Our guide to the <a href="6-digit-hsn-code-mandate.html" class="primary-text">6-digit HSN code rule</a> explains how to find and correct codes.</p>
+
+            <h3>Table 13: documents issued is mandatory</h3>
+            <p>Table 13 has also been compulsory since May 2025. If you report sales in the main tables and leave it blank, the portal shows an error and will not generate the summary. For each series, enter the first and last number, the total issued and the number cancelled. If you used INV-101 to INV-140 and cancelled two, the entry is 40 total, 2 cancelled and 38 net. List credit notes as their own series. A cancelled number still counts here, which is why you should never delete one. See <a href="cancel-gst-invoice-void-credit-note-amend.html" class="primary-text">how to cancel a GST invoice</a> for the correct way to do it.</p>
+
+            <h2>Worked example: one month's sales, table by table</h2>
+            <p>A shop registered in Kerala sells goods taxed at 18%. In December 2026 it has these sales:</p>
+            <table>
+            <thead><tr><th>Sale</th><th>Taxable value</th><th>Tax</th><th>Invoice value</th><th>Table</th></tr></thead>
+            <tbody>
+            <tr><td>Retailer in Kochi, has GSTIN</td><td>₹40,000</td><td>CGST ₹3,600 + SGST ₹3,600</td><td>₹47,200</td><td>4 (B2B)</td></tr>
+            <tr><td>Consumer in Tamil Nadu, one invoice, shipped</td><td>₹90,000</td><td>IGST ₹16,200</td><td>₹1,06,200</td><td>5 (B2C large)</td></tr>
+            <tr><td>Consumer in Karnataka, shipped</td><td>₹20,000</td><td>IGST ₹3,600</td><td>₹23,600</td><td>7 (B2C small)</td></tr>
+            <tr><td>Counter sales in Kerala, total</td><td>₹60,000</td><td>CGST ₹5,400 + SGST ₹5,400</td><td>₹70,800</td><td>7 (B2C small)</td></tr>
+            <tr><td>Credit note to the Kochi retailer for returned goods</td><td>−₹5,000</td><td>CGST −₹450, SGST −₹450</td><td>−₹5,900</td><td>9B (registered)</td></tr>
+            </tbody>
+            </table>
+            <p>After the credit note, the B2B taxable value is ₹35,000 with tax of ₹6,300. The B2C taxable value is ₹1,70,000 with tax of ₹30,600. Compare these with the two tabs of Table 12. Together they come to ₹2,05,000 of sales and ₹36,900 of tax, and 18% of ₹2,05,000 is ₹36,900; nothing was lost in sorting. In the return itself, enter the credit note as a positive amount and mark it as a credit note. The minus signs above only show its effect.</p>
+
+            <h2>Check these before you file</h2>
+            <p>Do this in your billing records, before you export anything.</p>
+            <ul>
+            <li><strong>Period:</strong> every invoice and note is dated within the month or quarter, and the previous period's GSTR-1 has been filed.</li>
+            <li><strong>GSTINs:</strong> each B2B buyer has a complete 15-character GSTIN. If it is missing, the sale lands in B2C and your buyer may not see the credit.</li>
+            <li><strong>Place of supply:</strong> it is filled in, and it matches the tax charged.</li>
+            <li><strong>HSN and units:</strong> every line has a code of the right length and a unit.</li>
+            <li><strong>Rates:</strong> the rate on each line is the rate that applied on that date.</li>
+            <li><strong>Exempt items:</strong> they are marked nil-rated, exempt or non-GST, not just taxed at 0%.</li>
+            <li><strong>Notes:</strong> each credit or debit note points to its original invoice. See <a href="credit-note-vs-debit-note-gst.html" class="primary-text">credit note vs debit note under GST</a>.</li>
+            <li><strong>Numbers:</strong> the series has no unexplained gaps, and you know how many invoices were cancelled.</li>
+            <li><strong>Reverse charge:</strong> sales where the buyer pays the tax are marked that way.</li>
+            <li><strong>Totals:</strong> sales and tax for the period agree with your sales report.</li>
+            </ul>
+            <figure class="blog-inline-figure"><img src="../assets/images/screenshots/create_new_invoice2.png" alt="Invoiso Create New Invoice screen with a GSTIN / VAT field and one item line showing its HSN/SAC code, quantity, discount and tax total" loading="lazy" /><figcaption>GSTR-1 data starts here: the buyer's GSTIN field and the HSN/SAC code on each line of a new invoice in Invoiso.</figcaption></figure>
+
+            <h2>Step by step: from Invoiso to the offline tool to the portal</h2>
+            <h3>Step 1: Export the Excel file from Invoiso</h3>
+            <ol>
+            <li>Open <strong>Reports → Tax → GSTR-1</strong> and choose the month or quarter.</li>
+            <li>Go through the preview section by section, using the table above.</li>
+            <li>Read the "Check before filing" warnings. Fix the invoice, customer or product behind each one, then open the report again.</li>
+            <li>Export to Excel. The file follows the GST Offline Tool layout. You can also save a PDF for your accountant.</li>
+            </ol>
+            <p>Voided invoices leave Invoiso's totals and reports, so compare the document counts with your own invoice list before you rely on them for Table 13. Do not rename sheets or column headings in the Excel file, because the offline tool depends on them.</p>
+
+            <h3>Step 2: Import it into the Returns Offline Tool</h3>
+            <ol>
+            <li>On gst.gov.in, go to <strong>Downloads → Offline tools → Returns Offline tool</strong>. Unzip the download and install it. Use the latest version.</li>
+            <li>Open the tool, start a new GSTR-1, and enter your GSTIN, the financial year and the tax period. For a quarterly return, select the last month of the quarter.</li>
+            <li>Click <strong>Import Files</strong>, then <strong>Import Excel</strong>. Use the option that imports all sections in one go, and select your file.</li>
+            <li>Look through each section. Correct anything the tool reports as an error, then import again if needed.</li>
+            <li>Open the summary and compare the totals with Invoiso's report.</li>
+            <li>Click <strong>Generate File</strong> and save the JSON file. A single file cannot be larger than 5 MB.</li>
+            </ol>
+            <p>The offline tool is a Windows program. If you run Invoiso on Linux or macOS, move the Excel file to a Windows computer for this step, send it to your accountant, or type the figures directly into the portal.</p>
+
+            <h3>Step 3: Upload and file on the GST portal</h3>
+            <ol>
+            <li>Log in and go to <strong>Services → Returns → Returns Dashboard</strong>. Select the year, quarter and period.</li>
+            <li>On the GSTR-1 tile, click <strong>Prepare Offline</strong> and upload the JSON file.</li>
+            <li>Wait for the status to change, which can take a few minutes. "Processed" means the file was accepted. "Processed with Error" means some records failed. Generate the error report, open it in the offline tool, correct those records and upload again.</li>
+            <li>Go back to GSTR-1 online and check the tiles, including Tables 12 and 13.</li>
+            <li>Click <strong>Generate Summary</strong>, review it, and file with DSC or EVC.</li>
+            </ol>
+            <p>Until you file, you can correct the data and upload it again. After filing, you need GSTR-1A or an amendment in a later return. Screens change, so follow the manual that comes with your version of the tool.</p>
+
+            <h2>What Invoiso does, and what stays with you</h2>
+            <p><a href="../" class="primary-text">Invoiso</a> is a free, open-source billing app that works offline on Windows, macOS and Linux. It records your invoices, sorts them into GSTR-1 sections, warns you about problems and writes the Excel file. It also gives you a GSTR-3B summary to type into the portal. It does not connect to the GST portal, upload anything or file returns. You or your accountant do the upload and the filing.</p>
+            <p>Once GSTR-1 is filed, the buying side is next. See <a href="gstr-2b-reconciliation-purchase-bills-itc.html" class="primary-text">how to match purchase bills with GSTR-2B</a>. For March, use the <a href="gst-year-end-checklist-2027.html" class="primary-text">GST year-end checklist</a>. The return forms may also change from April 2027, and we track that separately in <a href="gstr-1-gstr-3b-changes-april-2027.html" class="primary-text">GSTR-1 and GSTR-3B changes from April 2027</a>.</p>
+
+            <h2>Frequently asked questions</h2>
+            <h3>Can I upload an Excel file directly to the GST portal for GSTR-1?</h3>
+            <p>No. The portal takes a JSON file. You import the Excel file into the Returns Offline Tool, generate the JSON file there, and upload it through Prepare Offline on the Returns Dashboard. You can also type the details into the portal instead.</p>
+            <h3>What is the B2C large limit in GSTR-1?</h3>
+            <p>It is ₹1 lakh. From the August 2024 return period, an inter-state invoice to a buyer without a GSTIN goes in Table 5 if the invoice value, including tax, is more than ₹1 lakh. Smaller ones, and all sales within your state to such buyers, go in Table 7.</p>
+            <h3>Is Table 13 mandatory in GSTR-1?</h3>
+            <p>Yes, since the May 2025 return period. If you report sales in the main tables but leave the documents issued table blank, the portal shows an error and does not generate the summary.</p>
+            <h3>Does Invoiso file GSTR-1 for me?</h3>
+            <p>No. Invoiso prepares a preview, shows warnings and exports an Excel file in the GST Offline Tool layout. You or your accountant import it into the offline tool, upload the JSON file and file the return on the GST portal.</p>
+
+            <h2>Sources</h2>
+            <p>These rules were checked in December 2026 against the following pages. Rules and portal screens change, so check current CBIC notifications and ask your accountant before you file.</p>
+            <ul>
+            <li><a href="https://tutorial.gst.gov.in/userguide/returns/Creation_of_Outward_Supplies_Return_in_GSTR-1.htm" target="_blank" rel="noopener" class="primary-text">GST portal: GSTR-1 user manual</a></li>
+            <li><a href="https://tutorial.gst.gov.in/userguide/returns/GSTR_1.htm" target="_blank" rel="noopener" class="primary-text">GST portal: GSTR-1 FAQs</a> (due dates and Table 13; its ₹2.5 lakh figure is out of date)</li>
+            <li><a href="https://tutorial.gst.gov.in/downloads/news/updated_advisory_hsn_table12_25042025.pdf" target="_blank" rel="noopener" class="primary-text">GSTN advisory on Tables 12 and 13</a></li>
+            <li><a href="https://tutorial.gst.gov.in/downloads/invoiceuploadofflineutility.pdf" target="_blank" rel="noopener" class="primary-text">GST portal: Returns Offline Tool FAQs and manual</a></li>
+            <li><a href="https://gstcouncil.gov.in/sites/default/files/2024-09/central-tax-12-2024-11072024.pdf" target="_blank" rel="noopener" class="primary-text">Notification 12/2024-Central Tax</a></li>
+            </ul>
+            <div class="blog-article-cta">
+              <p>Invoiso exports GSTR-1 data to Excel in the offline tool layout, for you to upload and file. Try the <a href="../free-gst-billing-software.html" class="primary-text">free GST billing software</a> or <a href="../download.html" class="primary-text">download the desktop app</a>.</p>
+            </div>
+          </article>
+          <aside class="blog-sidebar">
+            <div class="blog-sidebar-box">
+              <h2>Related reading</h2>
+              <a href="cancel-gst-invoice-void-credit-note-amend.html">How to Cancel a GST Invoice</a>
+              <a href="gstr-1-gstr-3b-changes-april-2027.html">GSTR-1 and GSTR-3B Changes From April 2027</a>
+              <a href="6-digit-hsn-code-mandate.html">6-Digit HSN Code Mandate</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container mx-auto px-6 max-w-7xl site-footer-inner">
+      <div class="site-footer-bottom">
+        <p class="site-footer-copy">© <span id="year"></span> Invoiso. <a href="./" class="primary-text">Blog</a> · <a href="../download.html" class="primary-text">Download</a></p>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear(); window.addEventListener('scroll', function () { document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50); }); var hamburgerBtn = document.getElementById('hamburger-btn'); var mobileMenu = document.getElementById('mobile-menu'); hamburgerBtn.addEventListener('click', function () { var isOpen = !mobileMenu.classList.contains('hidden'); mobileMenu.classList.toggle('hidden'); hamburgerBtn.setAttribute('aria-expanded', String(!isOpen)); });</script>
+</body>
+</html>

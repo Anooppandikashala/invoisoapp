@@ -98,6 +98,13 @@ Last updated: 2026-12-23. Current version: 4.5.4 (November 2026).
 - [Delivery challan format](https://invoiso.co.in/blog/delivery-challan-format-gst.html): Rule 55 and when it is needed
 - [Export invoice format](https://invoiso.co.in/blog/export-invoice-multi-currency-billing.html): Multi-currency billing from India
 - [Invoice numbering format](https://invoiso.co.in/blog/invoice-numbering-format-guide.html): Numbering guide
+- [Prepare GSTR-1 with Excel](https://invoiso.co.in/blog/prepare-gstr-1-excel-offline-tool.html): Invoice to GSTR-1 table map and offline tool steps
+- [GSTR-2B reconciliation](https://invoiso.co.in/blog/gstr-2b-reconciliation-purchase-bills-itc.html): Match purchase bills and claim the right ITC
+- [Reverse charge invoice](https://invoiso.co.in/blog/reverse-charge-invoice-format-rcm.html): Format, self-invoice and who pays
+- [Cancel a GST invoice](https://invoiso.co.in/blog/cancel-gst-invoice-void-credit-note-amend.html): Void, credit note or amendment
+- [GST on freight and packing charges](https://invoiso.co.in/blog/gst-on-freight-packing-charges-invoice.html): Rates and worked examples
+- [GST year-end checklist 2026-27](https://invoiso.co.in/blog/gst-year-end-checklist-2027.html): What to finish before 31 March 2027
+- [GSTR-1 and GSTR-3B changes from April 2027](https://invoiso.co.in/blog/gstr-1-gstr-3b-changes-april-2027.html): Draft proposals, not yet law as of December 2026
 - [MSME 45-day payment rule](https://invoiso.co.in/blog/msme-45-day-payment-rule-43bh.html): Section 43B(h)
 
 ## How to use Invoiso
@@ -108,6 +115,7 @@ Last updated: 2026-12-23. Current version: 4.5.4 (November 2026).
 - [Import customers and products from CSV](https://invoiso.co.in/blog/csv-import-export-customers-products.html): Bulk import and export
 - [Print thermal receipts](https://invoiso.co.in/blog/receipts-thermal-printer-support.html): Receipt layouts and printers
 - [Kirana shop billing guide](https://invoiso.co.in/blog/kirana-shop-billing-daily-guide.html): Daily routine for small shops
+- [Stock register for a small shop](https://invoiso.co.in/blog/stock-register-low-stock-limits-small-shop.html): Format, reorder level and low-stock limits
 - [Give staff their own login](https://invoiso.co.in/blog/billing-software-multiple-users-staff-login.html): Multiple users and roles
 - [Customise PDF templates](https://invoiso.co.in/blog/how-to-customize-invoice-pdf-templates.html): Layout, colour and branding
 - [Recover a forgotten password](https://invoiso.co.in/blog/forgot-password-invoiso.html): Account recovery

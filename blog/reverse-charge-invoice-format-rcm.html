@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="description" content="Reverse charge invoice format explained: who pays GST, when to raise a self-invoice within 30 days, sample layouts, ITC, and GSTR-1 and GSTR-3B tables." />
+  <meta name="author" content="Anoop P" />
+  <meta name="robots" content="index, follow" />
+  <title>Reverse Charge Invoice Under GST: Format, Self-Invoice and Who Pays | Invoiso Blog</title>
+  <link rel="canonical" href="https://invoiso.co.in/blog/reverse-charge-invoice-format-rcm.html" />
+  <meta name="theme-color" content="#06080f" />
+  <meta property="og:title" content="Reverse Charge Invoice Under GST: Format, Self-Invoice and Who Pays" />
+  <meta property="og:description" content="Who pays GST under reverse charge, what the supplier's invoice should show, when the buyer needs a self-invoice, and where it all goes in GSTR-1 and GSTR-3B." />
+  <meta property="og:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://invoiso.co.in/blog/reverse-charge-invoice-format-rcm.html" />
+  <meta property="og:site_name" content="Invoiso" />
+  <meta property="article:published_time" content="2026-12-23T23:30:00+05:30" />
+  <meta property="article:modified_time" content="2026-12-23T23:30:00+05:30" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Reverse Charge Invoice Under GST: Format, Self-Invoice and Who Pays | Invoiso Blog" />
+  <meta name="twitter:description" content="Who pays GST under reverse charge, what the supplier's invoice should show, when the buyer needs a self-invoice, and where it all goes in GSTR-1 and GSTR-3B." />
+  <meta name="twitter:image" content="https://invoiso.co.in/assets/images/invoiso_og.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Reverse Charge Invoice Under GST: Format, Self-Invoice and Who Pays","description":"Reverse charge invoice format explained: who pays GST, when to raise a self-invoice within 30 days, sample layouts, ITC, and GSTR-1 and GSTR-3B tables.","image":"https://invoiso.co.in/assets/images/invoiso_banner.webp","datePublished":"2026-12-23T23:30:00+05:30","dateModified":"2026-12-23T23:30:00+05:30","author":{"@type":"Person","name":"Anoop P","url":"https://invoiso.co.in/about.html","sameAs":["https://github.com/Anooppandikashala"]},"publisher":{"@type":"Organization","name":"Invoiso","url":"https://invoiso.co.in/","logo":{"@type":"ImageObject","url":"https://invoiso.co.in/assets/images/apple-touch-icon.png","width":180,"height":180}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://invoiso.co.in/blog/reverse-charge-invoice-format-rcm.html"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://invoiso.co.in/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://invoiso.co.in/blog/"},{"@type":"ListItem","position":3,"name":"Reverse Charge Invoice Under GST: Format, Self-Invoice and Who Pays","item":"https://invoiso.co.in/blog/reverse-charge-invoice-format-rcm.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Who pays GST on a reverse charge invoice?","acceptedAnswer":{"@type":"Answer","text":"The recipient, meaning the buyer, pays the GST directly to the Government. The supplier collects only the value of the goods or services and marks the invoice to show that tax is payable on reverse charge."}},{"@type":"Question","name":"When is a self-invoice required under RCM?","acceptedAnswer":{"@type":"Answer","text":"A registered buyer must issue a self-invoice when tax is payable under reverse charge and the supplier is not registered. Rule 47A gives 30 days from the date of receiving the goods or services. If the supplier is registered, the supplier issues the invoice."}},{"@type":"Question","name":"Can I use input tax credit to pay reverse charge tax?","acceptedAnswer":{"@type":"Answer","text":"No. Reverse charge tax must be paid from the electronic cash ledger. After paying it, you can claim the same amount as ITC if the purchase is for business and the credit is not blocked."}},{"@type":"Question","name":"Is every purchase from an unregistered dealer under reverse charge?","acceptedAnswer":{"@type":"Answer","text":"No. Since the law was changed in 2019, Section 9(4) applies only to notified buyers and notified purchases, mainly real estate promoters. Other purchases from unregistered sellers attract reverse charge only if they are on the Section 9(3) list, such as commercial rent or metal scrap."}}]}</script>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg" />
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" />
+  <link rel="stylesheet" href="../tailwind.css" />
+  <link rel="stylesheet" href="../style.min.css" />
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
+</head>
+<body class="font-sans blog-page">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="navbar fixed w-full z-50">
+    <nav class="nav-shell container mx-auto px-4 md:px-6 max-w-7xl" aria-label="Main navigation">
+      <a href="../" class="logo-link nav-brand" style="text-decoration:none;"><span class="nav-logo-mark"><img src="../assets/images/logo.svg" alt="Invoiso" aria-hidden="true" /></span><span class="nav-brand-text logo-text-accent">Invoiso</span></a>
+      <ul class="nav-links hidden md:flex"><li><a href="../">Home</a></li><li><a href="./" aria-current="page">Blog</a></li><li><a href="../faq.html">FAQ</a></li></ul>
+      <div class="nav-actions hidden md:flex"><a href="../invoice-maker.html" class="nav-btn">Try Online</a><a href="../download.html" class="nav-cta">Download</a></div>
+      <button class="mobile-menu-toggle md:hidden" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu"><svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg></button>
+    </nav>
+    <div class="mobile-menu hidden md:hidden" id="mobile-menu"><div class="mobile-menu-panel"><ul class="mob-nav-list"><li><a href="../" class="mob-nav-link">Home</a></li><li><a href="./" class="mob-nav-link mob-nav-active">Blog</a></li><li><a href="../download.html" class="mob-nav-link">Download</a></li></ul></div></div>
+  </header>
+  <main id="main-content" class="blog-nav-spacer">
+    <section class="blog-article-hero">
+      <div class="container mx-auto px-6 max-w-7xl"><a href="./" class="blog-back-link"><i class="fas fa-arrow-left" aria-hidden="true"></i>Back to blog</a>
+        <div class="blog-article-heading">
+          <div class="blog-kicker"><i class="fas fa-scale-balanced" aria-hidden="true"></i> GST &amp; Compliance</div>
+          <h1>Reverse Charge Invoice Under GST: Format, Self-Invoice and Who Pays</h1>
+          <p>Under reverse charge the buyer pays the GST to the Government, not to the seller. Here is what each side must do, with a sample invoice, a self-invoice example and the right return tables.</p>
+          <div class="blog-meta-row"><span><i class="fas fa-user" aria-hidden="true"></i><a href="../about.html" rel="author">Anoop P</a></span><span><i class="fas fa-calendar" aria-hidden="true"></i>December 2026</span><span><i class="fas fa-clock" aria-hidden="true"></i>10 min read</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="pb-20">
+      <div class="container mx-auto px-6 max-w-7xl">
+        <figure class="blog-article-cover"><img src="../assets/images/screenshots/create_new_invoice2.png" alt="Invoiso Create New Invoice screen with customer GSTIN field, one item with its HSN/SAC code, tax settings and invoice total" /></figure>
+        <div class="blog-article-layout">
+          <article class="blog-article">
+            <p>On a <strong>reverse charge invoice</strong>, the supplier bills only the value of the goods or services and states that GST is payable on reverse charge. The <strong>buyer</strong> then works out the GST and pays it to the Government in cash. This is called the reverse charge mechanism, or RCM.</p>
+            <p>Who makes the invoice depends on the supplier. If the supplier is <strong>registered</strong>, the supplier issues it. If the supplier is <strong>unregistered</strong> and the purchase falls under reverse charge, the registered buyer must issue a <strong>self-invoice</strong>, within 30 days of receiving the goods or services. Below are the formats for both, with worked figures and the return tables to use.</p>
+
+            <h2>Section 9(3) and Section 9(4): when reverse charge applies</h2>
+            <p>There are two routes in the CGST Act. The IGST Act has matching rules in Section 5(3) and 5(4) for inter-state supplies.</p>
+            <ul>
+              <li><strong>Section 9(3):</strong> the Government notifies certain goods and services. If your purchase is on the list and the supplier and buyer fit the description, reverse charge applies. This is the route most small businesses meet.</li>
+              <li><strong>Section 9(4):</strong> notified classes of registered buyers pay reverse charge on notified purchases from unregistered suppliers. At present this is used for real estate promoters.</li>
+            </ul>
+            <p>Many older articles say that every purchase from an unregistered seller attracts reverse charge. That is out of date. Section 9(4) was rewritten with effect from 1 February 2019. Buying ordinary stationery from a small unregistered shop does not create RCM just because the shop has no GSTIN.</p>
+
+            <h2>Common reverse charge supplies for small businesses</h2>
+            <p>This is a short list, not the full one. The conditions matter as much as the item, so read the whole row.</p>
+            <table>
+              <thead>
+                <tr><th>Supply</th><th>Supplier</th><th>Who pays under RCM</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Goods transport by road (GTA)</td><td>Goods transport agency that has not opted to charge GST itself</td><td>Registered persons, companies, partnership firms and other listed recipients</td></tr>
+                <tr><td>Legal services</td><td>Advocate or firm of advocates</td><td>Business entity</td></tr>
+                <tr><td>Rent of commercial property</td><td>Unregistered landlord</td><td>Registered tenant, other than a composition taxpayer</td></tr>
+                <tr><td>Rent of a residential dwelling</td><td>Any person</td><td>Registered person, with relief for a proprietor renting a home for personal use</td></tr>
+                <tr><td>Security guards</td><td>Any person other than a body corporate</td><td>Registered person, with some exceptions such as composition taxpayers</td></tr>
+                <tr><td>Sponsorship</td><td>Any person other than a body corporate</td><td>Body corporate or partnership firm</td></tr>
+                <tr><td>Director's services (not salary)</td><td>Director</td><td>The company</td></tr>
+                <tr><td>Passenger vehicle hire with fuel</td><td>Supplier who is not a body corporate and does not charge 18% GST</td><td>Body corporate</td></tr>
+                <tr><td>Metal scrap (Chapters 72 to 81)</td><td>Unregistered person</td><td>Registered person</td></tr>
+                <tr><td>Plastic, tyre and e-waste scrap, and used cooking oil</td><td>Unregistered person</td><td>Registered person, from 1 November 2026</td></tr>
+              </tbody>
+            </table>
+            <p>The last row is new. The GST Council's <a href="https://tutorial.gst.gov.in/downloads/news/press_release.pdf" class="primary-text" target="_blank" rel="noopener">October 2026 press release</a> recommended it, and Notification 04/2026-Central Tax (Rate) brought it in from 1 November 2026. The vehicle hire condition also changed on that date. We checked these rows against published summaries, including <a href="https://www.startupadvisory.in/blog-gst-rcm-list-goods-services-november-2026.htm" class="primary-text" target="_blank" rel="noopener">this updated list</a>, and not against each gazette notification. Confirm the exact entry before you rely on it.</p>
+            <p>RCM decides <em>who</em> pays. The tax rate comes from the normal rate notification. For example, a GTA's service is taxed at 5% without input credit, and the GTA may instead choose to charge 18% with credit. If the transporter charges GST on the bill, you do not pay it again under RCM. More on this in <a href="gst-on-freight-packing-charges-invoice.html" class="primary-text">GST on freight and packing charges</a>.</p>
+
+            <h2>Supplier duties and recipient duties</h2>
+            <table>
+              <thead>
+                <tr><th>Task</th><th>Supplier</th><th>Recipient (buyer)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Invoice</td><td>Registered supplier issues it and marks reverse charge</td><td>Issues a self-invoice only if the supplier is unregistered</td></tr>
+                <tr><td>Collect GST</td><td>Does not collect it from the buyer</td><td>Does not pay it to the supplier</td></tr>
+                <tr><td>Pay GST to the Government</td><td>No</td><td>Yes, from the electronic cash ledger</td></tr>
+                <tr><td>Payment voucher</td><td>No</td><td>Issues one when paying the supplier</td></tr>
+                <tr><td>GSTR-1</td><td>Registered supplier reports it in Table 4B</td><td>Lists self-invoices and payment vouchers in Table 13</td></tr>
+                <tr><td>GSTR-3B</td><td>No tax to pay on this supply</td><td>Tax in Table 3.1(d), eligible ITC in Table 4(A)</td></tr>
+                <tr><td>ITC</td><td>Cannot claim ITC on purchases used to make the RCM supply</td><td>Can claim the RCM tax paid, if eligible</td></tr>
+              </tbody>
+            </table>
+            <p>Two points on registration. A person who has to pay tax under reverse charge must register, whatever the turnover, as the <a href="https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Reverse%20charge%20Mechanism.pdf" class="primary-text" target="_blank" rel="noopener">official RCM flyer</a> explains. On the other side, a supplier whose <em>only</em> supplies are fully taxed under reverse charge is generally exempt from registration. That relief does not cover suppliers of metal scrap, or of the scrap items and used cooking oil added in November 2026.</p>
+
+            <h2>Reverse charge invoice format for a registered supplier</h2>
+            <p>A reverse charge invoice is a normal tax invoice with one extra job: it must say whether tax is payable on reverse charge. That is one of the particulars under Rule 46. Here is a sample for a registered proprietor who supplies security guards to a registered shop in the same state. Names and numbers are examples.</p>
+            <table>
+              <thead>
+                <tr><th>Field</th><th>What the invoice shows</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Title</td><td>Tax Invoice</td></tr>
+                <tr><td>Supplier</td><td>Example Guard Services (proprietorship), address and GSTIN</td></tr>
+                <tr><td>Recipient</td><td>Example Traders, address and GSTIN</td></tr>
+                <tr><td>Invoice number and date</td><td>EGS/26-27/118, 30 November 2026</td></tr>
+                <tr><td>Place of supply</td><td>32-Kerala</td></tr>
+                <tr><td>Description and SAC</td><td>Guard services for November 2026, SAC 998525</td></tr>
+                <tr><td>Taxable value</td><td>₹40,000</td></tr>
+                <tr><td>Tax rate and amount</td><td>CGST 9% ₹3,600 + SGST 9% ₹3,600 = ₹7,200, payable by the recipient</td></tr>
+                <tr><td>Tax payable on reverse charge</td><td><strong>Yes</strong></td></tr>
+                <tr><td>Amount payable to supplier</td><td><strong>₹40,000</strong></td></tr>
+                <tr><td>Signature</td><td>Supplier or authorised representative</td></tr>
+              </tbody>
+            </table>
+            <p>The most common mistake is adding the ₹7,200 to the amount due. The shop pays ₹40,000 to the agency and ₹7,200 to the Government. If your software prints a tax amount, make sure the final payable figure does not include it. For the other fields, see <a href="how-to-create-gst-invoice.html" class="primary-text">how to create a GST invoice</a>.</p>
+            <figure class="blog-inline-figure"><img src="../assets/images/screenshots/invoice_gst_tax_invoice_template.webp" alt="Invoiso preview of an ordinary invoice with seller and buyer details, an HSN/SAC column, total, amount in words, tax amount in words and signature" loading="lazy" /><figcaption>An ordinary invoice preview in Invoiso, not a reverse charge one. It shows where the party details, HSN/SAC code, totals and signature sit. A reverse charge invoice also needs the reverse charge statement and place of supply.</figcaption></figure>
+
+            <h2>Self-invoice: when the buyer makes the invoice</h2>
+            <p>Section 31(3)(f) of the CGST Act requires a registered buyer to issue an invoice when tax is payable under Section 9(3) or 9(4) and the supplier is not registered. You are writing an invoice to yourself so there is a tax document for the purchase.</p>
+            <p><strong>The time limit is 30 days.</strong> Rule 47A, in force since 1 November 2024, says the invoice must be issued within thirty days of the date you receive the goods or services. The text is in <a href="https://gstcouncil.gov.in/sites/default/files/2024-10/ct-20-2024.pdf" class="primary-text" target="_blank" rel="noopener">Notification 20/2024-Central Tax</a>. The same notification also removed the old month-end consolidated invoice option for Section 9(4) purchases, so do not combine separate purchases without advice.</p>
+            <h3>Worked example: shop rent from an unregistered landlord</h3>
+            <p>A registered shop, not under the composition scheme, rents its premises from an unregistered landlord in the same state for ₹30,000 a month. It pays the November rent on 30 November 2026 and makes the self-invoice on the same day.</p>
+            <table>
+              <thead>
+                <tr><th>Self-invoice field</th><th>Entry</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Supplier</td><td>Landlord's name and address, marked "Unregistered"</td></tr>
+                <tr><td>Recipient and issuer</td><td>The shop's name, address and GSTIN</td></tr>
+                <tr><td>Number and date</td><td>SI/26-27/008, 30 November 2026</td></tr>
+                <tr><td>Description</td><td>Rent of shop premises for November 2026, with SAC</td></tr>
+                <tr><td>Place of supply</td><td>State where the shop is located</td></tr>
+                <tr><td>Taxable value</td><td>₹30,000</td></tr>
+                <tr><td>CGST 9% + SGST 9%</td><td>₹2,700 + ₹2,700 = ₹5,400</td></tr>
+                <tr><td>Reverse charge</td><td>Yes</td></tr>
+                <tr><td>Paid to landlord</td><td>₹30,000</td></tr>
+                <tr><td>Paid to Government</td><td>₹5,400</td></tr>
+              </tbody>
+            </table>
+            <p>The shop pays ₹5,400 in cash with its November GSTR-3B. If the credit is fully eligible, it claims ₹5,400 as ITC in the same return. The final tax cost is then nil, but the shop still needed ₹5,400 in its cash ledger on the filing date. If the credit is not allowed, the ₹5,400 becomes a cost and the rent really costs ₹35,400.</p>
+
+            <h2>Payment voucher: the document people forget</h2>
+            <p>Section 31(3)(g) asks the person liable under reverse charge to issue a <strong>payment voucher</strong> at the time of paying the supplier. It is separate from the self-invoice. The self-invoice records the supply, while the voucher records the payment. Rule 52 lists its contents. Include:</p>
+            <ul>
+              <li>supplier's name, address and GSTIN if registered;</li>
+              <li>your name, address and GSTIN;</li>
+              <li>a serial number and date;</li>
+              <li>description of the goods or services;</li>
+              <li>amount paid, tax rate and tax payable;</li>
+              <li>place of supply for an inter-state purchase, and a signature.</li>
+            </ul>
+
+            <h2>Which month does the tax fall in?</h2>
+            <p>This is called the time of supply. Use the <strong>earliest</strong> date that applies:</p>
+            <ul>
+              <li><strong>Goods:</strong> date of receipt, date of payment, or the day after 30 days from the supplier's invoice.</li>
+              <li><strong>Services from a supplier who must issue an invoice:</strong> date of payment, or the day after 60 days from the invoice.</li>
+              <li><strong>Services where you issue the self-invoice:</strong> date of payment, or date of the self-invoice.</li>
+            </ul>
+            <p>An advance can therefore bring the tax forward. The 30 days for a self-invoice is not extra time to pay tax if you have already paid the supplier. Late payment of the tax brings interest.</p>
+
+            <h2>Paying RCM in cash and claiming ITC</h2>
+            <p>You cannot use your ITC balance to pay reverse charge tax. It must come from the electronic cash ledger. Once paid, the tax can be claimed as credit if the purchase is for business and Section 17(5) does not block it.</p>
+            <p>For purchases from unregistered suppliers, credit depends on the self-invoice and on payment of the tax. <a href="https://gstcouncil.gov.in/sites/default/files/2024-09/circular-no-211-05-2024.pdf" class="primary-text" target="_blank" rel="noopener">CBIC Circular 211/5/2024</a> says the financial year for the Section 16(4) time limit is the year in which you <em>issue</em> the self-invoice. It also warns that a late self-invoice can mean interest and a penalty. The 180-day supplier payment rule for ITC does not apply to reverse charge purchases.</p>
+
+            <h2>Where reverse charge goes in GSTR-1 and GSTR-3B</h2>
+            <ul>
+              <li><strong>Supplier, GSTR-1 Table 4B:</strong> invoice details of supplies to registered buyers that attract reverse charge. Do not put them in Table 4A.</li>
+              <li><strong>Buyer, GSTR-3B Table 3.1(d):</strong> value and tax of all inward supplies under reverse charge. Pay it in cash through Table 6.1.</li>
+              <li><strong>Buyer, GSTR-3B Table 4(A)(3):</strong> eligible ITC on reverse charge purchases. Import of services goes in Table 4(A)(2).</li>
+              <li><strong>Buyer, GSTR-1 Table 13:</strong> the number series of self-invoices and payment vouchers issued.</li>
+            </ul>
+            <p>Bills reported by registered suppliers fill Tables 3.1(d) and 4(A)(3) from GSTR-2B. Purchases from unregistered suppliers do not appear there, so add them yourself. Keep a separate RCM list when you do your <a href="gstr-2b-reconciliation-purchase-bills-itc.html" class="primary-text">GSTR-2B reconciliation</a>. A <a href="https://www.mahagst.gov.in/public/uploads/gstnadvisory/1768891569_389%20Advisory%20%20FAQ%20on%20Electronic%20Credit%20Reversal%20and%20Re-claimed%20Statement%20%20RCM%20Liability%20or%20ITC%20Statement.pdf" class="primary-text" target="_blank" rel="noopener">GSTN advisory of 29 December 2025</a> also says RCM credit should not exceed the RCM tax in the same return plus the balance in your RCM statement. It said the portal would block excess claims "shortly". We could not confirm the start date.</p>
+
+            <h2>E-invoicing for self-invoices from 1 January 2027</h2>
+            <p>If your turnover makes e-invoicing compulsory, meaning above ₹5 crore in any year since 2017-18, self-invoices for reverse charge purchases from unregistered persons will need an IRN from 1 January 2027. Import of services is covered too. This comes from Notification 04/2026-Central Tax of 26 October 2026, as <a href="https://taxguru.in/goods-and-service-tax/gst-invoicing-rcm-invoices-1-january-2027.html" target="_blank" rel="noopener noreferrer" class="primary-text">reported by TaxGuru</a>. We have not read the gazette text, so check it before January. Smaller businesses still need the self-invoice, but not the IRN. See our <a href="e-invoicing-threshold-gst.html" class="primary-text">e-invoicing threshold guide</a> for how to count turnover.</p>
+
+            <h2>What Invoiso can do for reverse charge</h2>
+            <p>On sales invoices, Invoiso supports reverse charge, place of supply, GSTIN, HSN/SAC and the CGST, SGST or IGST split. On purchase bills, an optional feature, there is a reverse charge switch, and the purchase register marks such bills as RCM. The GSTR-3B summary helps you type figures into the portal.</p>
+            <p>Invoiso does not file returns, pay tax or generate IRNs. We also do not offer a dedicated RCM self-invoice or payment voucher document, so prepare those with your accountant's format. Check your first reverse charge invoice in the PDF preview before you send it.</p>
+            <p>Reverse charge lists were changed as recently as November 2026. Check the current CBIC notifications, and ask your accountant if you are not sure whether a purchase is covered.</p>
+
+            <h2>Frequently asked questions</h2>
+            <h3>Who pays GST on a reverse charge invoice?</h3>
+            <p>The recipient, meaning the buyer, pays the GST directly to the Government. The supplier collects only the value of the goods or services and marks the invoice to show that tax is payable on reverse charge.</p>
+            <h3>When is a self-invoice required under RCM?</h3>
+            <p>A registered buyer must issue a self-invoice when tax is payable under reverse charge and the supplier is not registered. Rule 47A gives 30 days from the date of receiving the goods or services. If the supplier is registered, the supplier issues the invoice.</p>
+            <h3>Can I use input tax credit to pay reverse charge tax?</h3>
+            <p>No. Reverse charge tax must be paid from the electronic cash ledger. After paying it, you can claim the same amount as ITC if the purchase is for business and the credit is not blocked.</p>
+            <h3>Is every purchase from an unregistered dealer under reverse charge?</h3>
+            <p>No. Since the law was changed in 2019, Section 9(4) applies only to notified buyers and notified purchases, mainly real estate promoters. Other purchases from unregistered sellers attract reverse charge only if they are on the Section 9(3) list, such as commercial rent or metal scrap.</p>
+
+            <div class="blog-article-cta">
+              <p>Make clear GST invoices with place of supply and a reverse charge marking. Try the <a href="../free-gst-billing-software.html" class="primary-text">free GST billing software</a> or <a href="../download.html" class="primary-text">download the desktop app</a>.</p>
+            </div>
+          </article>
+          <aside class="blog-sidebar">
+            <div class="blog-sidebar-box">
+              <h2>Related reading</h2>
+              <a href="gstr-2b-reconciliation-purchase-bills-itc.html">How to Match Purchase Bills with GSTR-2B and Claim the Right ITC</a>
+              <a href="gst-on-freight-packing-charges-invoice.html">GST on Freight and Packing Charges in an Invoice: Rates and Examples</a>
+              <a href="e-invoicing-threshold-gst.html">E-Invoicing Threshold Under GST: Is E-Invoice Mandatory for Your Business?</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container mx-auto px-6 max-w-7xl site-footer-inner">
+      <div class="site-footer-bottom">
+        <p class="site-footer-copy">© <span id="year"></span> Invoiso. <a href="./" class="primary-text">Blog</a> · <a href="../download.html" class="primary-text">Download</a></p>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear(); window.addEventListener('scroll', function () { document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50); }); var hamburgerBtn = document.getElementById('hamburger-btn'); var mobileMenu = document.getElementById('mobile-menu'); hamburgerBtn.addEventListener('click', function () { var isOpen = !mobileMenu.classList.contains('hidden'); mobileMenu.classList.toggle('hidden'); hamburgerBtn.setAttribute('aria-expanded', String(!isOpen)); });</script>
+</body>
+</html>

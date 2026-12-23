@@ -797,6 +797,14 @@ body {
     margin-top: 0;
 }
 
+.blog-article h3 {
+    color: #fff;
+    font-size: 1.15rem;
+    line-height: 1.35;
+    font-weight: 700;
+    margin: 28px 0 8px;
+}
+
 .blog-article code {
     overflow-wrap: anywhere;
 }
@@ -805,8 +813,19 @@ body {
     margin-top: 16px;
 }
 
-.blog-article ul {
+.blog-article ul,
+.blog-article ol {
     margin: 14px 0 0 22px;
+    list-style: disc;
+}
+
+.blog-article ol {
+    list-style: decimal;
+}
+
+.blog-article ul + p,
+.blog-article ol + p {
+    margin-top: 16px;
 }
 
 .blog-article li + li {
