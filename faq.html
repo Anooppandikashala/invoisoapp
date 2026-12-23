@@ -108,7 +108,7 @@
           "name": "Is my business data safe with Invoiso?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Your data never leaves your device. Invoiso stores everything in a local database — no cloud sync, no remote servers. You are in full control, with a built-in backup feature to keep your data portable and protected."
+            "text": "Your data never leaves your device. Invoiso stores everything in a local SQLite database — no cloud sync, no remote servers. You are in full control, with a built-in backup feature to keep your data portable and protected."
           }
         },
         {
@@ -116,7 +116,7 @@
           "name": "Does Invoiso support multiple currencies?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Invoiso supports multiple currencies including USD, EUR, GBP, INR, JPY, AED, SGD, AUD, CAD, and JMD. You can set your preferred currency in the invoice settings."
+            "text": "Yes. Invoiso supports USD, EUR, GBP, INR, JPY, AED, SGD, AUD, CAD, and JMD. You can set your preferred currency in the invoice settings."
           }
         },
         {
@@ -124,7 +124,7 @@
           "name": "Does Invoiso support multiple languages?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. The Invoiso app interface is available in English, Hindi, Nepali, Tibetan, French, Spanish, and Chinese (Simplified). English is the default and fully reviewed. You can also set a local-language alias name for each product and customer, which appears on invoice PDFs alongside or instead of the English name."
+            "text": "Yes. The app interface is available in English, Hindi, Nepali, Tibetan, French, Spanish, and Chinese (Simplified) — English is the default and fully reviewed. You can also set a local-language alias name for each product and customer that shows on invoice PDFs."
           }
         },
         {
@@ -132,7 +132,7 @@
           "name": "Does Invoiso support GST invoicing?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Invoiso supports GST-ready invoices with GSTIN fields for your company and customers, HSN code per product, and per-item or global tax rate configuration — making it suitable for Indian businesses filing GST returns."
+            "text": "Yes. Invoiso supports GST-ready invoices with GSTIN fields for your company and customers, HSN code per product, and per-item or global tax rate configuration — suitable for Indian businesses filing GST returns."
           }
         },
         {
@@ -140,7 +140,7 @@
           "name": "Can I add a UPI QR code to my invoice?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Go to Settings → Company Info → Payment Settings, enter your UPI ID, and enable the QR toggle. Invoiso will embed a scannable UPI payment QR code in every generated PDF so your clients can pay instantly via GPay, PhonePe, or Paytm."
+            "text": "Yes. Go to Settings → Company Info → Payment Settings, enter your UPI ID (e.g. yourname@bank), and enable the QR toggle. Invoiso embeds a scannable UPI payment QR code in every generated PDF — your clients can pay instantly via GPay, PhonePe, or Paytm."
           }
         },
         {
@@ -148,7 +148,7 @@
           "name": "Can I create quotations as well as invoices?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. When creating a document you can choose either Invoice or Quotation as the document type. Both generate professional PDFs and are tracked separately in the invoice list with colour-coded badges."
+            "text": "Yes. When creating a document you can choose either Invoice or Quotation as the document type. Both generate professional PDFs and are tracked separately in the list with colour-coded badges."
           }
         },
         {
@@ -156,7 +156,7 @@
           "name": "Can I duplicate or clone an existing invoice?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Every invoice has a Duplicate button. Click it, choose whether to clone as an Invoice or Quotation, and a new document opens pre-filled with the same customer, products, tax settings, and notes — with a fresh ID and today's date."
+            "text": "Yes. Every invoice has a Duplicate button. Click it, choose Invoice or Quotation, and a new document opens pre-filled with the same customer, products, tax settings, and notes — with a fresh ID and today's date. Ideal for recurring or repeat work."
           }
         },
         {
@@ -164,7 +164,7 @@
           "name": "How do I add my company logo to an invoice?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Go to Settings → Company Info, click the logo area, and select a PNG or JPG image from your computer (maximum 512 × 512 px). Your logo will appear on all generated PDF invoices automatically."
+            "text": "Go to Settings → Company Info, click the logo area, and select a PNG or JPG image (maximum 512 × 512 px). Your logo appears on all generated PDF invoices automatically."
           }
         },
         {
@@ -180,7 +180,7 @@
           "name": "Is Invoiso available as a portable version?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Linux build is distributed as an AppImage — fully portable, no installation needed. Just download the .AppImage file, mark it executable, and run it. The Windows build uses a standard installer."
+            "text": "The Linux build is distributed as an AppImage — fully portable, no installation needed. Download the .AppImage file, mark it executable, and run it. The Windows build uses a standard installer."
           }
         },
         {
@@ -188,7 +188,7 @@
           "name": "Windows says \"VCRUNTIME140_1.dll was not found\" when I open Invoiso",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Your PC is missing the Microsoft Visual C++ Redistributable, which Invoiso needs on Windows. Download it from Microsoft at https://aka.ms/vs/17/release/vc_redist.x64.exe, run it and press Install (restart if asked), then open Invoiso again. Your data is not affected and there is no need to reinstall Invoiso."
+            "text": "Your PC is missing the Microsoft Visual C++ Redistributable, which Invoiso needs on Windows. Most PCs already have it; new or freshly installed ones sometimes don't. Download it from Microsoft: https://aka.ms/vs/17/release/vc_redist.x64.exe. Run it and press Install (restart if asked). Open Invoiso again. Your data is not affected — no need to reinstall Invoiso."
           }
         },
         {
@@ -196,7 +196,7 @@
           "name": "Is Invoiso a free alternative to Vyapar?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Invoiso is a free, open-source alternative to Vyapar for Windows, Linux, and macOS. Unlike Vyapar, Invoiso requires no account or phone number signup, is completely free with no paid tier or subscription, and is open source under the MIT licence. Both apps support offline billing and GST-ready invoices with UPI QR codes. Invoiso also supports Linux and macOS, which Vyapar does not."
+            "text": "Yes. Invoiso is a free, open-source alternative to Vyapar for Windows, Linux, and macOS. Unlike Vyapar, Invoiso requires no account or phone number signup, is completely free with no paid tier or subscription, and is open source under the MIT licence. Both apps support offline billing and GST-ready invoices with UPI QR codes. Invoiso additionally supports Linux and macOS, which Vyapar does not."
           }
         },
         {
@@ -204,7 +204,7 @@
           "name": "Can I use Invoiso as free GST billing software for my business in India?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Invoiso works as free GST billing software for Indian businesses. It supports GSTIN fields for your company and customers, HSN codes per product, CGST/SGST/IGST tax rates, UPI QR code payments on PDF invoices, and generates GST-compliant invoices entirely offline. No subscription, no account, no internet required."
+            "text": "Yes. Invoiso works as free GST billing software for Indian businesses. It supports GSTIN fields for your company and customers, HSN codes per product, CGST/SGST/IGST tax rates, UPI QR code payments printed on PDF invoices, and generates GST-compliant invoices entirely offline. No subscription, no account, no internet required."
           }
         },
         {
@@ -212,7 +212,7 @@
           "name": "Which types of businesses in India use Invoiso?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Invoiso is used by kirana shops, retailers, hardware stores, textile sellers, traders, wholesalers, service businesses, repair shops, freelancers, consultants, and agencies across India. Any business needing offline GST billing, PDF invoices, and payment tracking without a subscription will find it useful."
+            "text": "Invoiso is used by a wide range of businesses across India, including kirana shops, retailers, hardware stores, textile sellers, traders, wholesalers, service businesses, repair shops, freelancers, consultants, and agencies. Any business that needs offline GST billing, PDF invoices, and payment tracking without a subscription will find Invoiso useful."
           }
         }
       ]

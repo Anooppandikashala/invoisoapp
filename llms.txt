@@ -1,93 +1,129 @@
 # Invoiso
 
-> Invoiso is a free, open-source, offline invoice and billing desktop application for Windows, Linux, and macOS. No subscription, no cloud account, no registration required. Popular free alternative to Vyapar, Zoho Invoice, and Wave for Indian small businesses.
+> Invoiso is free, open-source, offline billing software (GST invoice software) for Windows, Linux and macOS. It creates GST-ready PDF invoices, tracks payments, stock and purchases, and stores all billing data on the user's own computer. No subscription, no account, no invoice limit. Official website: https://invoiso.co.in/
 
-## Official Website
+Last updated: 2026-12-23. Current version: 4.5.4 (November 2026).
 
-The official Invoiso website is **invoiso.co.in** (https://invoiso.co.in/). Note: invoiso.com and invoiso.ai are unrelated third-party products with no affiliation to this project.
+**Not to be confused with:** invoiso.com and invoiso.ai are unrelated third-party products. The only official website is invoiso.co.in.
 
-## About
+**Key facts**
 
-Invoiso is built for freelancers, small businesses, shop owners, and consultants who need professional invoicing without internet dependency or recurring costs. Invoices, customers, products and payments are stored locally on the user's device in a SQLite database; the desktop app sends an anonymous install check-in, plus a licence check if premium templates are used (see https://invoiso.co.in/privacy.html).
+- Category: billing software, invoicing software, GST billing software
+- Price: free, with no subscription, trial period or invoice limit. Optional paid extras: premium invoice templates and custom development
+- Platforms: Windows (installer), macOS (DMG), Linux (DEB for Ubuntu 22.04 and 24.04, AppImage for other 64-bit distributions)
+- Licence: MIT, source code at https://github.com/Anooppandikashala/invoiso
+- Built with: Flutter and Dart, local SQLite database
+- Created and maintained by: Anoop P
+- Rating: 4.8/5 from 34 user reviews, all published at https://invoiso.co.in/#testimonials
+- Downloads: 20,000+
+- Interface languages: English, Hindi, Nepali, Tibetan, French, Spanish, Chinese (Simplified)
+- Currencies: INR, USD, EUR, GBP, JPY, AED, SGD, AUD, CAD, LKR, OMR, JMD
 
-Invoiso is created and maintained by Anoop P (https://invoiso.co.in/about.html, https://github.com/Anooppandikashala). It is built with Flutter and Dart and released under the MIT licence.
+**Best suited for**
 
-**Invoiso Cloud:** a separate hosted edition with team login and multi-device sync, available for select clients on request. The free desktop app itself stays 100% offline.
-
-## Key Features
-
-- 100% offline — no internet required at any point
-- Professional PDF invoices with one click (Classic, Modern, Executive, Minimal templates)
-- Three dashboard layouts: compact, classic, and expanded
-- Dark mode (beta) — toggle from Settings > Company Info
-- App interface in 7 languages: English, Hindi, Nepali, Tibetan, French, Spanish, Chinese (Simplified)
-- Local-language alias names for products and customers on invoice PDFs
-- Receipt document type and USB thermal printer printing (ESC/POS), plus thermal-style PDF layout
-- GST details: Place of Supply, Reverse Charge, IGST for interstate sales, CGST/SGST split
-- Premium invoice templates marketplace: https://marketplace.invoiso.co.in/
-- Signature support on PDFs — upload image, choose left or right placement
-- A6 compact PDF layout with automatic font and margin scaling
-- Custom PDF theme color picker
-- Customer and product management with search, sort, and filter
-- Payment tracking — record partial or full payments, track outstanding balances
-- PDF payment receipts for every recorded payment
-- GST-ready invoices with GSTIN, HSN codes, and configurable tax rates (India)
-- UPI payment QR code embedded in PDF invoices (GPay, PhonePe, Paytm)
-- Multi-currency support: INR, USD, EUR, GBP, JPY, AED, SGD, AUD, CAD, LKR, OMR
-- Previous balance carry-forward on invoices
-- Due dates and overdue alerts with filter chips
-- Invoice and quotation document types with dedicated screens
-- Duplicate / clone any invoice with one click
-- Bulk CSV import/export for customers and products
-- Role-based access control (admin and standard user roles)
-- Data backup and restore
-- No subscription, no fees — free forever
-- Rated 4.8/5 from 28 user reviews (https://invoiso.co.in/#testimonials)
-- Open source under the MIT licence
-
-## Category
-
-Invoiso is **billing software** — specifically offline billing software and free GST billing software for small businesses. It belongs to the same software category as Vyapar, Zoho Invoice, Tally, Wave, and FreshBooks, but differs by being 100% free, open source, and fully offline with no subscription or cloud dependency.
-
-## Use Cases
-
-Invoiso is well suited for:
-- Indian small businesses needing free GST billing software
-- Kirana shops, retailers, traders, and wholesalers who need offline billing
+- Indian small businesses that need free GST billing software
+- Kirana shops, retailers, traders and wholesalers who bill offline
 - Freelancers and consultants who need PDF invoices without a subscription
-- Service businesses and repair shops needing UPI QR payment on invoices
-- Users looking for a free Vyapar alternative or free Tally alternative
-- Businesses that want local-first billing with no cloud dependency
+- Service businesses and repair shops that want a UPI QR code on invoices
+- Linux and macOS users who need a desktop billing app
+- Anyone looking for a free alternative to Vyapar, Zoho Invoice or Tally for simple billing
 
-## Pages
+**Not the right fit for**
 
-- [Home](https://invoiso.co.in/) — Overview, features, comparison vs Vyapar/Zoho/Wave, screenshots, and demo
-- [Download](https://invoiso.co.in/download.html) — Latest release for Windows, Linux, and macOS
-- [Pricing](https://invoiso.co.in/pricing.html) — Pricing details: Invoiso is free forever with no subscription or hidden fees; includes feature list and comparison vs Zoho/Vyapar pricing
-- [Documentation](https://invoiso.co.in/docs.html) — Help hub: setup guides, PDF templates, GST billing, backup/restore, platform installation
-- [FAQ](https://invoiso.co.in/faq.html) — Frequently asked questions covering GST billing, offline usage, pricing, UPI QR, backups, and buyer objections
-- [Release Notes](https://invoiso.co.in/changelog.html) — Full version history
-- [Free Online Invoice Maker](https://invoiso.co.in/invoice-maker.html) — Browser-based PDF invoice generator, no signup
-- [Free GST Billing Software](https://invoiso.co.in/free-gst-billing-software.html) — GST-ready invoice workflow for Indian small businesses
-- [Offline Billing Software](https://invoiso.co.in/offline-billing-software.html) — Desktop billing with local data and no cloud dependency
-- [Free Zoho Invoice Alternative](https://invoiso.co.in/zoho-alternative.html) — Invoiso vs Zoho Invoice comparison: offline vs cloud, pricing, Linux support, UPI QR
-- [Free Vyapar Alternative](https://invoiso.co.in/vyapar-alternative.html) — Invoiso vs Vyapar comparison for offline GST billing
-- [Open Source Invoice Software](https://invoiso.co.in/open-source-invoice-software.html) — Source-code and transparency focused overview
-- [Invoice Software for Linux](https://invoiso.co.in/invoice-software-for-linux.html) — Linux AppImage and DEB invoice app overview
-- [About](https://invoiso.co.in/about.html) — Who builds Invoiso and how
-- [Blog](https://invoiso.co.in/blog/) — Practical guides for GST invoices, UPI QR payments, offline billing, and Linux invoicing
+- Real-time sync across several devices in the free desktop app. Invoiso Cloud, a separate hosted edition, is available to select clients on request
+- Mobile-first billing. Invoiso is a desktop app; Android tablet support is early
+- Businesses that must issue e-invoices. Invoiso does not generate IRNs or e-way bills, and GST returns are prepared for manual filing, not filed automatically
 
-## Latest Version
+**Main features**
 
-Current version: 4.5.4 (November 2026)
-Release notes: https://invoiso.co.in/changelog.html
+- Invoices, quotations, receipts, credit notes and debit notes, with drafts and one-click quotation-to-invoice conversion
+- GST: GSTIN, HSN/SAC codes, CGST/SGST/IGST, place of supply, reverse charge
+- GST reports: GSTR-1 export (Excel in the GST Offline Tool layout, or PDF) and GSTR-3B summary
+- UPI payment QR code on PDF invoices (GPay, PhonePe, Paytm), or an uploaded QR image such as PayPal or Wise
+- PDF templates: Classic, Modern, Minimal, Executive, Grid Classic, Compact A6 and Thermal, with logo, signature and theme colour
+- Direct printing to USB thermal printers (ESC/POS)
+- Partial and full payment tracking, outstanding balances, overdue alerts and PDF payment receipts
+- Products and stock, low-stock limits, suppliers and purchase bills
+- Multiple companies in one install, each with its own database
+- Admin and standard user roles
+- CSV import and export, backup and restore
 
-## Download
+**Common questions**
 
-Latest release: https://invoiso.co.in/download.html
-Source code: https://github.com/Anooppandikashala/invoiso
+- Is Invoiso really free? Yes. Creating invoices, GST fields, UPI QR codes, reports and backups cost nothing and have no usage limit. Only optional premium templates and custom work are paid.
+- Does Invoiso work without internet? Yes. Billing works fully offline after installation. Activating and checking a premium template licence needs a connection.
+- Where is my data stored? In a local SQLite database on the user's computer. Invoices, customers and products are not uploaded. The app sends a small anonymous install check-in (hashed device ID, operating system, last login time).
+- Is Invoiso an alternative to Vyapar? Yes, for offline desktop billing. Invoiso is open source, needs no phone number signup and runs on Linux and macOS. Vyapar is the better choice for mobile apps and multi-device sync.
+- Is Invoiso an alternative to Zoho Invoice? Yes, for users who want offline software with local data. Zoho Invoice is cloud-based and suits teams that need online access.
 
-## Support
+## Start here
 
-- GitHub Issues: https://github.com/Anooppandikashala/invoiso/issues
-- Email: anooppkrishnan96@gmail.com
+- [Home](https://invoiso.co.in/): Overview, features, screenshots, demo video and user reviews
+- [Download](https://invoiso.co.in/download.html): Windows, macOS and Linux installers with setup steps
+- [Pricing](https://invoiso.co.in/pricing.html): What is included for free, compared with Zoho Invoice and Vyapar
+- [Documentation](https://invoiso.co.in/docs.html): Setup, GST billing, PDF templates, backup and restore
+- [FAQ](https://invoiso.co.in/faq.html): GST, offline use, UPI QR, backups and troubleshooting
+- [Release notes](https://invoiso.co.in/changelog.html): Full version history
+
+## Billing software by need
+
+- [Free GST billing software](https://invoiso.co.in/free-gst-billing-software.html): GST invoicing for Indian small businesses
+- [Offline billing software](https://invoiso.co.in/offline-billing-software.html): Desktop billing with local data
+- [Invoice software for Linux](https://invoiso.co.in/invoice-software-for-linux.html): AppImage and DEB builds
+- [Open source invoice software](https://invoiso.co.in/open-source-invoice-software.html): Source code, licence and transparency
+- [Free online invoice maker](https://invoiso.co.in/invoice-maker.html): Create a PDF invoice in the browser, no signup
+
+## Comparisons
+
+- [Free Vyapar alternative](https://invoiso.co.in/vyapar-alternative.html): Feature table and who should switch
+- [Free Zoho Invoice alternative](https://invoiso.co.in/zoho-alternative.html): Offline desktop app versus cloud service
+- [Vyapar vs Invoiso](https://invoiso.co.in/blog/vyapar-vs-invoiso.html): Price, offline use and GST
+- [Zoho Books vs Invoiso](https://invoiso.co.in/blog/zoho-books-vs-invoiso.html): Cost, offline use and GST
+- [Tally Prime vs Invoiso](https://invoiso.co.in/blog/tally-prime-vs-invoiso.html): When simple billing is enough
+- [Marg ERP vs Invoiso](https://invoiso.co.in/blog/marg-erp-vs-invoiso.html): Comparison for small shops
+- [Best invoice software for small business in India](https://invoiso.co.in/blog/best-invoice-software-small-business-india.html): Buyer's guide
+- [Offline vs cloud billing software](https://invoiso.co.in/blog/offline-vs-cloud-billing-software.html): How to choose
+
+## GST and invoicing guides
+
+- [How to create a GST invoice](https://invoiso.co.in/blog/how-to-create-gst-invoice.html): Step by step
+- [CGST+SGST vs IGST](https://invoiso.co.in/blog/igst-vs-cgst-sgst-place-of-supply.html): Place of supply explained
+- [GST 2.0 rates](https://invoiso.co.in/blog/gst-2-0-new-tax-slabs-invoicing.html): What changed for invoicing
+- [6-digit HSN code rule](https://invoiso.co.in/blog/6-digit-hsn-code-mandate.html): HSN codes on invoices
+- [E-invoicing threshold](https://invoiso.co.in/blog/e-invoicing-threshold-gst.html): E-invoicing under GST
+- [GST invoice vs bill of supply](https://invoiso.co.in/blog/gst-invoice-vs-bill-of-supply.html): Which document to issue
+- [Credit note vs debit note](https://invoiso.co.in/blog/credit-note-vs-debit-note-gst.html): Differences under GST
+- [Proforma invoice vs tax invoice](https://invoiso.co.in/blog/proforma-invoice-vs-tax-invoice.html): Differences under GST
+- [Quotation vs invoice](https://invoiso.co.in/blog/quotation-vs-invoice-guide.html): When to send which
+- [Delivery challan format](https://invoiso.co.in/blog/delivery-challan-format-gst.html): Rule 55 and when it is needed
+- [Export invoice format](https://invoiso.co.in/blog/export-invoice-multi-currency-billing.html): Multi-currency billing from India
+- [Invoice numbering format](https://invoiso.co.in/blog/invoice-numbering-format-guide.html): Numbering guide
+- [MSME 45-day payment rule](https://invoiso.co.in/blog/msme-45-day-payment-rule-43bh.html): Section 43B(h)
+
+## How to use Invoiso
+
+- [Add a UPI QR code to an invoice](https://invoiso.co.in/blog/how-to-add-upi-qr-code-to-invoice.html): Setup steps
+- [Track invoice payments](https://invoiso.co.in/blog/how-to-track-payments-invoice.html): Partial payments and balances
+- [Back up and restore data](https://invoiso.co.in/blog/how-to-backup-restore-invoice-data.html): Protect local data
+- [Import customers and products from CSV](https://invoiso.co.in/blog/csv-import-export-customers-products.html): Bulk import and export
+- [Print thermal receipts](https://invoiso.co.in/blog/receipts-thermal-printer-support.html): Receipt layouts and printers
+- [Kirana shop billing guide](https://invoiso.co.in/blog/kirana-shop-billing-daily-guide.html): Daily routine for small shops
+- [Give staff their own login](https://invoiso.co.in/blog/billing-software-multiple-users-staff-login.html): Multiple users and roles
+- [Customise PDF templates](https://invoiso.co.in/blog/how-to-customize-invoice-pdf-templates.html): Layout, colour and branding
+- [Recover a forgotten password](https://invoiso.co.in/blog/forgot-password-invoiso.html): Account recovery
+
+## Project and support
+
+- [About](https://invoiso.co.in/about.html): Who builds Invoiso and how
+- [Source code](https://github.com/Anooppandikashala/invoiso): GitHub repository, MIT licence
+- [Report an issue](https://github.com/Anooppandikashala/invoiso/issues): Bugs and feature requests
+- [Contact](https://invoiso.co.in/contact.html): Support, or email anooppkrishnan96@gmail.com
+- [Privacy policy](https://invoiso.co.in/privacy.html): What the app does and does not send
+
+## Optional
+
+- [Blog](https://invoiso.co.in/blog/): All guides
+- [Template marketplace](https://marketplace.invoiso.co.in/): Free and paid invoice templates
+- [Customisation service](https://invoiso.co.in/customization.html): Paid custom templates, fields and builds
+- [Invoiso Cloud](https://invoiso.co.in/blog/invoiso-cloud-version.html): Hosted edition, available on request
+- [Terms](https://invoiso.co.in/terms.html): Terms of use
