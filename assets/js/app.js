@@ -194,6 +194,18 @@ var testimonials = [
     text: 'Excellent Invoice Software! A very user-friendly and efficient invoicing software. Easy to use, with a clean interface and all the essential features needed for smooth billing and invoice management. Saves time, simplifies daily business operations, and makes professional invoice generation effortless. Highly recommended for businesses looking for a reliable and hassle-free billing solution! 👍',
     stars: 5,
   },
+  {
+    name: 'P K',
+    location: '',
+    text: 'I was searching for an invoicing software for my small growing practice to keep a track of monthly finances. I was not sure if i wanted to use something only desktop based or cloud based. But, inadvertently, I do invoicing once a month and desktop based software made sense. I played around with this and loved how convenient it is once I figured out my use case. Thank you for this.',
+    stars: 5,
+  },
+  {
+    name: 'RHYTONE CHIMINYA',
+    location: '',
+    text: 'Best ever invoice creater app',
+    stars: 5,
+  },
   // {
   //   name: '',
   //   location: '',
