@@ -206,6 +206,12 @@ var testimonials = [
     text: 'Best ever invoice creater app',
     stars: 5,
   },
+  {
+    name: 'Anishkumar R',
+    location: '',
+    text: 'I was looking for a cheaper billing software installable on my laptop for faster product updates and for quick invoice creation for my small art shop. I have used some of the cloud based softwares but most of them were slow. And the installable softwares were very costly and as I just started my business, I don\'t know if those were really required. Then I started using invoiso, that\'s it, problems solved.',
+    stars: 5,
+  },
   // {
   //   name: '',
   //   location: '',
