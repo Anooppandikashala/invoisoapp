@@ -37,6 +37,13 @@
   </url>
 
   <url>
+    <loc>https://invoiso.co.in/videos.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
     <loc>https://invoiso.co.in/contact.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -164,7 +171,7 @@
 
   <url>
     <loc>https://invoiso.co.in/blog/how-to-customize-invoice-pdf-templates.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -178,7 +185,7 @@
 
   <url>
     <loc>https://invoiso.co.in/blog/how-to-create-gst-invoice.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -227,7 +234,7 @@
 
   <url>
     <loc>https://invoiso.co.in/blog/how-to-track-payments-invoice.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -276,7 +283,7 @@
 
   <url>
     <loc>https://invoiso.co.in/blog/how-to-backup-restore-invoice-data.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -311,7 +318,7 @@
 
   <url>
     <loc>https://invoiso.co.in/blog/csv-import-export-customers-products.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -411,7 +418,7 @@
 
   <url>
     <loc>https://invoiso.co.in/blog/gstr-2b-reconciliation-purchase-bills-itc.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -446,7 +453,7 @@
 
   <url>
     <loc>https://invoiso.co.in/blog/stock-register-low-stock-limits-small-shop.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

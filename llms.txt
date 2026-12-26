@@ -109,6 +109,7 @@ Last updated: 2026-12-23. Current version: 4.5.4 (November 2026).
 
 ## How to use Invoiso
 
+- [Video tutorials](https://invoiso.co.in/videos.html): Two-minute videos for each part of the app
 - [Add a UPI QR code to an invoice](https://invoiso.co.in/blog/how-to-add-upi-qr-code-to-invoice.html): Setup steps
 - [Track invoice payments](https://invoiso.co.in/blog/how-to-track-payments-invoice.html): Partial payments and balances
 - [Back up and restore data](https://invoiso.co.in/blog/how-to-backup-restore-invoice-data.html): Protect local data
